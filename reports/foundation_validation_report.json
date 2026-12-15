@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.1",
+  "validated_at_utc": "2026-12-15T12:44:31.259205+00:00",
+  "snapshot_date": "2026-12-15",
+  "total_checks": 16,
+  "passed_checks": 16,
+  "all_passed": true,
+  "checks": {
+    "raw_official_pdfs_present": true,
+    "auction_rows_282": true,
+    "unique_serials_282": true,
+    "unique_names_282": true,
+    "core_fields_complete": true,
+    "base_price_distribution_matches_bcci": true,
+    "country_counts_208_india_74_overseas": true,
+    "retained_rows_184": true,
+    "active_retained_182": true,
+    "released_rows_89": true,
+    "foundation_withdrawals_excluded": true,
+    "nissanka_partial_not_removed": true,
+    "purse_total_306": true,
+    "slots_total_68": true,
+    "overseas_slots_total_27": true,
+    "ten_franchises": true
+  },
+  "audit_advisories": {
+    "duplicate_source_ids_in_raw_registry": [
+      "SRC-NISSANKA-AVAILABILITY"
+    ],
+    "note": "Raw foundation files are preserved read-only. Resolved duplicates and expanded 15 Dec 2026 audit records live in data/master/."
+  }
+}

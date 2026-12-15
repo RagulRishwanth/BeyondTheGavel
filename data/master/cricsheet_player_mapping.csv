@@ -1,0 +1,492 @@
+player_id,player_name,pool_category,cricsheet_id,cricsheet_names,competitions_seen,latest_match_date,match_method
+EXT-001,Sikandar Raza,EXTERNAL_WATCHLIST,26d041c4,Sikandar Raza,BPL; CPL; HUNDRED; ILT20; IPL; LPL; MLC; PSL; SA20; T20I; T20_BLAST,2026-12-11,exact
+IPL27-001,Bevon Jacobs,AUCTION_2027,972f217b,BJ Jacobs,CPL; ILT20; PSL; SUPER_SMASH; T20I,2026-11-01,initials_verified:BJ Jacobs
+IPL27-002,Daryl Mitchell,AUCTION_2027,eade4650,DJ Mitchell,HUNDRED; IPL; MLC; PSL; SUPER_SMASH; T20I; T20_BLAST,2026-11-01,exact
+IPL27-003,Jake Fraser-McGurk,AUCTION_2027,9b6e1b3f,J Fraser-McGurk,BBL; ILT20; IPL; MLC; T20I,2026-12-12,exact
+IPL27-004,Karun Nair,AUCTION_2027,944533a5,KK Nair,IPL; SMAT,2026-11-26,initials_verified:KK Nair
+IPL27-005,Pathum Nissanka,AUCTION_2027,8ee36b18,P Nissanka,ILT20; IPL; LPL; T20I,2026-09-19,exact
+IPL27-006,Shimron Hetmyer,AUCTION_2027,48a1d7b7,SO Hetmyer,BPL; CPL; HUNDRED; ILT20; IPL; MLC; PSL; T20I,2026-12-13,exact
+IPL27-007,Sineth Jayawardena,AUCTION_2027,e4bf3570,Sineth Jayawardena,T20I,2026-10-13,exact
+IPL27-008,Ben Stokes,AUCTION_2027,e087956b,BA Stokes,BBL; HUNDRED; IPL; SUPER_SMASH; T20I; T20_BLAST,2024-08-11,exact
+IPL27-009,Deepak Hooda,AUCTION_2027,73ad96ed,DJ Hooda,IPL; SMAT; T20I,2026-12-02,initials_verified:DJ Hooda
+IPL27-010,Dian Forrester,AUCTION_2027,23393635,D Forrester,MLC; PSL; SA20; T20I; T20_BLAST,2026-07-12,initials_verified:D Forrester
+IPL27-011,Duan Jansen,AUCTION_2027,8dc152d1,D Jansen,CPL; IPL; SA20; T20I; T20_BLAST,2026-09-06,initials_verified:D Jansen
+IPL27-012,Nathan Smith,AUCTION_2027,05b1aef8,NG Smith,SUPER_SMASH; T20I; T20_BLAST,2026-11-01,exact
+IPL27-013,Rachin Ravindra,AUCTION_2027,ba5e1069,R Ravindra,HUNDRED; IPL; MLC; SUPER_SMASH; T20I,2026-08-12,exact
+IPL27-014,Shamar Springer,AUCTION_2027,4175d211,SK Springer,CPL; T20I,2026-10-17,exact
+IPL27-015,Wanindu Hasaranga,AUCTION_2027,a97c8ec2,PWH de Silva,BPL; CPL; ILT20; IPL; LPL; T20I,2026-09-19,exact
+IPL27-016,Connor Esterhuizen,AUCTION_2027,ef9acbcc,C Esterhuizen,ILT20; MLC; SA20; T20I,2026-12-12,initials_verified:C Esterhuizen
+IPL27-017,Kusal Mendis,AUCTION_2027,5d1e7582,BKG Mendis,ILT20; IPL; LPL; PSL; SA20; T20I,2026-12-01,exact
+IPL27-018,Rahul Tripathi,AUCTION_2027,77255a9e,RA Tripathi,IPL; SMAT; T20I,2026-11-16,initials_verified:RA Tripathi
+IPL27-019,Shai Hope,AUCTION_2027,1fc6ef83,SD Hope,BBL; BPL; CPL; ILT20; IPL; PSL; SA20; T20I,2026-10-17,exact
+IPL27-020,Akash Deep,AUCTION_2027,0a67aec0,Akash Deep,IPL; SMAT,2025-05-22,exact
+IPL27-021,Anrich Nortje,AUCTION_2027,acdc62f5,A Nortje,CPL; IPL; MLC; SA20; T20I,2026-04-01,exact
+IPL27-022,Avesh Khan,AUCTION_2027,eef2536f,Avesh Khan,IPL; SMAT; T20I,2026-11-26,exact
+IPL27-023,Deepak Chahar,AUCTION_2027,23eeb873,DL Chahar,IPL; SMAT; T20I,2026-12-02,initials_verified:DL Chahar
+IPL27-024,Jaydev Unadkat,AUCTION_2027,1e66c162,JD Unadkat,IPL; SMAT; T20I,2026-11-26,initials_verified:JD Unadkat
+IPL27-025,Matheesha Pathirana,AUCTION_2027,64839cb3,M Pathirana,ILT20; IPL; LPL; SA20; T20I,2026-05-16,exact
+IPL27-026,Trent Boult,AUCTION_2027,a818c1be,TA Boult,BBL; HUNDRED; ILT20; IPL; MLC; SA20; SUPER_SMASH; T20I,2026-08-12,exact
+IPL27-027,Tushar Deshpande,AUCTION_2027,46a9bea1,TU Deshpande,IPL; SMAT; T20I,2026-12-04,initials_verified:TU Deshpande
+IPL27-028,Allah Mohammad Ghazanfar,AUCTION_2027,9ca68676,AM Ghazanfar,CPL; ILT20; IPL; T20_BLAST,2026-12-11,exact
+IPL27-029,Arab Gul,AUCTION_2027,aed2b202,Arab Gul,ILT20,2026-12-09,exact
+IPL27-030,Maheesh Theekshana,AUCTION_2027,f24c6701,M Theekshana,CPL; ILT20; IPL; LPL; PSL; SA20; T20I,2026-10-11,exact
+IPL27-031,Mujeeb Ur Rahman,AUCTION_2027,7d92277a,Mujeeb Ur Rahman,BBL; BPL; CPL; HUNDRED; ILT20; IPL; LPL; PSL; SA20; T20_BLAST,2026-12-13,exact
+IPL27-032,Himmat Singh,AUCTION_2027,ebcfef83,Himmat Singh,IPL; SMAT,2026-12-04,exact
+IPL27-033,Mahipal Lomror,AUCTION_2027,da934ee8,MK Lomror,IPL; SMAT,2026-12-04,initials_verified:MK Lomror
+IPL27-034,Nitish Rana,AUCTION_2027,fb2d1dda,N Rana,IPL; SMAT; T20I,2026-12-02,initials_verified:N Rana
+IPL27-035,Pukhraj Mann,AUCTION_2027,4a9a8c3d,Pukhraj Mann,SMAT,2026-11-26,exact
+IPL27-036,Sahil Parakh,AUCTION_2027,926c7443,SU Parakh,IPL; SMAT,2026-11-26,initials_verified:SU Parakh
+IPL27-037,Shahrukh Khan,AUCTION_2027,7dcb9bc9,M Shahrukh Khan,IPL; SMAT,2026-11-24,initials_verified:M Shahrukh Khan
+IPL27-038,Uday Saharan,AUCTION_2027,09919b95,UP Saharan,SMAT,2026-12-04,initials_verified:UP Saharan
+IPL27-039,Yash Dhull,AUCTION_2027,dd7e9b3b,YV Dhull,IPL; SMAT,2026-12-04,initials_verified:YV Dhull
+IPL27-040,Khilan Patel,AUCTION_2027,de85a35e,Khilan Patel,SMAT,2026-11-24,exact
+IPL27-041,Krish Bhagat,AUCTION_2027,e48a4814,Krish Bhagat,IPL; SMAT,2026-12-02,exact
+IPL27-042,M Hemanth Reddy,AUCTION_2027,82eb91c3,M Hemanth Reddy,SMAT,2026-12-06,exact
+IPL27-043,Manvanth Kumar,AUCTION_2027,73aee6dd,L Manvanth Kumar,SMAT,2026-11-26,initials_verified:L Manvanth Kumar
+IPL27-044,Nehal Wadhera,AUCTION_2027,d1a60072,N Wadhera,IPL; SMAT,2026-11-26,initials_verified:N Wadhera
+IPL27-045,Prashant Veer,AUCTION_2027,e148e6bd,PR Veer,IPL; SMAT,2026-11-26,curated_pin
+IPL27-046,Sukhdeep Singh Bajwa,AUCTION_2027,889e817b,SS Bajwa,SMAT,2026-12-04,initials_verified:SS Bajwa
+IPL27-047,Vikalp Tiwari,AUCTION_2027,16e94e65,Vikalp Tiwari,SMAT,2026-11-26,exact
+IPL27-048,Abishek Porel,AUCTION_2027,ad3b6e95,Abishek Porel,IPL; SMAT,2026-11-26,exact
+IPL27-049,Bipin Saurabh,AUCTION_2027,4cb5e3d1,Bipin Saurabh,SMAT,2026-11-26,exact
+IPL27-050,Mohammed Azharuddeen,AUCTION_2027,4ae89f36,Mohammed Azharuddeen,SMAT,2026-12-04,exact
+IPL27-051,Ravi Singh,AUCTION_2027,548516a6,Ravi Singh,IPL; SMAT,2026-11-26,exact
+IPL27-052,SDNV Prasad,AUCTION_2027,5b7c8d40,SDNV Prasad,SMAT,2026-12-06,exact
+IPL27-053,Siddharth Joon,AUCTION_2027,,,,,unmatched
+IPL27-054,Tejasvi Dahiya,AUCTION_2027,f12fe2a1,T Dahiya,IPL; SMAT,2026-12-04,initials_verified:T Dahiya
+IPL27-055,Yash Dalal,AUCTION_2027,,,,,unmatched
+IPL27-056,Abhilash Shetty,AUCTION_2027,6b3fb8f8,Abhilash Shetty,SMAT,2026-11-22,exact
+IPL27-057,Mohammed Izhar,AUCTION_2027,6a0fd443,Mohammed Izhar,SMAT,2026-11-16,exact
+IPL27-058,Money Grewal,AUCTION_2027,,,,,unmatched
+IPL27-059,Naman Tiwari,AUCTION_2027,,,,,unmatched
+IPL27-060,Onkar Tarmale,AUCTION_2027,,,,,unmatched
+IPL27-061,Pratyush Kumar,AUCTION_2027,87657dc6,Pratyush Kumar,SMAT,2026-11-24,exact
+IPL27-062,Raj Limbani,AUCTION_2027,04d1cdd2,R Limbani,SMAT,2026-12-06,initials_verified:R Limbani
+IPL27-063,Satyanarayana Raju,AUCTION_2027,c27b5a0e,PVSN Raju,IPL; SMAT,2026-12-06,curated_pin
+IPL27-064,Badal Rawat,AUCTION_2027,5b437ef5,Badal Rawat,SMAT,2026-11-26,exact
+IPL27-065,Bailapudi Yeswanth,AUCTION_2027,13343b2e,B Yeswanth,SMAT,2026-12-06,initials_verified:B Yeswanth
+IPL27-066,Gurdeep Singh Sodhi,AUCTION_2027,,,,,unmatched
+IPL27-067,Kartik Chadha,AUCTION_2027,a0b59259,K Chadha,SMAT,2026-11-22,initials_verified:K Chadha
+IPL27-068,Kumar Kartikeya,AUCTION_2027,f6d8a7ab,K Kartikeya,IPL; SMAT,2026-11-26,initials_verified:K Kartikeya
+IPL27-069,Mayank Markande,AUCTION_2027,a9fd84fb,M Markande,IPL; SMAT; T20I,2026-04-12,initials_verified:M Markande
+IPL27-070,Satvik Deswal,AUCTION_2027,,,,,unmatched
+IPL27-071,Shivam Shukla,AUCTION_2027,4de4c0e9,Shivam Shukla,SMAT,2026-11-26,exact
+IPL27-072,Dan Lawrence,AUCTION_2027,4b685e2d,DW Lawrence,BBL; HUNDRED; ILT20; SA20; T20_BLAST,2026-08-14,exact
+IPL27-073,James Coles,AUCTION_2027,9c643d7b,JM Coles,HUNDRED; SA20; T20I; T20_BLAST,2026-12-02,initials_verified:JM Coles
+IPL27-074,Keemo Paul,AUCTION_2027,75224f22,KMA Paul,BBL; CPL; ILT20; IPL; LPL; MLC; SA20; T20I,2026-10-17,exact
+IPL27-075,Michael Bracewell,AUCTION_2027,e38bce7a,MG Bracewell,BBL; HUNDRED; IPL; MLC; PSL; SUPER_SMASH; T20I; T20_BLAST,2026-12-12,exact
+IPL27-076,Nikhil Chaudhary,AUCTION_2027,1f84183a,Nikhil Chaudhary,BBL; CPL; HUNDRED; MLC; SMAT; T20I,2026-12-02,exact
+IPL27-077,Tom Curran,AUCTION_2027,e86754b2,TK Curran,BBL; CPL; HUNDRED; ILT20; IPL; PSL; T20I; T20_BLAST,2026-12-13,exact
+IPL27-078,Wiaan Mulder,AUCTION_2027,c96f6ac5,PWA Mulder,IPL; MLC; SA20; T20I; T20_BLAST,2026-07-05,exact
+IPL27-079,Will Sutherland,AUCTION_2027,bc2d4f2e,W Sutherland,BBL; T20_BLAST,2026-12-12,curated_pin
+IPL27-080,Kuldeep Sen,AUCTION_2027,2e78f685,KR Sen,IPL; SMAT,2024-04-16,initials_verified:KR Sen
+IPL27-081,Mahli Beardman,AUCTION_2027,b5a12740,M Beardman,BBL; T20I,2026-01-29,initials_verified:M Beardman
+IPL27-082,Riley Meredith,AUCTION_2027,64775749,RP Meredith,BBL; HUNDRED; IPL; PSL; T20I; T20_BLAST,2026-12-02,exact
+IPL27-083,Shamar Joseph,AUCTION_2027,97290faf,S Joseph,CPL; ILT20; IPL; T20I,2026-11-24,exact
+IPL27-084,Shivam Mavi,AUCTION_2027,c38d3503,Shivam Mavi,IPL; SMAT; T20I,2026-11-24,exact
+IPL27-085,Sonny Baker,AUCTION_2027,78c12883,S Baker,HUNDRED; T20I; T20_BLAST,2026-09-19,initials_verified:S Baker
+IPL27-086,Spencer Johnson,AUCTION_2027,83c3e8e3,SH Johnson,BBL; HUNDRED; IPL; MLC; T20I; T20_BLAST,2026-12-02,exact
+IPL27-087,Umran Malik,AUCTION_2027,81c08fa3,Umran Malik,IPL; SMAT; T20I,2026-11-14,exact
+IPL27-088,Aaryavir Sehwag,AUCTION_2027,,,,,unmatched
+IPL27-089,Abhinav Manohar,AUCTION_2027,0890552f,A Manohar,IPL; SMAT,2026-11-24,initials_verified:A Manohar
+IPL27-090,Ashwin Hebbar,AUCTION_2027,b11d8647,Ashwin Hebbar,SMAT,2026-12-06,exact
+IPL27-091,Atharva Taide,AUCTION_2027,1ac746c8,Atharva Taide,IPL; SMAT,2026-12-04,exact
+IPL27-092,Balasubramaniam Sachin,AUCTION_2027,248dec76,B Sachin,SMAT,2026-11-26,initials_verified:B Sachin
+IPL27-093,Kodimela Himateja,AUCTION_2027,7bdcc4d2,KM Himateja,SMAT,2026-11-26,initials_verified:KM Himateja
+IPL27-094,Shikhar Mohan,AUCTION_2027,fbfa9af0,SS Mohan,SMAT,2026-11-26,initials_verified:SS Mohan
+IPL27-095,Vihaan Malhotra,AUCTION_2027,ab302ce2,VM Malhotra,SMAT,2026-11-26,initials_verified:VM Malhotra
+IPL27-096,Emanjot Singh Chahal,AUCTION_2027,1a4900b4,Emanjot Singh Chahal,SMAT,2026-12-04,exact
+IPL27-097,Karan Lal,AUCTION_2027,72147266,Karan Lal,SMAT,2026-11-26,exact
+IPL27-098,Mangesh Yadav,AUCTION_2027,721906a8,Mangesh Yadav,SMAT,2026-11-26,exact
+IPL27-099,Md Kounain Quraishi,AUCTION_2027,26d4bd85,Md Kounain Quraishi,SMAT,2026-11-26,exact
+IPL27-100,Nachiket Bhute,AUCTION_2027,5f06c5a8,NN Bhute,SMAT,2026-12-04,initials_verified:NN Bhute
+IPL27-101,Samant Jakhar,AUCTION_2027,ec181c76,SD Jakhar,SMAT,2026-11-26,initials_verified:SD Jakhar
+IPL27-102,Sanvir Singh,AUCTION_2027,b0f2baf4,Sanvir Singh,IPL; SMAT,2026-11-30,exact
+IPL27-103,Yudhvir Singh,AUCTION_2027,4885bbe6,Yudhvir Singh,IPL; SMAT,2026-11-20,exact
+IPL27-104,Andries Gous,AUCTION_2027,d1305df0,AGS Gous,CPL; ILT20; MLC; PSL; T20I,2026-12-13,curated_pin
+IPL27-105,Aryan Juyal,AUCTION_2027,5f2732f7,Aryan Juyal,SMAT,2026-11-26,exact
+IPL27-106,Harvansh Pangalia,AUCTION_2027,75a16532,HS Pangalia,SMAT,2026-11-26,initials_verified:HS Pangalia
+IPL27-107,Harvik Desai,AUCTION_2027,9c86350f,H Desai,SMAT,2026-11-26,initials_verified:H Desai
+IPL27-108,Kunal Chandela,AUCTION_2027,d38c03d4,Kunal Chandela,SMAT,2026-11-26,exact
+IPL27-109,Kunal Singh Rathore,AUCTION_2027,e3851766,KS Rathore,IPL; SMAT,2026-12-04,initials_verified:KS Rathore
+IPL27-110,Robin Minz,AUCTION_2027,bafd0398,R Minz,IPL; SMAT,2026-11-16,initials_verified:R Minz
+IPL27-111,Ruchit Ahir,AUCTION_2027,a24c3894,R Ahir,SMAT,2026-11-26,initials_verified:R Ahir
+IPL27-112,Chetan Sakariya,AUCTION_2027,2cdce1be,C Sakariya,IPL; SMAT; T20I,2026-11-26,initials_verified:C Sakariya
+IPL27-113,Harsh Raj,AUCTION_2027,18582dcd,Harsh Raj,SMAT,2026-11-24,exact
+IPL27-114,Ishant Sharma,AUCTION_2027,5bb1a1c4,I Sharma,IPL; SMAT; T20I,2026-11-30,initials_verified:I Sharma
+IPL27-115,M Nidheesh,AUCTION_2027,96513a65,MD Nidheesh,SMAT,2026-12-04,initials_verified:MD Nidheesh
+IPL27-116,Rishabh Rajput,AUCTION_2027,,,,,unmatched
+IPL27-117,Safvan Patel,AUCTION_2027,90839a03,Safvan Patel,T20I,2025-10-30,exact
+IPL27-118,Simarjeet Singh,AUCTION_2027,30df8c66,Simarjeet Singh,IPL; SMAT,2026-12-02,exact
+IPL27-119,Vivek Shelar,AUCTION_2027,386a79ff,Vivek Shelar,SMAT,2026-11-26,exact
+IPL27-120,Amit Kumar,AUCTION_2027,d0487eb9,Amit Kumar,SMAT,2026-11-26,exact_recent
+IPL27-121,Jhathavedh Subramanyan,AUCTION_2027,eb19d010,J Subramanyan,SMAT,2026-11-26,initials_verified:J Subramanyan
+IPL27-122,Karthik B Nair,AUCTION_2027,3dc70ddd,Karthik B Nair,SMAT,2026-12-04,exact
+IPL27-123,Mohit Rathee,AUCTION_2027,9a5f2863,Mohit Rathee,IPL,2023-04-09,exact
+IPL27-124,Rahul Bhutra,AUCTION_2027,,,,,unmatched
+IPL27-125,Rohan Bhutra,AUCTION_2027,,,,,unmatched
+IPL27-126,Vignesh Puthur,AUCTION_2027,1e030637,V Puthur,IPL; SMAT,2026-11-22,initials_verified:V Puthur
+IPL27-127,Vishal Nishad,AUCTION_2027,,,,,unmatched
+IPL27-128,Daniel Sams,AUCTION_2027,caf69bf7,DR Sams,BBL; CPL; HUNDRED; ILT20; IPL; MLC; PSL; T20I; T20_BLAST,2026-09-16,exact
+IPL27-129,David Wiese,AUCTION_2027,aa8d28ae,D Wiese,BPL; CPL; HUNDRED; ILT20; IPL; LPL; MLC; PSL; SA20; T20I; T20_BLAST,2026-12-05,exact
+IPL27-130,Matthew Forde,AUCTION_2027,83d17bbc,MW Forde,BPL; CPL; ILT20; LPL; MLC; PSL; T20I,2026-10-06,exact
+IPL27-131,Mohammad Nabi,AUCTION_2027,62af8546,Mohammad Nabi,BBL; BPL; CPL; HUNDRED; ILT20; IPL; LPL; PSL; T20_BLAST,2026-12-11,exact
+IPL27-132,Nqobani Mokoena,AUCTION_2027,201facae,N Mokoena,SA20; T20I,2026-12-13,initials_verified:N Mokoena
+IPL27-133,Roston Chase,AUCTION_2027,3feda4fa,RL Chase,BPL; CPL; ILT20; SA20; T20I,2026-10-17,exact
+IPL27-134,Adam Milne,AUCTION_2027,350bb1b1,AF Milne,BBL; HUNDRED; ILT20; IPL; MLC; PSL; SA20; SUPER_SMASH; T20I; T20_BLAST,2026-12-11,exact
+IPL27-135,Blessing Muzarabani,AUCTION_2027,449f4e3c,B Muzarabani,CPL; ILT20; IPL; PSL; T20I; T20_BLAST,2026-12-03,exact
+IPL27-136,Dilshan Madushanka,AUCTION_2027,de7d833e,D Madushanka,ILT20; IPL; LPL; PSL; T20I,2026-09-19,exact
+IPL27-137,Fazalhaq Farooqi,AUCTION_2027,e9c7f0d0,Fazalhaq Farooqi,BBL; BPL; CPL; HUNDRED; ILT20; IPL; LPL; PSL; T20_BLAST,2026-12-13,exact
+IPL27-138,Gerald Coetzee,AUCTION_2027,3204c99f,G Coetzee,IPL; MLC; SA20; T20I,2026-03-25,exact
+IPL27-139,Ottneil Baartman,AUCTION_2027,6b9eb501,OEG Baartman,MLC; SA20; T20I,2026-07-10,exact
+IPL27-140,Umesh Yadav,AUCTION_2027,cc1e8c68,UT Yadav,IPL; SMAT; T20I,2026-12-04,initials_verified:UT Yadav
+IPL27-141,Will O'Rourke,AUCTION_2027,cb9b8664,W O'Rourke,IPL; SUPER_SMASH; T20I; T20_BLAST,2025-07-24,exact
+IPL27-142,Ajay Mandal,AUCTION_2027,31ee319e,Ajay Mandal,SMAT,2026-11-26,exact
+IPL27-143,Aman Mokhade,AUCTION_2027,e2f3201a,AR Mokhade,SMAT,2026-12-02,initials_verified:AR Mokhade
+IPL27-144,Ankit Kumar,AUCTION_2027,9765545f,Ankit Kumar,SMAT,2026-11-26,exact
+IPL27-145,Anmolpreet Singh,AUCTION_2027,1399b39c,Anmolpreet Singh,IPL; SMAT,2026-12-04,exact
+IPL27-146,Jay Jain,AUCTION_2027,,,,,unmatched
+IPL27-147,Manan Vohra,AUCTION_2027,c03e2850,M Vohra,IPL; SMAT,2026-11-26,initials_verified:M Vohra
+IPL27-148,Paul Walter,AUCTION_2027,57590dbb,PI Walter,BBL; HUNDRED; ILT20; PSL; T20_BLAST,2026-12-11,curated_pin
+IPL27-149,Rahul Kumar,AUCTION_2027,d53a4fee,Rahul Kumar,SMAT,2021-01-13,exact
+IPL27-150,Arjun Rajput,AUCTION_2027,ba87f6ab,Arjun Rajput,SMAT,2026-11-16,exact
+IPL27-151,Ayush Vartak,AUCTION_2027,,,,,unmatched
+IPL27-152,Deepesh Devendran,AUCTION_2027,,,,,unmatched
+IPL27-153,Kartik Yadav,AUCTION_2027,3f906330,Kartik Yadav,SMAT,2026-11-26,exact
+IPL27-154,Mohit Ulva,AUCTION_2027,f301c88c,MM Ulva,SMAT,2026-11-26,initials_verified:MM Ulva
+IPL27-155,R S Ambrish,AUCTION_2027,,,,,unmatched
+IPL27-156,Tripuresh Singh,AUCTION_2027,3c29632a,Tripuresh Singh,SMAT,2026-11-24,exact
+IPL27-157,Varun Bisht,AUCTION_2027,c489ef5c,V Bisht,SMAT,2026-12-04,initials_verified:V Bisht
+IPL27-158,Abhishek Pathak,AUCTION_2027,,,,,unmatched
+IPL27-159,Aditya Raval,AUCTION_2027,,,,,unmatched
+IPL27-160,Ashish Siwach,AUCTION_2027,,,,,unmatched
+IPL27-161,Athish SR,AUCTION_2027,,,,,unmatched
+IPL27-162,Dinesh Bana,AUCTION_2027,224fe44d,DB Bana,SMAT,2026-11-22,initials_verified:DB Bana
+IPL27-163,Hardik Tamore,AUCTION_2027,3082eac3,Hardik Tamore,SMAT,2026-12-04,exact
+IPL27-164,Rituraj Sharma,AUCTION_2027,,,,,unmatched
+IPL27-165,Tushar Raheja,AUCTION_2027,cd649e47,Tushar Raheja,SMAT,2026-11-26,exact
+IPL27-166,Jakeem Pollard,AUCTION_2027,,,,,unmatched
+IPL27-167,KM Asif,AUCTION_2027,798cc28e,KM Asif,IPL; SMAT,2026-12-04,exact
+IPL27-168,Kuldip Yadav,AUCTION_2027,030f3089,K Yadav,IPL; SMAT,2026-11-26,initials_verified:K Yadav
+IPL27-169,Navpreet Singh,AUCTION_2027,b822e99c,NB Singh,IPL; SMAT,2019-02-25,initials_verified:NB Singh
+IPL27-170,Pranav Ragavendra,AUCTION_2027,,,,,unmatched
+IPL27-171,Sahil Bhaskar,AUCTION_2027,2098d644,SR Bhaskar,SMAT,2026-11-16,initials_verified:SR Bhaskar
+IPL27-172,Sayan Ghosh,AUCTION_2027,d4b8ea98,Sayan Ghosh,SMAT,2026-11-26,exact
+IPL27-173,Tom Balkin,AUCTION_2027,,,,,unmatched
+IPL27-174,Aniket Rahal,AUCTION_2027,,,,,unmatched
+IPL27-175,Jassinder Singh,AUCTION_2027,,,,,unmatched
+IPL27-176,Jikku Bright,AUCTION_2027,,,,,unmatched
+IPL27-177,Jishan Adil,AUCTION_2027,,,,,unmatched
+IPL27-178,Khairullah Nikmal,AUCTION_2027,,,,,unmatched
+IPL27-179,Mayur Patel,AUCTION_2027,,,,,unmatched
+IPL27-180,Ramesh Kumar,AUCTION_2027,,,,,unmatched
+IPL27-181,Tejpreet Singh,AUCTION_2027,,,,,unmatched
+IPL27-182,Chris Green,AUCTION_2027,19b9f399,CJ Green,BBL; CPL; HUNDRED; IPL; PSL; SA20; T20I; T20_BLAST,2026-09-16,exact
+IPL27-183,Dunith Wellalage,AUCTION_2027,736123bb,DN Wellalage,BPL; CPL; LPL; PSL; SA20; T20I,2026-10-09,exact
+IPL27-184,Eathan Bosch,AUCTION_2027,28d6c44d,E Bosch,CPL; SA20; T20I; T20_BLAST,2026-12-13,initials_verified:E Bosch
+IPL27-185,Jason Smith,AUCTION_2027,91cd48e0,JF Smith,SA20; T20I,2026-03-25,initials_verified:JF Smith
+IPL27-186,Zak Foulkes,AUCTION_2027,30f92334,ZGF Foulkes,SUPER_SMASH; T20I; T20_BLAST,2026-03-25,exact
+IPL27-187,Billy Stanlake,AUCTION_2027,6834d1f2,B Stanlake,BBL; IPL; T20I,2026-11-27,exact
+IPL27-188,Dushmantha Chameera,AUCTION_2027,327b58d3,PVD Chameera,ILT20; IPL; LPL; T20I,2026-12-06,exact
+IPL27-189,Kwena Maphaka,AUCTION_2027,107c26fb,KT Maphaka,IPL; SA20; T20I,2026-09-06,exact
+IPL27-190,Lizaad Williams,AUCTION_2027,a1d95bd8,LB Williams,IPL; LPL; SA20; T20I,2026-08-08,exact
+IPL27-191,Matthew Fisher,AUCTION_2027,7068c81e,MJ Fisher,SUPER_SMASH; T20I,2026-10-30,initials_verified:MJ Fisher
+IPL27-192,Aarya Desai,AUCTION_2027,8053c798,Aarya Desai,SMAT,2026-11-26,exact
+IPL27-193,Adarsh Singh,AUCTION_2027,fe04825d,Adarsh Singh,SMAT,2026-11-26,exact
+IPL27-194,Danish Malewar,AUCTION_2027,9e6032fa,DV Malewar,IPL; SMAT,2026-12-04,initials_verified:DV Malewar
+IPL27-195,Parth Choudhary,AUCTION_2027,,,,,unmatched
+IPL27-196,Rohan Kunnummal,AUCTION_2027,a6004ded,Rohan Kunnummal,SMAT,2026-12-02,exact
+IPL27-197,Sachin Yadav,AUCTION_2027,,,,,unmatched
+IPL27-198,Salman Nizar,AUCTION_2027,47ff3985,Salman Nizar,SMAT,2026-12-04,exact
+IPL27-199,Yajas Sharma,AUCTION_2027,,,,,unmatched
+IPL27-200,Aman Bhadoriya,AUCTION_2027,,,,,unmatched
+IPL27-201,Arjun Azad,AUCTION_2027,05f904a0,Arjun Azad,SMAT,2026-11-26,exact
+IPL27-202,Aryaman Singh,AUCTION_2027,29d8f4f5,Aryaman Singh,SMAT,2026-11-26,exact
+IPL27-203,Maxwell Swaminathan,AUCTION_2027,1a310194,M Swaminathan,SMAT,2026-12-04,initials_verified:M Swaminathan
+IPL27-204,Pugazhendi Akash,AUCTION_2027,37185bd8,P Akash,SMAT,2026-11-26,initials_verified:P Akash
+IPL27-205,Ritik Tada,AUCTION_2027,21b7d47e,Ritik Tada,SMAT,2026-11-26,exact
+IPL27-206,Sunny Sandhu,AUCTION_2027,59de09fb,Sunny Sandhu,SMAT,2026-11-26,exact
+IPL27-207,Yash Kadam,AUCTION_2027,9caa1cad,YD Kadam,SMAT,2026-12-04,initials_verified:YD Kadam
+IPL27-208,Anshuman Hooda,AUCTION_2027,,,,,unmatched
+IPL27-209,Arbind Rai,AUCTION_2027,5aa28e1e,A Bihari Rai,SMAT,2026-11-18,initials_verified:A Bihari Rai
+IPL27-210,Atif Mushtaq,AUCTION_2027,,,,,unmatched
+IPL27-211,Ishant Bhardwaj,AUCTION_2027,,,,,unmatched
+IPL27-212,JJ Basson,AUCTION_2027,,,,,unmatched
+IPL27-213,Rakshan Readdi,AUCTION_2027,adee5bbd,Rakshan Readdi,SMAT,2026-11-26,exact
+IPL27-214,Vidwath Kaverappa,AUCTION_2027,d4d929b0,V Kaverappa,IPL; SMAT,2026-11-26,initials_verified:V Kaverappa
+IPL27-215,Vijay Kumar,AUCTION_2027,,,,,unmatched
+IPL27-216,Blair Tickner,AUCTION_2027,48ad3373,BM Tickner,SUPER_SMASH; T20I; T20_BLAST,2026-11-01,exact
+IPL27-217,Jayden Seales,AUCTION_2027,ded9ff1e,JNT Seales,CPL; LPL; T20I,2026-09-20,exact
+IPL27-218,Matthew Potts,AUCTION_2027,894b2d25,MJ Potts,HUNDRED; SA20; T20I; T20_BLAST,2026-08-14,exact
+IPL27-219,Reece Topley,AUCTION_2027,8db7f47f,RJW Topley,BBL; BPL; HUNDRED; ILT20; IPL; SA20; T20I; T20_BLAST,2026-08-04,exact
+IPL27-220,Richard Gleeson,AUCTION_2027,402f8494,RJ Gleeson,BBL; BPL; HUNDRED; ILT20; IPL; PSL; SA20; T20I; T20_BLAST,2026-12-01,exact
+IPL27-221,Anirudh Singh,AUCTION_2027,7bb62642,Anirudh Singh,IPL,2010-04-24,exact
+IPL27-222,Anmol Sharma,AUCTION_2027,12f75dbd,AP Sharma,SMAT,2026-11-24,initials_verified:AP Sharma
+IPL27-223,Matthew de Villiers,AUCTION_2027,,,,,unmatched
+IPL27-224,Musaif Ajaz,AUCTION_2027,,,,,unmatched
+IPL27-225,Rahul Raj Namala,AUCTION_2027,34aee48b,RR Namala,SMAT,2026-11-26,initials_verified:RR Namala
+IPL27-226,Atharva Ankolekar,AUCTION_2027,d6cd318e,Atharva Ankolekar,SMAT,2026-12-02,exact
+IPL27-227,Daksh Kamra,AUCTION_2027,,,,,unmatched
+IPL27-228,Dev Lakra,AUCTION_2027,e41832f1,Dev Lakra,SMAT,2023-11-04,exact
+IPL27-229,Eden Apple Tom,AUCTION_2027,,,,,unmatched
+IPL27-230,Jordan Thompson,AUCTION_2027,1d2f290a,JA Thompson,BBL; HUNDRED; ILT20; PSL; T20_BLAST,2026-12-11,curated_pin
+IPL27-231,Madhav Singh Pathania,AUCTION_2027,,,,,unmatched
+IPL27-232,Sairaj Patil,AUCTION_2027,79b35258,Sairaj Patil,SMAT,2026-12-04,exact
+IPL27-233,Swapnil Singh,AUCTION_2027,983f2f61,Swapnil Singh,IPL; SMAT,2024-05-22,exact
+IPL27-234,Divansh Rawat,AUCTION_2027,,,,,unmatched
+IPL27-235,Ganesh Suthar,AUCTION_2027,,,,,unmatched
+IPL27-236,Jitender Rana,AUCTION_2027,773340d5,Jitender Rana,SMAT,2026-11-20,exact
+IPL27-237,Lalit Yadav,AUCTION_2027,e0c30d35,LM Yadav,SMAT,2026-11-26,initials_verified:LM Yadav
+IPL27-238,Manit Jasrotia,AUCTION_2027,,,,,unmatched
+IPL27-239,Parush Mandal,AUCTION_2027,,,,,unmatched
+IPL27-240,Dheeraj Kumar,AUCTION_2027,ca81c65c,M Dheeraj Kumar,SMAT,2023-10-17,initials_verified:M Dheeraj Kumar
+IPL27-241,S Sooraj Varma,AUCTION_2027,,,,,unmatched
+IPL27-242,Shubham Khajuria,AUCTION_2027,d8a90827,Shubham Khajuria,SMAT,2026-11-26,exact
+IPL27-243,Sumeir Zaveri,AUCTION_2027,,,,,unmatched
+IPL27-244,Yash Bhatia,AUCTION_2027,,,,,unmatched
+IPL27-245,Aman Khan,AUCTION_2027,378daa89,Aman Hakim Khan,IPL; SMAT,2026-11-26,initials_verified:Aman Hakim Khan
+IPL27-246,Atit Sheth,AUCTION_2027,4312e8f9,A Sheth,SMAT,2026-12-06,initials_verified:A Sheth
+IPL27-247,Chiragvir Dhindsa,AUCTION_2027,48b74711,CS Dhindsa,SMAT,2026-11-26,initials_verified:CS Dhindsa
+IPL27-248,Hrithik Shokeen,AUCTION_2027,0c9652b0,HR Shokeen,IPL; SMAT,2023-10-23,initials_verified:HR Shokeen
+IPL27-249,Mayank Rawat,AUCTION_2027,2b801189,Mayank Rawat,IPL; SMAT,2026-11-24,exact
+IPL27-250,Praveen Dubey,AUCTION_2027,ed5a5510,P Dubey,IPL; SMAT,2026-11-24,initials_verified:P Dubey
+IPL27-251,Tanush Kotian,AUCTION_2027,5724e517,Tanush Kotian,IPL; SMAT,2024-12-15,exact
+IPL27-252,Yuvraj Chaudhary,AUCTION_2027,1730e08e,Yuvraj Chaudhary,SMAT,2026-11-26,exact
+IPL27-253,Ajay Yadav,AUCTION_2027,752e972f,Ajay Yadav,SMAT,2019-02-27,exact
+IPL27-254,Gideon Peters,AUCTION_2027,,,,,unmatched
+IPL27-255,Harsh Tanna,AUCTION_2027,,,,,unmatched
+IPL27-256,Irfan Umair,AUCTION_2027,,,,,unmatched
+IPL27-257,Sayed Irfan Aftab,AUCTION_2027,,,,,unmatched
+IPL27-258,Sunil Kumar,AUCTION_2027,,,,,unmatched
+IPL27-259,Divyansh Joshi,AUCTION_2027,989006c5,D Joshi,SMAT,2026-11-24,initials_verified:D Joshi
+IPL27-260,Kartik Siddhu,AUCTION_2027,,,,,unmatched
+IPL27-261,R Rajkumar,AUCTION_2027,bf944ed9,R Rajkumar,SMAT,2026-11-26,exact
+IPL27-262,Rajandeep Singh,AUCTION_2027,9813ef6c,Rajandeep Singh,SMAT,2026-11-24,exact
+IPL27-263,Sammar Gajjar,AUCTION_2027,ba19f1be,S Gajjar; Sammar Gajjar,SMAT,2026-11-26,exact
+IPL27-264,Shubhang Hegde,AUCTION_2027,,,,,unmatched
+IPL27-265,Vanshaj Sharma,AUCTION_2027,,,,,unmatched
+IPL27-266,Yash Dabas,AUCTION_2027,,,,,unmatched
+IPL27-267,Amshi de Silva,AUCTION_2027,dbe38f35,Amshi de Silva,ILT20; MLC,2026-12-09,exact
+IPL27-268,Aryan Pandey,AUCTION_2027,,,,,unmatched
+IPL27-269,Ashwanth Valthapa,AUCTION_2027,,,,,unmatched
+IPL27-270,Harsh Tyagi,AUCTION_2027,4a15018a,Harsh Tyagi,SMAT,2024-12-13,exact
+IPL27-271,Luckyraj Vaghela,AUCTION_2027,,,,,unmatched
+IPL27-272,Mopada Ravikiran,AUCTION_2027,,,,,unmatched
+IPL27-273,Rohit Kumar,AUCTION_2027,999a84f9,Rohit Kumar,SMAT,2026-11-26,initials_verified:Rohit Kumar
+IPL27-274,Yash Rathod,AUCTION_2027,5e941faa,YV Rathod,SMAT,2026-11-26,initials_verified:YV Rathod
+IPL27-275,Ankit Dabas,AUCTION_2027,cbe8cf26,Ankit Dabas,SMAT,2016-01-10,exact
+IPL27-276,Irfan ul-Haq,AUCTION_2027,,,,,unmatched
+IPL27-277,Jitender Pal,AUCTION_2027,,,,,unmatched
+IPL27-278,Jonty Sidhu,AUCTION_2027,b3309131,Jonty Sidhu,SMAT,2021-01-19,exact
+IPL27-279,Pavan Shankar,AUCTION_2027,,,,,unmatched
+IPL27-280,Rohan Rana,AUCTION_2027,,,,,unmatched
+IPL27-281,Siddhant Bansal,AUCTION_2027,,,,,unmatched
+IPL27-282,Sumit Sharma,AUCTION_2027,0ebaa16a,SS Sharma,SMAT,2026-12-06,initials_verified:SS Sharma
+REL-001,Akash Madhwal,RELEASED_NOT_LISTED,4bd09374,Akash Madhwal,IPL; SMAT,2026-11-16,exact
+REL-002,Ajinkya Rahane,RELEASED_NOT_LISTED,29e95537,AM Rahane,IPL; SMAT; T20I,2026-05-24,initials_verified:AM Rahane
+REL-003,Luke Wood,RELEASED_NOT_LISTED,,,,,unmatched
+REL-004,George Linde,RELEASED_NOT_LISTED,e5437608,GF Linde,BPL; CPL; HUNDRED; ILT20; IPL; MLC; PSL; SA20; T20I; T20_BLAST,2026-12-08,initials_verified:GF Linde
+REL-005,Kulwant Khejroliya,RELEASED_NOT_LISTED,fa2f1dde,K Khejroliya,IPL; SMAT,2026-05-26,initials_verified:K Khejroliya
+REL-006,Macneil Noronha,RELEASED_NOT_LISTED,,,,,unmatched
+REL-007,Mitchell Starc,RELEASED_NOT_LISTED,3fb19989,MA Starc,BBL; IPL; T20I,2026-05-24,exact
+REL-008,Prithviraj Yarra,RELEASED_NOT_LISTED,,,,,unmatched
+REL-009,Luvnith Sisodia,RELEASED_NOT_LISTED,a689af4b,LUVNITH SISODIA,SMAT,2026-11-22,exact
+REL-010,Matthew Breetzke,RELEASED_NOT_LISTED,35f173a0,MP Breetzke,CPL; IPL; MLC; SA20; T20I; T20_BLAST,2026-12-13,initials_verified:MP Breetzke
+REL-011,Matt Henry,RELEASED_NOT_LISTED,e84ac20c,MJ Henry,HUNDRED; IPL; MLC; SUPER_SMASH; T20I; T20_BLAST,2026-10-24,initials_verified:MJ Henry
+REL-012,Matthew Short,RELEASED_NOT_LISTED,a90e53ec,MW Short,BBL; HUNDRED; IPL; MLC; T20I,2026-08-12,initials_verified:MW Short
+REL-013,Mustafizur Rahman,RELEASED_NOT_LISTED,0a8fce53,Mustafizur Rahman,BPL; ILT20; IPL; LPL; PSL; T20I; T20_BLAST,2026-12-13,exact
+REL-014,MS Dhoni,RELEASED_NOT_LISTED,4a8a2e3b,MS Dhoni,IPL; T20I,2025-05-25,exact
+REL-015,Rehan Ahmed,RELEASED_NOT_LISTED,0ecb4de6,Rehan Ahmed,BBL; HUNDRED; ILT20; T20I; T20_BLAST,2026-12-14,exact
+REL-016,Navdeep Saini,RELEASED_NOT_LISTED,21d4e29b,NA Saini; Navdeep Saini,IPL; SMAT; T20I,2026-04-09,exact
+REL-017,Lockie Ferguson,RELEASED_NOT_LISTED,2f9d0389,LH Ferguson,BBL; HUNDRED; ILT20; IPL; MLC; SUPER_SMASH; T20I; T20_BLAST,2026-10-24,initials_verified:LH Ferguson
+REL-018,Jacob Bethell,RELEASED_NOT_LISTED,3c55c703,JG Bethell,BBL; HUNDRED; IPL; T20I; T20_BLAST,2026-07-11,initials_verified:JG Bethell
+REL-019,Mitch Owen,RELEASED_NOT_LISTED,f2c936d7,MJ Owen,BBL; HUNDRED; IPL; MLC; PSL; SA20; T20I,2026-12-02,initials_verified:MJ Owen
+REL-020,David Payne,RELEASED_NOT_LISTED,6c79c098,DA Payne,BBL; HUNDRED; ILT20; IPL; T20_BLAST,2026-12-06,initials_verified:DA Payne
+REL-021,Keshav Maharaj,RELEASED_NOT_LISTED,,,,,unmatched
+REL-022,Pyla Avinash,RELEASED_NOT_LISTED,,,,,unmatched
+REL-023,Kamindu Mendis,RELEASED_NOT_LISTED,,,,,unmatched
+REL-024,Travis Head,RELEASED_NOT_LISTED,12b610c2,TM Head,BBL; IPL; MLC; T20I; T20_BLAST,2026-05-27,exact
+RET-001,Akeal Hosein,RETAINED_2027,4d7f517e,AJ Hosein,BBL; CPL; HUNDRED; ILT20; IPL; MLC; PSL; SA20; T20I,2026-12-13,exact
+RET-002,Ashutosh Sharma,RETAINED_2027,84d9c311,Ashutosh Sharma,IPL; SMAT,2026-11-26,exact
+RET-003,Anuj Rawat,RETAINED_2027,c8f5f961,Anuj Rawat,IPL; SMAT,2026-11-26,exact
+RET-004,Angkrish Raghuvanshi,RETAINED_2027,d7017798,A Raghuvanshi,IPL; SMAT,2026-12-04,initials_verified:A Raghuvanshi
+RET-005,Abdul Samad,RETAINED_2027,8e514b4c,Abdul Samad,IPL; SMAT,2026-11-26,exact_comp
+RET-006,Anshul Kamboj,RETAINED_2027,fcc21ace,A Kamboj,IPL; SMAT,2026-05-21,initials_verified:A Kamboj
+RET-007,Auqib Dar,RETAINED_2027,7c3c0337,Auqib Nabi,IPL; SMAT,2026-05-24,curated_pin
+RET-008,Ashok Sharma,RETAINED_2027,50c09020,Ashok Sharma,IPL; T20I,2026-07-26,exact
+RET-009,Anukul Roy,RETAINED_2027,e4cdf230,AS Roy,IPL; SMAT,2026-11-26,initials_verified:AS Roy
+RET-010,Aiden Markram,RETAINED_2027,6a26221c,AK Markram,HUNDRED; IPL; SA20; T20I,2026-08-02,exact
+RET-011,Ayush Mhatre,RETAINED_2027,b2b4f545,A Mhatre,IPL,2026-04-18,initials_verified:A Mhatre
+RET-012,Axar Patel,RETAINED_2027,2e171977,AR Patel,IPL; SMAT; T20I,2026-10-30,initials_verified:AR Patel
+RET-013,Glenn Phillips,RETAINED_2027,9a46c4e5,GD Phillips,CPL; HUNDRED; IPL; LPL; MLC; SUPER_SMASH; T20I; T20_BLAST,2026-11-01,exact
+RET-014,Cameron Green,RETAINED_2027,eaa76d3c,C Green,BBL; IPL; T20I,2026-05-24,exact
+RET-015,Akash Singh,RETAINED_2027,b483905d,Akash Singh,IPL; SMAT,2026-05-19,exact
+RET-016,Dewald Brevis,RETAINED_2027,844e79d1,D Brevis,CPL; HUNDRED; IPL; MLC; SA20; T20I; T20_BLAST,2026-12-13,exact
+RET-017,David Miller,RETAINED_2027,d67d5f00,DA Miller,BBL; BPL; CPL; HUNDRED; ILT20; IPL; LPL; MLC; PSL; SA20; T20I; T20_BLAST,2026-12-13,exact
+RET-018,Gurnoor Singh Brar,RETAINED_2027,99258814,Gurnoor Brar,IPL,2023-04-28,initials_verified:Gurnoor Brar
+RET-019,Finn Allen,RETAINED_2027,bf74b130,FH Allen,BBL; HUNDRED; ILT20; IPL; MLC; PSL; SUPER_SMASH; T20I; T20_BLAST,2026-12-14,exact
+RET-020,Akshat Raghuwanshi,RETAINED_2027,d8d67045,Akshat Raghuwanshi,IPL; SMAT,2026-11-22,exact
+RET-021,Gurjapneet Singh,RETAINED_2027,cc61ee8f,Gurjapneet Singh,IPL; SMAT,2026-11-26,exact
+RET-022,KL Rahul,RETAINED_2027,b17e2f24,KL Rahul,IPL; SMAT; T20I,2026-05-24,exact
+RET-023,Harshal Patel,RETAINED_2027,f986ca1a,HV Patel,IPL; SMAT; T20I,2026-11-24,initials_verified:HV Patel
+RET-024,Harshit Rana,RETAINED_2027,77b1aa15,Harshit Rana,IPL; SMAT; T20I,2026-12-04,exact
+RET-025,Arjun Tendulkar,RETAINED_2027,44aac2f0,Arjun Tendulkar,IPL; SMAT,2026-05-23,exact
+RET-026,Jack Edwards,RETAINED_2027,f787e0eb,J Edwards,BBL; MLC; T20I,2026-12-02,exact
+RET-027,Kyle Jamieson,RETAINED_2027,68c56d09,KA Jamieson,IPL; PSL; SUPER_SMASH; T20I; T20_BLAST,2026-10-27,exact
+RET-028,Jason Holder,RETAINED_2027,0f721006,JO Holder,BBL; BPL; CPL; ILT20; IPL; MLC; PSL; SA20; SUPER_SMASH; T20I,2026-12-14,exact
+RET-029,Kartik Tyagi,RETAINED_2027,5d2eea49,Kartik Tyagi,IPL; SMAT,2026-11-26,exact
+RET-030,Arshin Kulkarni,RETAINED_2027,2d140b79,AA Kulkarni,IPL; SMAT,2026-11-26,initials_verified:AA Kulkarni
+RET-031,Jamie Overton,RETAINED_2027,59559bc2,J Overton,BBL; HUNDRED; ILT20; IPL; T20I; T20_BLAST,2026-12-02,exact
+RET-032,Lungisani Ngidi,RETAINED_2027,f834dcfc,L Ngidi,IPL; MLC; SA20; T20I,2026-05-24,initials_verified:L Ngidi
+RET-033,Jayant Yadav,RETAINED_2027,81049310,J Yadav,IPL; SMAT,2026-11-26,initials_verified:J Yadav
+RET-034,Manish Pandey,RETAINED_2027,93b4fc78,MK Pandey,IPL; SMAT; T20I,2026-11-26,initials_verified:MK Pandey
+RET-035,Ayush Badoni,RETAINED_2027,872b03f7,A Badoni,IPL; SMAT,2026-12-04,initials_verified:A Badoni
+RET-036,Kartik Sharma,RETAINED_2027,7b679de5,Kartik Sharma,IPL; SMAT,2026-12-04,curated_pin
+RET-037,Madhav Tiwari,RETAINED_2027,fb5f69e4,M Tiwari,IPL,2026-05-24,initials_verified:M Tiwari
+RET-038,Jos Buttler,RETAINED_2027,99b75528,JC Buttler,BBL; BPL; HUNDRED; IPL; SA20; T20I; T20_BLAST,2026-09-19,exact
+RET-039,Prashant Solanki,RETAINED_2027,c695b423,PH Solanki,IPL; SMAT,2026-11-26,initials_verified:PH Solanki
+RET-040,Digvesh Rathi,RETAINED_2027,13fc5c6d,DS Rathi,IPL; SMAT,2026-12-04,initials_verified:DS Rathi
+RET-041,Liam Livingstone,RETAINED_2027,50c6bc2b,LS Livingstone,BBL; HUNDRED; ILT20; IPL; PSL; SA20; T20I; T20_BLAST,2026-12-13,exact
+RET-042,Mukesh Kumar,RETAINED_2027,2cffab74,Mukesh Kumar,IPL; SMAT; T20I,2026-11-26,exact
+RET-043,Kagiso Rabada,RETAINED_2027,e62dd25d,K Rabada,IPL; MLC; SA20; T20I; T20_BLAST,2026-05-31,exact
+RET-044,Ramandeep Singh,RETAINED_2027,be24ead0,Ramandeep Singh,IPL; SMAT; T20I,2026-12-04,exact
+RET-045,Josh Inglis,RETAINED_2027,989889ff,JP Inglis,BBL; HUNDRED; IPL; MLC; T20I; T20_BLAST,2026-06-21,exact
+RET-046,Mukesh Choudhary,RETAINED_2027,765a4731,Mukesh Choudhary,IPL; SMAT,2026-11-26,exact
+RET-047,Prithvi Shaw,RETAINED_2027,8b3e9c7c,PP Shaw,IPL; SMAT; T20I,2026-11-26,initials_verified:PP Shaw
+RET-048,Kumar Kushagra,RETAINED_2027,57ca01b3,Kumar Kushagra,IPL; SMAT,2026-04-04,exact
+RET-049,Rinku Singh,RETAINED_2027,0a509d6b,RK Singh,IPL; SMAT; T20I,2026-07-26,initials_verified:RK Singh
+RET-050,Kuldeep Yadav,RETAINED_2027,8d2c70ad,Kuldeep Yadav,IPL; SMAT; T20I,2026-11-26,exact
+RET-051,Noor Ahmad,RETAINED_2027,efc04be7,Noor Ahmad,BBL; CPL; HUNDRED; ILT20; IPL; LPL; MLC; PSL; SA20,2026-12-14,exact
+RET-052,Rishabh Pant,RETAINED_2027,919a3be2,RR Pant,IPL; SMAT; T20I,2026-05-23,initials_verified:RR Pant
+RET-053,Manav Suthar,RETAINED_2027,025c4400,MJ Suthar,IPL; SMAT,2026-12-04,initials_verified:MJ Suthar
+RET-054,Rovman Powell,RETAINED_2027,650d5e49,R Powell,CPL; HUNDRED; ILT20; IPL; LPL; MLC; PSL; SA20; T20I,2026-12-14,exact
+RET-055,Mayank Yadav,RETAINED_2027,b1ad996b,MP Yadav,IPL; SMAT; T20I,2026-11-26,initials_verified:MP Yadav
+RET-056,Rahul Chahar,RETAINED_2027,2ed569a0,RD Chahar,IPL; SMAT; T20I,2026-11-26,initials_verified:RD Chahar
+RET-057,Sameer Rizvi,RETAINED_2027,f89d3b11,Sameer Rizvi,IPL; SMAT,2026-11-26,exact
+RET-058,Mohammad Siraj,RETAINED_2027,2f49c897,Mohammed Siraj,IPL; SMAT; T20I,2026-05-31,exact
+RET-059,Sarthak Ranjan,RETAINED_2027,d7cdefa9,Sarthak Ranjan,SMAT,2026-11-18,exact
+RET-060,Mitchell Marsh,RETAINED_RETIRED_2027,3d8feaf8,MR Marsh,BBL; HUNDRED; IPL; T20I,2026-12-12,exact
+RET-061,Ramakrishna Ghosh,RETAINED_2027,dee07622,RS Ghosh,IPL; SMAT,2026-11-22,initials_verified:RS Ghosh
+RET-062,Tripurana Vijay,RETAINED_2027,51ec3919,T Vijay,IPL; SMAT,2026-12-06,initials_verified:T Vijay
+RET-063,Mohd. Arshad Khan,RETAINED_2027,12314277,Arshad Khan; Arshad Khan (2),IPL; SMAT,2026-05-31,exact
+RET-064,Saurabh Dubey,RETAINED_2027,66317b81,Saurabh Dubey,SMAT,2016-01-08,exact
+RET-065,Mohsin Khan,RETAINED_2027,c33d8116,Mohsin Khan; Mohsin Khan (2),IPL; SMAT,2026-11-20,exact_recent
+RET-066,Ruturaj Gaikwad,RETAINED_2027,45a43fe2,RD Gaikwad,IPL; SMAT; T20I,2026-11-24,initials_verified:RD Gaikwad
+RET-067,Tristan Stubbs,RETAINED_2027,85b3fab2,T Stubbs,CPL; HUNDRED; IPL; SA20; T20I; T20_BLAST,2026-12-13,exact
+RET-068,Nishant Sindhu,RETAINED_2027,3cea23da,N Sindhu,IPL; SMAT,2026-11-26,initials_verified:N Sindhu
+RET-069,Sunil Narine,RETAINED_2027,9d430b40,SP Narine,BBL; BPL; CPL; HUNDRED; ILT20; IPL; MLC; PSL; SA20; T20I; T20_BLAST,2026-12-14,exact
+RET-070,Mukul Choudhary,RETAINED_2027,1c84109e,MD Choudhary,IPL; SMAT,2026-12-04,initials_verified:MD Choudhary
+RET-071,Sanju Samson,RETAINED_2027,a4cc73aa,SV Samson,IPL; SMAT; T20I,2026-12-04,initials_verified:SV Samson
+RET-072,Vipraj Nigam,RETAINED_2027,5ffc0565,V Nigam,IPL; SMAT,2026-05-08,initials_verified:V Nigam
+RET-073,Prasidh Krishna,RETAINED_2027,85e0cf10,M Prasidh Krishna,IPL; SMAT; T20I,2026-07-11,initials_verified:M Prasidh Krishna
+RET-074,Tim Seifert,RETAINED_2027,4663bd23,TL Seifert,BBL; CPL; HUNDRED; ILT20; IPL; LPL; MLC; PSL; SUPER_SMASH; T20I; T20_BLAST,2026-12-11,exact
+RET-075,Nicholas Pooran,RETAINED_2027,3241e3fd,N Pooran,BBL; BPL; CPL; HUNDRED; ILT20; IPL; MLC; PSL; SA20; T20I; T20_BLAST,2026-12-13,exact
+RET-076,Sarfaraz Khan,RETAINED_2027,f088b960,SN Khan,IPL; SMAT,2026-12-04,initials_verified:SN Khan
+RET-077,Zeeshan Ansari,RETAINED_2027,36619795,Zeeshan Ansari,IPL; SMAT,2026-11-20,exact
+RET-078,R. Sai Kishore,RETAINED_2027,c7a995d3,R Sai Kishore,IPL; SMAT; T20I,2026-11-26,exact
+RET-079,Vaibhav Arora,RETAINED_2027,7c3b3b78,VG Arora,IPL; SMAT,2026-05-13,initials_verified:VG Arora
+RET-080,Prince Yadav,RETAINED_2027,80b2fb19,Prince Yadav,IPL; SMAT; T20I,2026-12-04,exact
+RET-081,Shivam Dube,RETAINED_2027,a4e37e47,S Dube,IPL; SMAT; T20I,2026-12-04,initials_verified:S Dube
+RET-082,Rahul Tewatia,RETAINED_2027,39a2dfa8,R Tewatia,IPL; SMAT,2026-11-26,initials_verified:R Tewatia
+RET-083,Varun Chakaravarthy,RETAINED_2027,5b7ab5a9,CV Varun,IPL; SMAT; T20I,2026-11-14,exact
+RET-084,Sam Curran,RETAINED_2027,e94915e6,SM Curran,BBL; HUNDRED; ILT20; IPL; SA20; SUPER_SMASH; T20I; T20_BLAST,2026-12-02,exact
+RET-085,Shreyas Gopal,RETAINED_2027,7a8bd078,S Gopal,IPL; SMAT,2024-04-18,initials_verified:S Gopal
+RET-086,Rashid Khan,RETAINED_2027,5f547c8b,Rashid Khan,BBL; BPL; CPL; HUNDRED; ILT20; IPL; MLC; PSL; SA20; T20I; T20_BLAST,2026-12-13,exact_comp
+RET-087,Shahbaz Ahmed,RETAINED_2027,f9e6e7ef,Shahbaz Ahmed,IPL; SMAT; T20I,2026-11-14,exact
+RET-088,Urvil Patel,RETAINED_2027,cf59b3f0,Urvil Patel,IPL; SMAT,2026-11-26,exact
+RET-089,Sai Sudharsan,RETAINED_2027,d5130a30,B Sai Sudharsan,IPL; SMAT; T20I,2026-05-31,exact
+RET-090,Shubman Gill,RETAINED_2027,b4b99816,Shubman Gill,IPL; SMAT; T20I,2026-05-31,exact
+RET-091,Tom Banton,RETAINED_2027,25f7b7d6,T Banton,BBL; BPL; HUNDRED; ILT20; IPL; LPL; PSL; T20I; T20_BLAST,2026-12-11,exact
+RET-092,Washington Sundar,RETAINED_2027,f19ccfad,Washington Sundar,IPL; SMAT; T20I,2026-10-03,exact
+RET-093,Arshdeep Singh,RETAINED_2027,244048f6,Arshdeep Singh,IPL; SMAT; T20I,2026-11-01,exact
+RET-094,Azmatullah Omarzai,RETAINED_2027,8f6dd463,Azmatullah Omarzai,BPL; ILT20; IPL; LPL; PSL; SA20,2026-12-10,exact
+RET-095,Aman Rao Perala,RETAINED_2027,d25e7bb5,Aman Rao,SMAT,2026-11-26,exact
+RET-096,Abhinandan Singh,RETAINED_2027,82c10dac,Abhinandan Singh,IPL; SMAT,2026-11-26,exact
+RET-097,Abhishek Sharma,RETAINED_2027,f29185a1,Abhishek Sharma,IPL; SMAT; T20I,2026-12-04,exact
+RET-098,Ashwani Kumar,RETAINED_2027,d45c29b1,Ashwani Kumar,IPL; SMAT,2026-04-29,exact
+RET-099,Ben Dwarshuis,RETAINED_2027,e1b9f3a9,BJ Dwarshuis,BBL; HUNDRED; IPL; MLC; PSL; T20I; T20_BLAST,2026-11-27,exact
+RET-100,Brijesh Sharma,RETAINED_2027,133bbd61,Brijesh Sharma,IPL; SMAT,2026-11-26,exact
+RET-101,Bhuvneshwar Kumar,RETAINED_2027,2e81a32d,B Kumar,IPL; SMAT; T20I,2026-11-24,initials_verified:B Kumar
+RET-102,Aniket Verma,RETAINED_2027,a3b0600d,Aniket Verma,IPL; SMAT,2026-11-24,exact
+RET-103,Corbin Bosch,RETAINED_2027,172dff15,C Bosch,CPL; IPL; MLC; SA20; T20I,2026-07-05,exact
+RET-104,Cooper Connolly,RETAINED_2027,fe366f34,C Connolly,BBL; IPL; MLC; T20I,2026-12-12,exact
+RET-105,Dasun Shanaka,RETAINED_2027,3ff033bb,MD Shanaka,BPL; CPL; ILT20; IPL; LPL; MLC; PSL; T20I,2026-10-13,exact
+RET-106,Devdutt Padikkal,RETAINED_2027,2c25d4f5,D Padikkal,IPL; SMAT; T20I,2026-05-31,initials_verified:D Padikkal
+RET-107,Brydon Carse,RETAINED_2027,cad40f5e,BA Carse,HUNDRED; SA20; T20I; T20_BLAST,2026-08-14,exact
+RET-108,Jasprit Bumrah,RETAINED_2027,462411b3,JJ Bumrah,IPL; SMAT; T20I,2026-10-03,initials_verified:JJ Bumrah
+RET-109,Hardik Pandya,RETAINED_2027,dbe50b21,HH Pandya,IPL; SMAT; T20I,2026-05-24,initials_verified:HH Pandya
+RET-110,Dhruv Jurel,RETAINED_2027,bcf325d2,Dhruv Jurel,IPL; SMAT; T20I,2026-05-29,exact
+RET-111,Jacob Duffy,RETAINED_2027,dadbdb68,JA Duffy,HUNDRED; IPL; SUPER_SMASH; T20I; T20_BLAST,2026-11-01,exact
+RET-112,Eshan Malinga,RETAINED_2027,5750bcb4,E Malinga,IPL; LPL; SA20; T20I,2026-10-13,exact
+RET-113,Mitchell Santner,RETAINED_2027,e4a0deae,MJ Santner,CPL; HUNDRED; IPL; MLC; SUPER_SMASH; T20I; T20_BLAST,2026-11-01,exact
+RET-114,Harnoor Pannu,RETAINED_2027,,,,,unmatched
+RET-115,Donovan Ferreira,RETAINED_2027,f0af99a7,D Ferreira,CPL; HUNDRED; IPL; MLC; SA20; T20I; T20_BLAST,2026-12-13,exact
+RET-116,Jitesh Sharma,RETAINED_2027,800d2d97,JM Sharma,IPL; SMAT; T20I,2026-12-06,initials_verified:JM Sharma
+RET-117,Harsh Dubey,RETAINED_2027,25228673,Harsh Dubey,IPL; SMAT,2026-12-04,exact
+RET-118,Naman Dhir,RETAINED_2027,fffa744b,Naman Dhir,IPL; SMAT; T20I,2026-12-04,exact
+RET-119,Harpreet Brar,RETAINED_2027,c05edf8e,Harpreet Brar,IPL; SMAT,2026-11-30,exact
+RET-120,Jofra Archer,RETAINED_2027,5574750c,JC Archer,BBL; BPL; HUNDRED; IPL; PSL; SA20; T20I; T20_BLAST,2026-09-19,exact
+RET-121,Jordan Cox,RETAINED_2027,ff154ecd,JM Cox,BBL; HUNDRED; ILT20; LPL; PSL; SA20; T20I; T20_BLAST,2026-11-29,exact
+RET-122,Heinrich Klaasen,RETAINED_2027,235c2bb6,H Klaasen,CPL; HUNDRED; ILT20; IPL; MLC; SA20; T20I,2026-12-13,exact
+RET-123,Quinton de Kock,RETAINED_2027,372455c4,Q de Kock,BBL; CPL; HUNDRED; IPL; MLC; SA20; T20I,2026-09-16,exact
+RET-124,Marco Jansen,RETAINED_RETIRED_2027,81c36ee9,M Jansen,HUNDRED; IPL; MLC; SA20; T20I,2026-08-12,exact
+RET-125,Lhuan-dre Pretorius,RETAINED_2027,60aa2db3,LG Pretorius,HUNDRED; IPL; MLC; SA20; T20I; T20_BLAST,2026-09-04,initials_verified:LG Pretorius
+RET-126,Josh Hazlewood,RETAINED_2027,03806cf8,JR Hazlewood,BBL; IPL; T20I,2026-05-31,exact
+RET-127,Ishan Kishan,RETAINED_2027,752f7486,Ishan Kishan,IPL; SMAT; T20I,2026-11-01,exact
+RET-128,Raghu Sharma,RETAINED_2027,5b615e7c,Raghu Sharma,IPL; SMAT,2026-12-04,exact
+RET-129,Marcus Stoinis,RETAINED_2027,d9273ee7,MP Stoinis,BBL; HUNDRED; ILT20; IPL; MLC; SA20; T20I; T20_BLAST,2026-12-10,exact
+RET-130,Manimaran Siddharth,RETAINED_2027,cf0ccafa,M Siddharth,IPL; SMAT,2026-11-24,exact
+RET-131,Kanishk Chouhan,RETAINED_2027,4014f320,K Chouhan,SMAT,2026-11-26,initials_verified:K Chouhan
+RET-132,Khaleel Ahmed,RETAINED_2027,a2f46292,KK Ahmed,IPL; SMAT; T20I,2026-04-14,initials_verified:KK Ahmed
+RET-133,Raj Angad Bawa,RETAINED_2027,ba6b2f91,RA Bawa,IPL; SMAT,2026-05-14,initials_verified:RA Bawa
+RET-134,Musheer Khan,RETAINED_2027,d621b427,Musheer Khan,IPL; SMAT,2026-12-04,exact
+RET-135,Mohammed Shami,RETAINED_2027,8cf9814c,Mohammed Shami,IPL; SMAT; T20I,2026-11-26,exact
+RET-136,Krunal Pandya,RETAINED_2027,5b8c830e,KH Pandya,IPL; SMAT; T20I,2026-12-06,initials_verified:KH Pandya
+RET-137,Krains Fuletra,RETAINED_2027,49c05e35,KB Fuletra,SMAT,2026-11-26,initials_verified:KB Fuletra
+RET-138,Rohit Sharma,RETAINED_2027,740742ef,RG Sharma,IPL; T20I,2026-05-24,curated_pin
+RET-139,Prabhsimran Singh,RETAINED_2027,9418198b,P Simran Singh,IPL; SMAT,2026-12-04,initials_verified:P Simran Singh
+RET-140,Nandre Burger,RETAINED_2027,465aa633,N Burger,IPL; LPL; MLC; SA20; T20I,2026-06-20,exact
+RET-141,Nuwan Thushara,RETAINED_2027,ee1b6c27,N Thushara,ILT20; IPL; LPL; PSL; SA20; T20I,2026-10-13,exact
+RET-142,Nathan Ellis,RETAINED_2027,9eb1455b,NT Ellis,BBL; HUNDRED; IPL; T20I; T20_BLAST,2026-08-14,exact
+RET-143,Ryan Rickelton,RETAINED_2027,e66732f8,RD Rickelton,HUNDRED; IPL; MLC; SA20; T20I,2026-08-14,exact
+RET-144,Priyansh Arya,RETAINED_2027,b5797845,Priyansh Arya,IPL; SMAT,2026-12-04,exact
+RET-145,Ravi Bishnoi,RETAINED_2027,df064e1a,Ravi Bishnoi,IPL; SMAT; T20I,2026-11-26,exact
+RET-146,Phil Salt,RETAINED_2027,3d284ca3,PD Salt,BBL; CPL; HUNDRED; ILT20; IPL; LPL; PSL; SA20; T20I; T20_BLAST,2026-12-14,exact
+RET-147,Nitish Kumar Reddy,RETAINED_2027,aad0c365,Nithish Kumar Reddy,IPL; SMAT; T20I,2026-12-06,curated_pin
+RET-148,Shardul Thakur,RETAINED_2027,1abb78f8,SN Thakur,IPL; SMAT; T20I,2026-12-04,initials_verified:SN Thakur
+RET-149,Shashank Singh,RETAINED_2027,26989d80,Shashank Singh,IPL; SMAT,2026-11-24,exact_comp
+RET-150,Ravindra Jadeja,RETAINED_2027,fe93fd9d,RA Jadeja,IPL; T20I,2026-05-29,initials_verified:RA Jadeja
+RET-151,Rajat Patidar,RETAINED_2027,c740ea83,RM Patidar,IPL; SMAT,2026-11-26,initials_verified:RM Patidar
+RET-152,Pat Cummins,RETAINED_2027,ded9240e,PJ Cummins,BBL; IPL; MLC; T20I,2026-05-27,exact
+RET-153,Sherfane Rutherford,RETAINED_2027,d014d5ac,SE Rutherford,BBL; BPL; CPL; HUNDRED; ILT20; IPL; LPL; MLC; PSL; SA20; T20I,2026-12-13,exact
+RET-154,Shreyas Iyer,RETAINED_2027,85ec8e33,SS Iyer,IPL; SMAT; T20I,2026-12-02,initials_verified:SS Iyer
+RET-155,Riyan Parag,RETAINED_2027,04a418e8,R Parag,IPL; SMAT; T20I,2026-05-29,initials_verified:R Parag
+RET-156,Rasikh Dar,RETAINED_2027,b8527c3d,Rasikh Salam,IPL; SMAT,2026-12-06,exact
+RET-157,Praful Hinge,RETAINED_2027,ece7b6b3,PP Hinge,IPL; SMAT,2026-11-26,initials_verified:PP Hinge
+RET-158,Suryakumar Yadav,RETAINED_2027,271f83cd,SA Yadav,IPL; SMAT; T20I,2026-12-04,exact
+RET-159,Suryansh Shedge,RETAINED_2027,970ddd24,Suryansh Shedge,IPL; SMAT; T20I,2026-12-04,exact
+RET-160,Sandeep Sharma,RETAINED_2027,ce820073,Sandeep Sharma,IPL; SMAT; T20I,2026-11-20,exact
+RET-161,Romario Shepherd,RETAINED_2027,c5aef772,R Shepherd,BPL; CPL; ILT20; IPL; MLC; SA20; T20I,2026-12-13,exact
+RET-162,Sakib Hussain,RETAINED_2027,280fff14,Sakib Hussain,IPL; SMAT,2026-05-27,exact
+RET-163,Tilak Varma,RETAINED_2027,b0482a1d,Tilak Varma,IPL; SMAT; T20I,2026-11-01,exact
+RET-164,Vishnu Vinod,RETAINED_2027,0494fa6e,Vishnu Vinod,IPL; SMAT,2026-12-04,exact
+RET-165,Shubham Dubey,RETAINED_2027,6b2ff18f,SB Dubey,IPL; SMAT,2026-12-04,initials_verified:SB Dubey
+RET-166,Suyash Sharma,RETAINED_2027,9440ef41,Suyash Sharma,IPL; SMAT,2026-12-04,exact
+RET-167,Salil Arora,RETAINED_2027,d7423da1,S Arora; Salil Arora,IPL; SMAT,2026-12-04,curated_pin
+RET-168,Will Jacks,RETAINED_2027,9caf69a1,WG Jacks,BBL; BPL; HUNDRED; ILT20; IPL; PSL; SA20; T20I; T20_BLAST,2026-11-21,exact
+RET-169,Vyshak Vijaykumar,RETAINED_2027,54e52590,Vijaykumar Vyshak,IPL; SMAT,2026-11-20,exact
+RET-170,Sushant Mishra,RETAINED_2027,92500ad5,SS Mishra,IPL; SMAT,2026-11-24,initials_verified:SS Mishra
+RET-171,Tim David,RETAINED_2027,f1f99156,TH David,BBL; BPL; CPL; HUNDRED; ILT20; IPL; MLC; PSL; SA20; T20I; T20_BLAST,2026-12-02,exact
+RET-172,Shivang Kumar,RETAINED_2027,7b44eb3e,Shivang Kumar,IPL; SMAT,2026-11-26,exact
+RET-173,Xavier Bartlett,RETAINED_2027,3b53243a,XC Bartlett,BBL; IPL; MLC; T20I; T20_BLAST,2026-07-16,exact
+RET-174,Vaibhav Sooryavanshi,RETAINED_2027,470f446b,V Suryavanshi,IPL; SMAT; T20I,2026-11-14,curated_pin
+RET-175,Venkatesh Iyer,RETAINED_2027,a24be938,VR Iyer,IPL; SMAT; T20I,2026-05-31,initials_verified:VR Iyer
+RET-176,Smaran Ravichandran,RETAINED_2027,c1e53c3f,R Smaran,IPL; SMAT,2026-11-26,curated_pin
+RET-177,Yash Thakur,RETAINED_2027,4b31f3a3,Yash Thakur,IPL; SMAT; T20I,2026-12-04,exact
+RET-178,Yash Raj Punja,RETAINED_2027,02dfebbe,Yash Raj Punja,IPL; SMAT,2026-11-22,exact
+RET-179,Vicky Ostwal,RETAINED_2027,996e8568,VK Ostwal,SMAT,2026-11-26,initials_verified:VK Ostwal
+RET-180,T. Natarajan,RETAINED_2027,ce794613,T Natarajan,IPL; SMAT; T20I,2026-05-05,exact
+RET-181,Yuzvendra Chahal,RETAINED_2027,57ee1fde,YS Chahal,IPL; SMAT; T20I,2026-11-26,initials_verified:YS Chahal
+RET-182,Yashasvi Jaiswal,RETAINED_2027,6c19c6e5,YBK Jaiswal,IPL; SMAT; T20I,2026-05-29,initials_verified:YBK Jaiswal
+RET-183,Virat Kohli,RETAINED_2027,ba607b88,V Kohli,IPL; T20I,2026-05-31,initials_verified:V Kohli
+RET-184,Yash Dayal,RETAINED_2027,7210d461,Yash Dayal,IPL; SMAT,2026-11-24,exact

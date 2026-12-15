@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #080d18;
+    color: #f2f4f8;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #080d18;
+    color: #f2f4f8;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom editorial scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080d18;
+}
+::-webkit-scrollbar-thumb {
+  background: #1d2f4a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #16b9e8;
+}
+
+/* Blueprint grid utility for Signature Animation 02 */
+.blueprint-grid {
+  background-color: #0b1628;
+  background-image:
+    linear-gradient(rgba(22, 185, 232, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 185, 232, 0.16) 1px, transparent 1px),
+    linear-gradient(rgba(22, 185, 232, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 185, 232, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px, 48px 48px, 12px 12px, 12px 12px;
+}
+
+/* Hide scrollbars cleanly for mobile horizontal snap carousels */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

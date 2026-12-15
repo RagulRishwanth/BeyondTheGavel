@@ -1,0 +1,11 @@
+﻿team_code,team_name,remaining_purse_crore,available_slots,available_overseas_slots,baseline_purse_crore_2026_11_18,purse_change_crore,baseline_slots_2026_11_18,slots_change,baseline_overseas_slots_2026_11_18,overseas_slots_change,as_of_date,source_id,status
+CSK,Chennai Super Kings,28.05,6,2,28.05,0.0,6,0,2,0,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+DC,Delhi Capitals,39.5,9,4,39.5,0.0,9,0,4,0,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+GT,Gujarat Titans,8.75,3,2,8.75,0.0,3,0,2,0,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+KKR,Kolkata Knight Riders,41.65,8,3,41.65,0.0,8,0,3,0,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+LSG,Lucknow Super Giants,50.85,8,4,47.45,3.4,7,1,3,1,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+MI,Mumbai Indians,30.25,9,2,30.25,0.0,9,0,2,0,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+PBKS,Punjab Kings,25.6,7,3,18.6,7.0,6,1,2,1,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+RR,Rajasthan Royals,27.05,6,3,27.05,0.0,6,0,3,0,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+RCB,Royal Challengers Bengaluru,14.15,5,1,14.15,0.0,5,0,1,0,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline
+SRH,Sunrisers Hyderabad,40.15,7,3,40.15,0.0,7,0,3,0,2026-12-15,SRC-SPORTSTAR-2026-12-15,latest_reported_working_baseline

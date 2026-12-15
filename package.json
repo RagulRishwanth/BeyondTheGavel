@@ -1,0 +1,12 @@
+{
+  "name": "beyond-the-gavel-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beyond the Gavel — IPL 2027 Auction Intelligence & Media Platform",
+  "scripts": {
+    "dev": "npm --prefix website run dev",
+    "build": "npm --prefix website run build",
+    "start": "npm --prefix website run start",
+    "pipeline": "python scripts/validate_players.py && python scripts/process_cricsheet.py && python scripts/build_features.py && python scripts/train_valuation.py && python scripts/build_team_requirements.py && python scripts/run_auction_simulation.py && python scripts/generate_exports.py"
+  }
+}

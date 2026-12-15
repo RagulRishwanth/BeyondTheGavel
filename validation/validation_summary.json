@@ -1,0 +1,97 @@
+{
+  "snapshot_date": "2026-12-15",
+  "official_auction_pdf_rows_extracted": 282,
+  "unique_auction_serials": 282,
+  "unique_player_names": 282,
+  "missing_player_names": 0,
+  "missing_base_prices": 0,
+  "base_price_counts_lakh": {
+    "30": 196,
+    "40": 4,
+    "50": 6,
+    "75": 26,
+    "100": 16,
+    "125": 2,
+    "150": 7,
+    "200": 25
+  },
+  "country_counts": {
+    "New Zealand": 11,
+    "Australia": 10,
+    "India": 208,
+    "Sri Lanka": 9,
+    "West Indies": 9,
+    "England": 10,
+    "South Africa": 16,
+    "Afghanistan": 6,
+    "USA": 2,
+    "Zimbabwe": 1
+  },
+  "role_counts": {
+    "BATTER": 49,
+    "ALL-ROUNDER": 99,
+    "WICKETKEEPER": 28,
+    "BOWLER": 106
+  },
+  "official_retained_rows_parsed": 184,
+  "official_released_rows_parsed": 89,
+  "active_retained_after_confirmed_retirements": 182,
+  "active_overseas_retained_after_confirmed_retirements": 53,
+  "retained_team_counts_after_withdrawals": {
+    "CSK": 19,
+    "DC": 16,
+    "GT": 22,
+    "KKR": 17,
+    "LSG": 17,
+    "MI": 16,
+    "PBKS": 18,
+    "RR": 19,
+    "RCB": 20,
+    "SRH": 18
+  },
+  "retained_overseas_team_counts_after_withdrawals": {
+    "CSK": 6,
+    "LSG": 4,
+    "GT": 6,
+    "KKR": 5,
+    "DC": 4,
+    "PBKS": 5,
+    "MI": 6,
+    "RR": 5,
+    "SRH": 5,
+    "RCB": 7
+  },
+  "latest_reported_purse_total_crore": 306.0,
+  "latest_reported_slots_total": 68,
+  "latest_reported_overseas_slots_total": 27,
+  "excluded_from_active_auction_predictions": 2,
+  "partial_availability_candidates": 1,
+  "official_released_list_count_check": true,
+  "active_auction_candidate_rows": 280,
+  "auction_withdrawal_exclusions": 2,
+  "partial_availability_names": [
+    "Pathum Nissanka"
+  ],
+  "auction_list_validation_pass": true,
+  "purse_arithmetic_validation_pass": true,
+  "important_limitation": "The 282 names and fields are extracted from the official 3 Dec list. A post-list withdrawal check was performed against current reporting, but the absence of a withdrawal report is not proof of confirmed individual availability. Remaining entries are marked listed_official_no_withdrawal_identified, not guaranteed_available.",
+  "official_category_counts_from_bcci_announcement": {
+    "capped_indian": 12,
+    "capped_overseas": 64,
+    "uncapped_indian": 196,
+    "uncapped_overseas_including_associate": 10
+  },
+  "source_pdf_set_count": 39,
+  "official_released_team_counts": {
+    "CSK": 11,
+    "DC": 9,
+    "GT": 6,
+    "KKR": 12,
+    "LSG": 7,
+    "MI": 13,
+    "PBKS": 6,
+    "RR": 9,
+    "RCB": 6,
+    "SRH": 10
+  }
+}

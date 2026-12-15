@@ -1,0 +1,17 @@
+event_id,player_id,player_name,event_type,event_date,team_code,contract_value_crore,auction_pool_effect,squad_effect,purse_effect_crore,verification,source_id
+EVT-001,RET-124,Marco Jansen,ipl_retirement_after_retention,2026-11-30,PBKS,7.0,not_in_282_final_auction_list,remove_from_active_retained_squad,7.0,reported_and_fee_restoration_confirmed,SRC-JANSEN-RETIREMENT;SRC-JANSEN-FEE-RESTORE
+EVT-002,RET-060,Mitchell Marsh,ipl_retirement_after_retention,2026-12-13,LSG,3.4,not_in_282_final_auction_list,remove_from_active_retained_squad,3.4,reported_and_fee_restoration_confirmed,SRC-MARSH-RETIREMENT;SRC-MARSH-FEE-RESTORE
+EVT-003,IPL27-003,Jake Fraser-McGurk,auction_withdrawal_after_final_list,2026-12-14,,,exclude_from_auction_predictions,none,0,reported_by_multiple_reputable_outlets,SRC-JFM-WITHDRAWAL
+EVT-004,REL-024,Travis Head,released_before_final_retention_list,2026-11-18,SRH,,not_in_final_282_list,already_absent_from_retained_squad,0,official_release_list_and_media_reports,SRC-IPL-RELEASE-PDF;SRC-HEAD-OPT-OUT
+EVT-005,REL-007,Mitchell Starc,released_before_final_retention_list,2026-11-18,DC,,not_in_final_282_list,already_absent_from_retained_squad,0,official_release_list_and_media_reports,SRC-IPL-RELEASE-PDF;SRC-STARC-OPT-OUT
+EVT-006,IPL27-017,Kusal Mendis,reported_auction_withdrawal_after_final_list,2026-12-13,,,exclude_from_active_predictions_pending_formal_reinstatement,none,0,withdrawal_reported; 15 Dec reporting says re-entry request rejected by PSL,SRC-KUSAL-MENDIS-WITHDRAWAL;SRC-KUSAL-MENDIS-REENTRY-UPDATE
+EVT-007,IPL27-005,Pathum Nissanka,partial_availability_after_psl_commitment,2026-12-15,,,retain_as_candidate_with_partial_availability_flag,none,0,reported remaining in auction; availability expected after PSL concludes 2027-05-02,SRC-NISSANKA-AVAILABILITY-IT
+EVT-008,IPL27-002,Daryl Mitchell,auction_withdrawal_after_final_list,2026-12-14,,,exclude_from_auction_predictions,none,0,reported_by_multiple_reputable_outlets_lahore_qalandars_psl,SRC-DARYL-MITCHELL-PSL
+EVT-009,IPL27-075,Michael Bracewell,partial_availability_after_psl_commitment,2026-12-15,,,retain_as_candidate_with_partial_availability_flag,none,0,peshawar_zalmi_psl_signing_available_post_2027_05_02,SRC-BRACEWELL-PARTIAL
+EVT-010,REL-018,Jacob Bethell,injury_ruled_out_released,2026-11-18,RCB,2.6,not_in_final_282_list,released_before_auction,0,knee_surgery_ruled_out_of_ipl_2027,SRC-BETHELL-INJURY
+EVT-011,REL-012,Matthew Short,psl_direct_signing_not_in_auction,2026-11-23,CSK,1.5,not_in_final_282_list,released_before_auction,0,psl_rawalpindiz_direct_signing,SRC-PSL12-DIRECT-SIGNINGS
+EVT-012,REL-017,Lockie Ferguson,psl_direct_signing_not_in_auction,2026-11-23,PBKS,2.0,not_in_final_282_list,released_before_auction,0,psl_quetta_gladiators_direct_signing,SRC-PSL12-DIRECT-SIGNINGS
+EVT-013,REL-011,Matt Henry,psl_direct_signing_not_in_auction,2026-11-23,CSK,2.0,not_in_final_282_list,released_before_auction,0,psl_islamabad_united_direct_signing,SRC-PSL12-DIRECT-SIGNINGS
+EVT-014,REL-023,Kamindu Mendis,psl_direct_signing_not_in_auction,2026-11-23,SRH,0.75,not_in_final_282_list,released_before_auction,0,psl_lahore_qalandars_direct_signing,SRC-PSL12-DIRECT-SIGNINGS
+EVT-015,EXT-001,Sikandar Raza,declined_auction_invitation_psl_commitment,2026-12-14,,,not_in_final_282_list,none,0,declined_bcci_invite_for_lahore_qalandars,SRC-SIKANDAR-RAZA-PSL
+EVT-016,REL-014,MS Dhoni,ipl_retirement_released,2026-11-18,CSK,4.0,not_in_final_282_list,released_retired,0,retired_from_ipl_playing_role,SRC-DHONI-RAHANE-RETIREMENT

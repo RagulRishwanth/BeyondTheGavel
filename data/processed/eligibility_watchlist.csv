@@ -1,0 +1,4 @@
+﻿player_name,issue,treatment,status,source_id
+Kusal Mendis,"Reported withdrawal after PSL deal; re-entry request reportedly denied by PSL, despite inclusion in 3 Dec official list",Exclude from active predictions as of 15 Dec unless BCCI publishes a formal reinstatement. Preserve official list row.,reported_withdrawal_reentry_not_confirmed,SRC-KUSAL-MENDIS-WITHDRAWAL
+Pathum Nissanka,Remains in auction pool but PSL deal means partial availability after 2 May 2027,Keep in candidate pool but apply partial-availability penalty and flag team schedule risk.,partial_availability_confirmed_by_reporting,SRC-NISSANKA-AVAILABILITY
+Jake Fraser-McGurk,Reported withdrawal after final list,Exclude from predictions; preserve row in historical official-list snapshot.,confirmed_withdrawal,SRC-JFM-WITHDRAWAL

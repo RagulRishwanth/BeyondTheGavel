@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+website/node_modules/
+
+# Next.js build output
+website/.next/
+website/out/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large re-downloadable Cricsheet raw archives (reproducible via scripts/collect_sources.py)
+data/raw/cricsheet/*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.env
+.env*.local
+*.log

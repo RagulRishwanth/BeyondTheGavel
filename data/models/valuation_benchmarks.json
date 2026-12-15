@@ -1,0 +1,191 @@
+{
+  "training_transactions_total": 273,
+  "temporal_split": {
+    "train_cohort": "2025_MEGA_CYCLE",
+    "train_n": 191,
+    "test_cohort": "2026_MINI_CYCLE",
+    "test_n": 82,
+    "models": {
+      "MedianRoleBaseline": {
+        "n": 82,
+        "mae_crore": 2.901,
+        "rmse_crore": 4.622,
+        "r2_crore": -0.263,
+        "r2_log_scale": -0.711
+      },
+      "RidgeRegression": {
+        "n": 82,
+        "mae_crore": 1.637,
+        "rmse_crore": 3.705,
+        "r2_crore": 0.188,
+        "r2_log_scale": 0.391
+      },
+      "RandomForest": {
+        "n": 82,
+        "mae_crore": 1.665,
+        "rmse_crore": 3.878,
+        "r2_crore": 0.111,
+        "r2_log_scale": 0.224
+      },
+      "GradientBoosting": {
+        "n": 82,
+        "mae_crore": 1.676,
+        "rmse_crore": 3.85,
+        "r2_crore": 0.123,
+        "r2_log_scale": 0.267
+      },
+      "Ridge_RF_Blend": {
+        "n": 82,
+        "mae_crore": 1.611,
+        "rmse_crore": 3.754,
+        "r2_crore": 0.167,
+        "r2_log_scale": 0.379
+      }
+    }
+  },
+  "five_fold_cv": {
+    "total_n": 273,
+    "models": {
+      "MedianRoleBaseline": {
+        "n": 273,
+        "mae_crore": 3.697,
+        "rmse_crore": 6.236,
+        "r2_crore": -0.222,
+        "r2_log_scale": -0.14
+      },
+      "RidgeRegression": {
+        "n": 273,
+        "mae_crore": 2.334,
+        "rmse_crore": 3.924,
+        "r2_crore": 0.516,
+        "r2_log_scale": 0.652
+      },
+      "RandomForest": {
+        "n": 273,
+        "mae_crore": 2.196,
+        "rmse_crore": 3.804,
+        "r2_crore": 0.545,
+        "r2_log_scale": 0.643
+      },
+      "GradientBoosting": {
+        "n": 273,
+        "mae_crore": 2.159,
+        "rmse_crore": 3.78,
+        "r2_crore": 0.551,
+        "r2_log_scale": 0.66
+      },
+      "Ridge_RF_Blend": {
+        "n": 273,
+        "mae_crore": 2.207,
+        "rmse_crore": 3.776,
+        "r2_crore": 0.552,
+        "r2_log_scale": 0.676
+      }
+    },
+    "selected_ml_model": "Ridge_RF_Blend",
+    "best_single_model": "GradientBoosting"
+  },
+  "cv_by_role": {
+    "ALL-ROUNDER": {
+      "n": 56,
+      "mae_crore": 1.811,
+      "rmse_crore": 3.88,
+      "r2_crore": 0.452,
+      "r2_log_scale": 0.622
+    },
+    "BATTER": {
+      "n": 79,
+      "mae_crore": 2.134,
+      "rmse_crore": 3.441,
+      "r2_crore": 0.656,
+      "r2_log_scale": 0.733
+    },
+    "PACE_BOWLER": {
+      "n": 78,
+      "mae_crore": 2.232,
+      "rmse_crore": 3.578,
+      "r2_crore": 0.464,
+      "r2_log_scale": 0.605
+    },
+    "SPINNER": {
+      "n": 26,
+      "mae_crore": 1.622,
+      "rmse_crore": 2.989,
+      "r2_crore": 0.71,
+      "r2_log_scale": 0.84
+    },
+    "WICKETKEEPER": {
+      "n": 34,
+      "mae_crore": 3.418,
+      "rmse_crore": 5.093,
+      "r2_crore": 0.446,
+      "r2_log_scale": 0.575
+    }
+  },
+  "cv_by_price_bracket": {
+    "VALUE_<1.5Cr": {
+      "n": 118,
+      "mae_crore": 0.78,
+      "rmse_crore": 1.404,
+      "r2_crore": -23.892,
+      "r2_log_scale": -5.908
+    },
+    "MID_1.5_to_6Cr": {
+      "n": 87,
+      "mae_crore": 1.615,
+      "rmse_crore": 2.213,
+      "r2_crore": -2.332,
+      "r2_log_scale": -1.519
+    },
+    "MARQUEE_>=6Cr": {
+      "n": 68,
+      "mae_crore": 5.44,
+      "rmse_crore": 6.895,
+      "r2_crore": -1.215,
+      "r2_log_scale": -2.845
+    }
+  },
+  "top_rf_features": [
+    [
+      "log_ipl_matches",
+      0.4552
+    ],
+    [
+      "log_r3_matches",
+      0.1733
+    ],
+    [
+      "overall_quality",
+      0.1167
+    ],
+    [
+      "experience",
+      0.0793
+    ],
+    [
+      "is_capped",
+      0.0612
+    ],
+    [
+      "batting_rating",
+      0.0179
+    ],
+    [
+      "sample_conf",
+      0.0167
+    ],
+    [
+      "consistency",
+      0.0164
+    ],
+    [
+      "bowling_rating",
+      0.0164
+    ],
+    [
+      "recent_form",
+      0.0157
+    ]
+  ],
+  "empirical_q72_log_residual": 0.515
+}

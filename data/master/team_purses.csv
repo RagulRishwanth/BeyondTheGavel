@@ -1,0 +1,11 @@
+team_code,team_name,primary_color,secondary_color,salary_cap_crore,active_retained_count,active_overseas_count,retired_after_retention_count,released_count,active_retained_spend_crore,pdf_18_nov_retention_deduction_crore,pdf_18_nov_purse_crore,working_baseline_purse_crore,purse_delta_vs_18_nov_pdf_crore,available_slots,available_overseas_slots,max_squad_size,max_overseas_players,as_of_date,source_id,reconciliation_note
+CSK,Chennai Super Kings,#F9CD05,#004BA0,130.0,19,6,0,11,99.95,2.0,28.05,28.05,0.0,6,2,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Matches 18 Nov official retention PDF and 15 Dec working baseline.
+DC,Delhi Capitals,#004C93,#EF1B23,130.0,16,4,0,9,85.0,5.5,39.5,39.5,0.0,9,4,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Matches 18 Nov official retention PDF and 15 Dec working baseline.
+GT,Gujarat Titans,#1B2133,#D4AF37,130.0,22,6,0,6,121.25,0.0,8.75,8.75,0.0,3,2,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Matches 18 Nov official retention PDF and 15 Dec working baseline.
+KKR,Kolkata Knight Riders,#3A225D,#D4AF37,130.0,17,5,0,12,82.35,6.0,41.65,41.65,0.0,8,3,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Matches 18 Nov official retention PDF and 15 Dec working baseline.
+LSG,Lucknow Super Giants,#0057E2,#F28C28,130.0,17,4,1,7,79.15,0.0,47.45,50.85,3.4,8,4,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Restored +₹3.40 Cr after Mitchell Marsh IPL retirement.
+MI,Mumbai Indians,#004BA0,#D1AB3E,130.0,16,6,0,13,97.4,0.0,32.6,30.25,-2.35,9,2,25,8,2026-12-15,SRC-MI-PURSE-REVISION,Adjusted by -₹2.35 Cr from 18 Nov PDF (₹32.60 Cr -> ₹30.25 Cr) per BCCI retention/trade revisions.
+PBKS,Punjab Kings,#DD1F2D,#D4AF37,130.0,18,5,1,6,104.4,0.0,18.6,25.6,7.0,7,3,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Restored +₹7.00 Cr after Marco Jansen IPL retirement.
+RR,Rajasthan Royals,#EA1A85,#254AA5,130.0,19,5,0,9,102.95,0.0,27.05,27.05,0.0,6,3,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Matches 18 Nov official retention PDF and 15 Dec working baseline.
+RCB,Royal Challengers Bengaluru,#EC1C24,#111827,130.0,20,7,0,6,115.85,0.0,14.15,14.15,0.0,5,1,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Matches 18 Nov official retention PDF and 15 Dec working baseline.
+SRH,Sunrisers Hyderabad,#FF822A,#1E1E1E,130.0,18,5,0,10,89.85,0.0,40.15,40.15,0.0,7,3,25,8,2026-12-15,SRC-SPORTSTAR-2026-12-15,Matches 18 Nov official retention PDF and 15 Dec working baseline.

@@ -1,0 +1,50 @@
+{
+  "release_version": "v1.0_2026-12-15",
+  "product": "BEYOND THE GAVEL \u2014 IPL 2027 Pre-Auction Prediction Freeze",
+  "immutable": true,
+  "dataset_snapshot_date": "2026-12-15",
+  "auction_event": "TATA IPL 2027 Mini-Auction \u2014 16 December 2026, 11:00 AM IST, ITC Grand Goa",
+  "frozen_at_utc": "2026-12-15T13:31:34.142927+00:00",
+  "frozen_at_ist": "2026-12-15T19:01:34.142927+05:30",
+  "dataset_version": "foundation_v1.0_plus_cricsheet_2026-12-15",
+  "model_configuration": {
+    "rating_engine": "Empirical Bayes sample-size shrunk multi-phase role index (0-100)",
+    "valuation_model": "Ridge_RF_Blend on log1p(salary_crore) trained on n=273 BCCI contracts + mini-auction scarcity/availability adjustment",
+    "auction_simulator": "Set-order ascending multi-franchise English auction + SciPy HiGHS MILP cross-check",
+    "playing_xi_optimizer": "SciPy HiGHS Integer Programming with hard eligibility, <=4 overseas, specialist WK, and >=5 bowling constraints",
+    "scenarios": {
+      "conservative": {
+        "wtp_scale": 0.83,
+        "marquee_premium": 0.9,
+        "max_purse_share_single": 0.34
+      },
+      "balanced": {
+        "wtp_scale": 1.0,
+        "marquee_premium": 1.12,
+        "max_purse_share_single": 0.42
+      },
+      "aggressive": {
+        "wtp_scale": 1.18,
+        "marquee_premium": 1.32,
+        "max_purse_share_single": 0.5
+      }
+    }
+  },
+  "file_count": 14,
+  "sha256_checksums": {
+    "conservative.csv": "bee567afe996e736e3b2f5fb1a7fa93aa73007683841cd527712db93ea7fa76d",
+    "balanced.csv": "d16b8bb3243a592347d04734a9925b5bf6291ffe8efdeb1cbd5aee0d0d623a15",
+    "aggressive.csv": "99de05066cca338b1067a92fc05b33d6f6aab32103b3e80afceab29bd8509352",
+    "bidding_battles.csv": "7fa4393f958fb77419ca11da09bc1b7c40886ce4ab207cc71db9d4155ed80e11",
+    "unsold_watch.csv": "2678a5ac6b6bb87dcf6a1d975672dd310d9a8fa974107a8e54b6ab8b5376e50a",
+    "predicted_playing_xis.json": "4361995b07bf53ba57d7af3d7a634bf52fe43b7bc8c70d1c261fbfc54152f942",
+    "player_ratings.csv": "9e36991f08224b0a2e2ab6178f0945cbdcaf2a46abe802fd1cb66355e5b5150a",
+    "player_valuations.csv": "0ba4de30dd1283af79bd819200dda84f70fbfae14acb9b0808418673ab6da5a0",
+    "valuation_benchmarks.json": "5f627687c9058ce5cabb78b6f204d596e51a4d7199507e04ee4b027c92ee4741",
+    "team_requirements.csv": "2286c4f5ec01b7e5831c8b9935b2f7eac153caf7260074b4570af0b67b6d8a76",
+    "team_purses.csv": "4010c0f2aafc26dfdde24d8da088290d1031a43b2ea1f3d0f484dad2d10b7544",
+    "player_eligibility.csv": "4ac6263972b7e1f23beda0c773b5017a6ccd14504aa6dce190b4e8ac82cb3a5f",
+    "source_registry_verified.csv": "749d8800c2aaf5723c7435a198380652f1e96bc0b80654eb90b2f21ad8e5e594",
+    "predictions_summary.json": "61a8d39c53174794a89e739ca02d5b9963eab2acea3c836c34d24ed66ee03002"
+  }
+}

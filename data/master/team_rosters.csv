@@ -1,0 +1,274 @@
+team_code,team_name,player_id,player_name,roster_event_type,is_active_squad,is_overseas,is_traded_in,contract_salary_crore,primary_role,secondary_role,batting_hand,bowling_type,is_specialist_wk,in_2027_auction_list,notes
+CSK,Chennai Super Kings,RET-001,Akeal Hosein,ACTIVE_RETAINED,True,True,False,2.0,Spinner,Lower-Order Batter,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-002,Ashutosh Sharma,ACTIVE_RETAINED,True,False,False,3.8,Finisher,Middle-Order Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-003,Anuj Rawat,ACTIVE_RETAINED,True,False,False,0.3,Wicketkeeper-Batter,Top-Order Batter,LHB,None,True,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-004,Angkrish Raghuvanshi,ACTIVE_RETAINED,True,False,False,3.0,Top-Order Batter,Opener,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-005,Abdul Samad,ACTIVE_RETAINED,True,False,False,4.2,Finisher,Middle-Order Batter,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-006,Anshul Kamboj,ACTIVE_RETAINED,True,False,False,3.4,Fast Bowler,Pace All-Rounder,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-007,Auqib Dar,ACTIVE_RETAINED,True,False,False,8.4,Fast Bowler,Pace All-Rounder,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-008,Ashok Sharma,ACTIVE_RETAINED,True,False,False,0.9,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-009,Anukul Roy,ACTIVE_RETAINED,True,False,False,0.4,Spin All-Rounder,Spinner,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-010,Aiden Markram,ACTIVE_RETAINED,True,True,False,2.0,Top-Order Batter,Spin All-Rounder,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-011,Ayush Mhatre,ACTIVE_RETAINED,True,False,False,0.3,Opener,Top-Order Batter,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-012,Axar Patel,ACTIVE_RETAINED,True,False,False,16.5,Spin All-Rounder,Spinner,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-013,Glenn Phillips,ACTIVE_RETAINED,True,True,False,2.0,Middle-Order Batter,Spin All-Rounder,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-014,Cameron Green,ACTIVE_RETAINED,True,True,False,25.2,Pace All-Rounder,Top-Order Batter,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-015,Akash Singh,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-016,Dewald Brevis,ACTIVE_RETAINED,True,True,False,2.2,Middle-Order Batter,Finisher,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-017,David Miller,ACTIVE_RETAINED,True,True,False,2.0,Finisher,Middle-Order Batter,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-018,Gurnoor Singh Brar,ACTIVE_RETAINED,True,False,False,1.3,Fast Bowler,Powerplay Pace,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-019,Finn Allen,ACTIVE_RETAINED,True,True,False,2.0,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-020,Akshat Raghuwanshi,ACTIVE_RETAINED,True,False,False,2.2,Middle-Order Batter,Top-Order Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-021,Gurjapneet Singh,ACTIVE_RETAINED,True,False,False,2.2,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-022,KL Rahul,ACTIVE_RETAINED,True,False,False,14.0,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-023,Harshal Patel,ACTIVE_RETAINED,True,False,True,4.0,Death-Over Specialist,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-024,Harshit Rana,ACTIVE_RETAINED,True,False,False,4.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-025,Arjun Tendulkar,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Pace All-Rounder,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-026,Jack Edwards,ACTIVE_RETAINED,True,True,True,3.0,Pace All-Rounder,Middle-Order Batter,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-027,Kyle Jamieson,ACTIVE_RETAINED,True,True,False,2.0,Fast Bowler,Pace All-Rounder,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-028,Jason Holder,ACTIVE_RETAINED,True,True,False,7.0,Pace All-Rounder,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-029,Kartik Tyagi,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-030,Arshin Kulkarni,ACTIVE_RETAINED,True,False,False,0.3,Pace All-Rounder,Opener,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-031,Jamie Overton,ACTIVE_RETAINED,True,True,False,1.5,Pace All-Rounder,Finisher,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-032,Lungisani Ngidi,ACTIVE_RETAINED,True,True,False,2.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-033,Jayant Yadav,ACTIVE_RETAINED,True,False,False,0.75,Spin All-Rounder,Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-034,Manish Pandey,ACTIVE_RETAINED,True,False,False,0.75,Middle-Order Batter,Specialist Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-035,Ayush Badoni,ACTIVE_RETAINED,True,False,False,4.0,Middle-Order Batter,Finisher,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-036,Kartik Sharma,ACTIVE_RETAINED,True,False,False,14.2,Wicketkeeper-Batter,Finisher,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-037,Madhav Tiwari,ACTIVE_RETAINED,True,False,False,0.4,Pace All-Rounder,Lower-Order Batter,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-038,Jos Buttler,ACTIVE_RETAINED,True,True,False,15.75,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-039,Prashant Solanki,ACTIVE_RETAINED,True,False,False,0.3,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-040,Digvesh Rathi,ACTIVE_RETAINED,True,False,False,0.3,Spinner,Mystery Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-041,Liam Livingstone,ACTIVE_RETAINED,True,True,True,6.0,Spin All-Rounder,Finisher,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-042,Mukesh Kumar,ACTIVE_RETAINED,True,False,False,8.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-043,Kagiso Rabada,ACTIVE_RETAINED,True,True,False,10.75,Fast Bowler,Death-Over Specialist,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-044,Ramandeep Singh,ACTIVE_RETAINED,True,False,False,4.0,Finisher,Pace All-Rounder,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-045,Josh Inglis,ACTIVE_RETAINED,True,True,False,8.6,Wicketkeeper-Batter,Top-Order Batter,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-046,Mukesh Choudhary,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Powerplay Pace,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-047,Prithvi Shaw,ACTIVE_RETAINED,True,False,False,0.75,Opener,Specialist Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-048,Kumar Kushagra,ACTIVE_RETAINED,True,False,False,0.65,Wicketkeeper-Batter,Middle-Order Batter,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-049,Rinku Singh,ACTIVE_RETAINED,True,False,False,13.0,Finisher,Middle-Order Batter,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-050,Kuldeep Yadav,ACTIVE_RETAINED,True,False,True,13.25,Spinner,Wrist Spinner,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-051,Noor Ahmad,ACTIVE_RETAINED,True,True,False,10.0,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-052,Rishabh Pant,ACTIVE_RETAINED,True,False,True,15.0,Wicketkeeper-Batter,Middle-Order Batter,LHB,None,True,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-053,Manav Suthar,ACTIVE_RETAINED,True,False,False,0.3,Spinner,Spin All-Rounder,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-054,Rovman Powell,ACTIVE_RETAINED,True,True,False,1.5,Finisher,Middle-Order Batter,RHB,Part-Time Pace,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-055,Mayank Yadav,ACTIVE_RETAINED,True,False,False,11.0,Fast Bowler,Express Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-056,Rahul Chahar,ACTIVE_RETAINED,True,False,False,5.2,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-057,Sameer Rizvi,ACTIVE_RETAINED,True,False,False,0.95,Finisher,Middle-Order Batter,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-058,Mohammad Siraj,ACTIVE_RETAINED,True,False,False,12.25,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-059,Sarthak Ranjan,ACTIVE_RETAINED,True,False,False,0.3,Opener,Top-Order Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-060,Mitchell Marsh,RETIRED_AFTER_RETENTION,False,True,False,3.4,Pace All-Rounder,Top-Order Batter,RHB,Pace,False,False,Retained by LSG; subsequently announced IPL retirement. Fee restored to LSG purse.
+CSK,Chennai Super Kings,RET-061,Ramakrishna Ghosh,ACTIVE_RETAINED,True,False,False,0.3,Pace All-Rounder,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-062,Tripurana Vijay,ACTIVE_RETAINED,True,False,False,0.3,Spin All-Rounder,Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-063,Mohd. Arshad Khan,ACTIVE_RETAINED,True,False,False,1.3,Pace All-Rounder,Fast Bowler,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-064,Saurabh Dubey,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-065,Mohsin Khan,ACTIVE_RETAINED,True,False,False,4.0,Fast Bowler,Death-Over Specialist,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-066,Ruturaj Gaikwad,ACTIVE_RETAINED,True,False,False,18.0,Opener,Top-Order Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-067,Tristan Stubbs,ACTIVE_RETAINED,True,True,False,10.0,Finisher,Middle-Order Batter,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-068,Nishant Sindhu,ACTIVE_RETAINED,True,False,False,0.3,Spin All-Rounder,Middle-Order Batter,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-069,Sunil Narine,ACTIVE_RETAINED,True,True,False,12.0,Spin All-Rounder,Opener,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-070,Mukul Choudhary,ACTIVE_RETAINED,True,False,False,2.6,Wicketkeeper-Batter,Middle-Order Batter,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-071,Sanju Samson,ACTIVE_RETAINED,True,False,False,18.0,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-072,Vipraj Nigam,ACTIVE_RETAINED,True,False,False,0.5,Spin All-Rounder,Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-073,Prasidh Krishna,ACTIVE_RETAINED,True,False,False,9.5,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-074,Tim Seifert,ACTIVE_RETAINED,True,True,False,1.5,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-075,Nicholas Pooran,ACTIVE_RETAINED,True,True,False,21.0,Wicketkeeper-Batter,Middle-Order Batter,LHB,None,True,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-076,Sarfaraz Khan,ACTIVE_RETAINED,True,False,False,0.75,Middle-Order Batter,Finisher,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+DC,Delhi Capitals,RET-077,Zeeshan Ansari,ACTIVE_RETAINED,True,False,True,0.4,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-078,R. Sai Kishore,ACTIVE_RETAINED,True,False,False,2.0,Spinner,Spin All-Rounder,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-079,Vaibhav Arora,ACTIVE_RETAINED,True,False,False,1.8,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-080,Prince Yadav,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-081,Shivam Dube,ACTIVE_RETAINED,True,False,False,12.0,Middle-Order Batter,Pace All-Rounder,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-082,Rahul Tewatia,ACTIVE_RETAINED,True,False,False,4.0,Finisher,Spin All-Rounder,LHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+KKR,Kolkata Knight Riders,RET-083,Varun Chakaravarthy,ACTIVE_RETAINED,True,False,False,12.0,Spinner,Mystery Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-084,Sam Curran,ACTIVE_RETAINED,True,True,True,2.4,Pace All-Rounder,Death-Over Specialist,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-085,Shreyas Gopal,ACTIVE_RETAINED,True,False,False,0.3,Spinner,Spin All-Rounder,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-086,Rashid Khan,ACTIVE_RETAINED,True,True,False,18.0,Spinner,Spin All-Rounder,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+LSG,Lucknow Super Giants,RET-087,Shahbaz Ahmed,ACTIVE_RETAINED,True,False,False,2.4,Spin All-Rounder,Middle-Order Batter,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,RET-088,Urvil Patel,ACTIVE_RETAINED,True,False,False,0.3,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-089,Sai Sudharsan,ACTIVE_RETAINED,True,False,False,8.5,Opener,Top-Order Batter,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-090,Shubman Gill,ACTIVE_RETAINED,True,False,False,16.5,Opener,Top-Order Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-091,Tom Banton,ACTIVE_RETAINED,True,True,False,2.0,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+GT,Gujarat Titans,RET-092,Washington Sundar,ACTIVE_RETAINED,True,False,False,3.2,Spin All-Rounder,Middle-Order Batter,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-093,Arshdeep Singh,ACTIVE_RETAINED,True,False,True,18.0,Death-Over Specialist,Fast Bowler,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-094,Azmatullah Omarzai,ACTIVE_RETAINED,True,True,False,2.4,Pace All-Rounder,Middle-Order Batter,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-095,Aman Rao Perala,ACTIVE_RETAINED,True,False,False,0.3,Middle-Order Batter,Top-Order Batter,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-096,Abhinandan Singh,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-097,Abhishek Sharma,ACTIVE_RETAINED,True,False,False,14.0,Opener,Spin All-Rounder,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-098,Ashwani Kumar,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Powerplay Pace,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-099,Ben Dwarshuis,ACTIVE_RETAINED,True,True,False,4.4,Fast Bowler,Death-Over Specialist,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-100,Brijesh Sharma,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-101,Bhuvneshwar Kumar,ACTIVE_RETAINED,True,False,False,10.75,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-102,Aniket Verma,ACTIVE_RETAINED,True,False,False,0.3,Middle-Order Batter,Finisher,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-103,Corbin Bosch,ACTIVE_RETAINED,True,True,False,0.75,Pace All-Rounder,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-104,Cooper Connolly,ACTIVE_RETAINED,True,True,False,3.0,Spin All-Rounder,Middle-Order Batter,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-105,Dasun Shanaka,ACTIVE_RETAINED,True,True,False,2.0,Pace All-Rounder,Finisher,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-106,Devdutt Padikkal,ACTIVE_RETAINED,True,False,False,2.0,Top-Order Batter,Opener,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-107,Brydon Carse,ACTIVE_RETAINED,True,True,False,1.0,Fast Bowler,Pace All-Rounder,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-108,Jasprit Bumrah,ACTIVE_RETAINED,True,False,False,18.0,Death-Over Specialist,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-109,Hardik Pandya,ACTIVE_RETAINED,True,False,True,18.0,Pace All-Rounder,Finisher,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-110,Dhruv Jurel,ACTIVE_RETAINED,True,False,False,14.0,Wicketkeeper-Batter,Finisher,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-111,Jacob Duffy,ACTIVE_RETAINED,True,True,False,2.0,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-112,Eshan Malinga,ACTIVE_RETAINED,True,True,False,1.2,Death-Over Specialist,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-113,Mitchell Santner,ACTIVE_RETAINED,True,True,False,2.0,Spin All-Rounder,Spinner,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-114,Harnoor Pannu,ACTIVE_RETAINED,True,False,False,0.3,Opener,Top-Order Batter,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-115,Donovan Ferreira,ACTIVE_RETAINED,True,True,False,1.0,Wicketkeeper-Batter,Finisher,RHB,Part-Time Spin,True,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-116,Jitesh Sharma,ACTIVE_RETAINED,True,False,False,11.0,Wicketkeeper-Batter,Finisher,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-117,Harsh Dubey,ACTIVE_RETAINED,True,False,False,0.3,Spin All-Rounder,Spinner,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-118,Naman Dhir,ACTIVE_RETAINED,True,False,False,5.25,Middle-Order Batter,Finisher,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-119,Harpreet Brar,ACTIVE_RETAINED,True,False,False,1.5,Spin All-Rounder,Spinner,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-120,Jofra Archer,ACTIVE_RETAINED,True,True,False,12.5,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-121,Jordan Cox,ACTIVE_RETAINED,True,True,False,0.75,Wicketkeeper-Batter,Middle-Order Batter,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-122,Heinrich Klaasen,ACTIVE_RETAINED,True,True,False,23.0,Wicketkeeper-Batter,Finisher,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-123,Quinton de Kock,ACTIVE_RETAINED,True,True,False,1.0,Wicketkeeper-Batter,Opener,LHB,None,True,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-124,Marco Jansen,RETIRED_AFTER_RETENTION,False,True,False,7.0,Pace All-Rounder,Fast Bowler,RHB,Pace,False,False,Retained by PBKS; subsequently announced IPL retirement. Fee restored to PBKS purse.
+RR,Rajasthan Royals,RET-125,Lhuan-dre Pretorius,ACTIVE_RETAINED,True,True,False,0.3,Wicketkeeper-Batter,Opener,LHB,None,True,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-126,Josh Hazlewood,ACTIVE_RETAINED,True,True,False,12.5,Fast Bowler,Death-Over Specialist,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-127,Ishan Kishan,ACTIVE_RETAINED,True,False,False,11.25,Wicketkeeper-Batter,Opener,LHB,None,True,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-128,Raghu Sharma,ACTIVE_RETAINED,True,False,False,0.3,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-129,Marcus Stoinis,ACTIVE_RETAINED,True,True,False,11.0,Pace All-Rounder,Finisher,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-130,Manimaran Siddharth,ACTIVE_RETAINED,True,False,True,0.75,Spinner,Powerplay Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-131,Kanishk Chouhan,ACTIVE_RETAINED,True,False,False,0.3,Spin All-Rounder,Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-132,Khaleel Ahmed,ACTIVE_RETAINED,True,False,True,4.8,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-133,Raj Angad Bawa,ACTIVE_RETAINED,True,False,False,0.3,Pace All-Rounder,Lower-Order Batter,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-134,Musheer Khan,ACTIVE_RETAINED,True,False,False,0.3,Spin All-Rounder,Top-Order Batter,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-135,Mohammed Shami,ACTIVE_RETAINED,True,False,True,8.0,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-136,Krunal Pandya,ACTIVE_RETAINED,True,False,False,5.75,Spin All-Rounder,Middle-Order Batter,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-137,Krains Fuletra,ACTIVE_RETAINED,True,False,False,0.3,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-138,Rohit Sharma,ACTIVE_RETAINED,True,False,False,16.3,Opener,Specialist Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-139,Prabhsimran Singh,ACTIVE_RETAINED,True,False,False,4.0,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-140,Nandre Burger,ACTIVE_RETAINED,True,True,False,3.5,Fast Bowler,Powerplay Pace,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-141,Nuwan Thushara,ACTIVE_RETAINED,True,True,False,1.6,Death-Over Specialist,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-142,Nathan Ellis,ACTIVE_RETAINED,True,True,True,2.0,Death-Over Specialist,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-143,Ryan Rickelton,ACTIVE_RETAINED,True,True,False,1.0,Wicketkeeper-Batter,Opener,LHB,None,True,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-144,Priyansh Arya,ACTIVE_RETAINED,True,False,False,3.8,Opener,Specialist Batter,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-145,Ravi Bishnoi,ACTIVE_RETAINED,True,False,False,7.2,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-146,Phil Salt,ACTIVE_RETAINED,True,True,False,11.5,Wicketkeeper-Batter,Opener,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-147,Nitish Kumar Reddy,ACTIVE_RETAINED,True,False,False,6.0,Pace All-Rounder,Middle-Order Batter,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-148,Shardul Thakur,ACTIVE_RETAINED,True,False,False,2.0,Pace All-Rounder,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-149,Shashank Singh,ACTIVE_RETAINED,True,False,False,5.5,Finisher,Middle-Order Batter,RHB,Part-Time Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-150,Ravindra Jadeja,ACTIVE_RETAINED,True,False,False,14.0,Spin All-Rounder,Finisher,LHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-151,Rajat Patidar,ACTIVE_RETAINED,True,False,False,11.0,Middle-Order Batter,Top-Order Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-152,Pat Cummins,ACTIVE_RETAINED,True,True,False,18.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-153,Sherfane Rutherford,ACTIVE_RETAINED,True,True,False,2.6,Finisher,Middle-Order Batter,LHB,Part-Time Pace,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-154,Shreyas Iyer,ACTIVE_RETAINED,True,False,False,26.75,Middle-Order Batter,Top-Order Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-155,Riyan Parag,ACTIVE_RETAINED,True,False,False,14.0,Middle-Order Batter,Spin All-Rounder,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-156,Rasikh Dar,ACTIVE_RETAINED,True,False,False,6.0,Death-Over Specialist,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-157,Praful Hinge,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-158,Suryakumar Yadav,ACTIVE_RETAINED,True,False,False,16.35,Middle-Order Batter,Specialist Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-159,Suryansh Shedge,ACTIVE_RETAINED,True,False,False,0.3,Pace All-Rounder,Finisher,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-160,Sandeep Sharma,ACTIVE_RETAINED,True,False,False,4.0,Death-Over Specialist,Fast Bowler,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-161,Romario Shepherd,ACTIVE_RETAINED,True,True,False,1.5,Pace All-Rounder,Finisher,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-162,Sakib Hussain,ACTIVE_RETAINED,True,False,False,0.3,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-163,Tilak Varma,ACTIVE_RETAINED,True,False,False,8.0,Middle-Order Batter,Top-Order Batter,LHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-164,Vishnu Vinod,ACTIVE_RETAINED,True,False,False,0.95,Wicketkeeper-Batter,Middle-Order Batter,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-165,Shubham Dubey,ACTIVE_RETAINED,True,False,False,0.8,Finisher,Middle-Order Batter,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-166,Suyash Sharma,ACTIVE_RETAINED,True,False,False,2.6,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-167,Salil Arora,ACTIVE_RETAINED,True,False,False,1.5,Wicketkeeper-Batter,Middle-Order Batter,RHB,None,True,False,Listed in official 18 Nov retention PDF.
+MI,Mumbai Indians,RET-168,Will Jacks,ACTIVE_RETAINED,True,True,False,5.25,Top-Order Batter,Spin All-Rounder,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-169,Vyshak Vijaykumar,ACTIVE_RETAINED,True,False,False,1.8,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-170,Sushant Mishra,ACTIVE_RETAINED,True,False,False,0.9,Fast Bowler,Powerplay Pace,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-171,Tim David,ACTIVE_RETAINED,True,True,False,3.0,Finisher,Middle-Order Batter,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-172,Shivang Kumar,ACTIVE_RETAINED,True,False,False,0.3,Middle-Order Batter,Spin All-Rounder,RHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-173,Xavier Bartlett,ACTIVE_RETAINED,True,True,False,0.8,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-174,Vaibhav Sooryavanshi,ACTIVE_RETAINED,True,False,False,1.1,Opener,Top-Order Batter,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-175,Venkatesh Iyer,ACTIVE_RETAINED,True,False,False,7.0,Middle-Order Batter,Pace All-Rounder,LHB,Part-Time Pace,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-176,Smaran Ravichandran,ACTIVE_RETAINED,True,False,False,0.3,Middle-Order Batter,Top-Order Batter,LHB,Part-Time Spin,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-177,Yash Thakur,ACTIVE_RETAINED,True,False,False,1.6,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-178,Yash Raj Punja,ACTIVE_RETAINED,True,False,False,0.3,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-179,Vicky Ostwal,ACTIVE_RETAINED,True,False,False,0.3,Spinner,Spin All-Rounder,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+SRH,Sunrisers Hyderabad,RET-180,T. Natarajan,ACTIVE_RETAINED,True,False,True,5.0,Death-Over Specialist,Fast Bowler,LHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+PBKS,Punjab Kings,RET-181,Yuzvendra Chahal,ACTIVE_RETAINED,True,False,False,18.0,Spinner,Wrist Spinner,RHB,Spin,False,False,Listed in official 18 Nov retention PDF.
+RR,Rajasthan Royals,RET-182,Yashasvi Jaiswal,ACTIVE_RETAINED,True,False,False,18.0,Opener,Specialist Batter,LHB,None,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-183,Virat Kohli,ACTIVE_RETAINED,True,False,False,21.0,Opener,Top-Order Batter,RHB,None,False,False,Listed in official 18 Nov retention PDF.
+RCB,Royal Challengers Bengaluru,RET-184,Yash Dayal,ACTIVE_RETAINED,True,False,False,5.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Listed in official 18 Nov retention PDF.
+CSK,Chennai Super Kings,REL-001,Akash Madhwal,RELEASED,False,False,False,0.3,Specialist Batter,,RHB,None,False,False,Released from CSK
+DC,Delhi Capitals,IPL27-048,Abishek Porel,RELEASED,False,False,False,4.0,Wicketkeeper-Batter,Opener,LHB,Spin,True,True,Released from DC (PDF spelling: Abhishek Porel)
+GT,Gujarat Titans,IPL27-016,Connor Esterhuizen,RELEASED,False,True,False,0.75,Wicketkeeper-Batter,Middle-Order Batter,RHB,None,True,True,Released from GT
+KKR,Kolkata Knight Riders,REL-002,Ajinkya Rahane,RELEASED,False,False,False,1.5,Top-Order Batter,Middle-Order Batter,RHB,None,False,False,Released from KKR
+LSG,Lucknow Super Giants,IPL27-021,Anrich Nortje,RELEASED,False,True,False,2.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,True,Released from LSG
+CSK,Chennai Super Kings,IPL27-245,Aman Khan,RELEASED,False,False,False,0.4,Pace All-Rounder,Finisher,RHB,Pace,False,True,Released from CSK
+DC,Delhi Capitals,IPL27-142,Ajay Mandal,RELEASED,False,False,False,0.3,Middle-Order Batter,Top-Order Batter,LHB,Part-Time Spin,False,True,Released from DC
+GT,Gujarat Titans,REL-003,Luke Wood,RELEASED,False,True,False,0.75,Specialist Batter,,RHB,None,False,False,Released from GT
+KKR,Kolkata Knight Riders,IPL27-020,Akash Deep,RELEASED,False,False,False,1.0,Fast Bowler,Powerplay Pace,RHB,Pace,False,True,Released from KKR
+LSG,Lucknow Super Giants,IPL27-022,Avesh Khan,RELEASED,False,False,False,9.75,Death-Over Specialist,Fast Bowler,RHB,Pace,False,True,Released from LSG
+CSK,Chennai Super Kings,IPL27-010,Dian Forrester,RELEASED,False,True,False,0.75,Pace All-Rounder,Finisher,LHB,Pace,False,True,Released from CSK
+DC,Delhi Capitals,IPL27-188,Dushmantha Chameera,RELEASED,False,True,False,0.75,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from DC
+GT,Gujarat Titans,IPL27-114,Ishant Sharma,RELEASED,False,False,False,0.75,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from GT
+KKR,Kolkata Knight Riders,IPL27-135,Blessing Muzarabani,RELEASED,False,True,False,1.5,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from KKR
+LSG,Lucknow Super Giants,REL-004,George Linde,RELEASED,False,True,False,1.0,Specialist Batter,,RHB,None,False,False,Released from LSG
+CSK,Chennai Super Kings,IPL27-168,Kuldip Yadav,RELEASED,False,False,False,0.3,Fast Bowler,Powerplay/Middle Pace,LHB,Pace,False,True,Released from CSK
+DC,Delhi Capitals,IPL27-004,Karun Nair,RELEASED,False,False,False,0.5,Top-Order Batter,Middle-Order Batter,RHB,Part-Time Spin,False,True,Released from DC
+GT,Gujarat Titans,REL-005,Kulwant Khejroliya,RELEASED,False,False,False,0.3,Specialist Batter,,RHB,None,False,False,Released from GT
+KKR,Kolkata Knight Riders,IPL27-227,Daksh Kamra,RELEASED,False,False,False,0.3,Spin All-Rounder,Middle-Order Batter,RHB,Spin,False,True,Released from KKR
+LSG,Lucknow Super Giants,IPL27-032,Himmat Singh,RELEASED,False,False,False,0.3,Middle-Order Batter,Top-Order Batter,RHB,Part-Time Spin,False,True,Released from LSG
+CSK,Chennai Super Kings,REL-006,Macneil Noronha,RELEASED,False,False,False,0.3,Specialist Batter,,RHB,None,False,False,Released from CSK
+DC,Delhi Capitals,REL-007,Mitchell Starc,RELEASED,False,True,False,11.75,Fast Bowler,Death-Over Specialist,LHB,Pace,False,False,Released from DC
+GT,Gujarat Titans,REL-008,Prithviraj Yarra,RELEASED,False,False,False,0.3,Specialist Batter,,RHB,None,False,False,Released from GT
+KKR,Kolkata Knight Riders,REL-009,Luvnith Sisodia,RELEASED,False,False,False,0.3,Specialist Batter,,RHB,None,False,False,Released from KKR
+LSG,Lucknow Super Giants,REL-010,Matthew Breetzke,RELEASED,False,True,False,0.75,Specialist Batter,,RHB,None,False,False,Released from LSG
+CSK,Chennai Super Kings,REL-011,Matt Henry,RELEASED,False,True,False,2.0,Fast Bowler,Powerplay Pace,RHB,Pace,False,False,Released from CSK
+DC,Delhi Capitals,IPL27-034,Nitish Rana,RELEASED,False,False,False,4.2,Middle-Order Batter,Top-Order Batter,LHB,Part-Time Spin,False,True,Released from DC
+GT,Gujarat Titans,IPL27-037,Shahrukh Khan,RELEASED,False,False,False,4.0,Finisher,Middle-Order Batter,RHB,Part-Time Spin,False,True,Released from GT
+KKR,Kolkata Knight Riders,IPL27-025,Matheesha Pathirana,RELEASED,False,True,False,18.0,Death-Over Specialist,Fast Bowler,RHB,Pace,False,True,Released from KKR
+LSG,Lucknow Super Giants,IPL27-059,Naman Tiwari,RELEASED,False,False,False,1.0,Fast Bowler,Powerplay/Middle Pace,LHB,Pace,False,True,Released from LSG
+CSK,Chennai Super Kings,REL-012,Matthew Short,RELEASED,False,True,False,1.5,Opener,Spin All-Rounder,RHB,Spin,False,False,Released from CSK
+DC,Delhi Capitals,IPL27-005,Pathum Nissanka,RELEASED,False,True,False,4.0,Opener,Top-Order Batter,RHB,None,False,True,Released from DC
+KKR,Kolkata Knight Riders,REL-013,Mustafizur Rahman,RELEASED,False,True,False,9.2,Death-Over Specialist,Fast Bowler,LHB,Pace,False,False,Released from KKR
+LSG,Lucknow Super Giants,IPL27-015,Wanindu Hasaranga,RELEASED,False,True,False,2.0,Spin All-Rounder,Spinner,RHB,Spin,False,True,Released from LSG
+CSK,Chennai Super Kings,REL-014,MS Dhoni,RELEASED,False,False,False,4.0,Wicketkeeper-Batter,Finisher,RHB,None,True,False,Released from CSK
+DC,Delhi Capitals,REL-015,Rehan Ahmed,RELEASED,False,True,False,0.75,Specialist Batter,,RHB,None,False,False,Released from DC
+KKR,Kolkata Knight Riders,REL-016,Navdeep Saini,RELEASED,False,False,False,0.75,Specialist Batter,,RHB,None,False,False,Released from KKR
+CSK,Chennai Super Kings,IPL27-045,Prashant Veer,RELEASED,False,False,False,14.2,Spin All-Rounder,Finisher,LHB,Spin,False,True,Released from CSK
+DC,Delhi Capitals,IPL27-036,Sahil Parakh,RELEASED,False,False,False,0.3,Middle-Order Batter,Top-Order Batter,LHB,Part-Time Spin,False,True,Released from DC
+KKR,Kolkata Knight Riders,IPL27-013,Rachin Ravindra,RELEASED,False,True,False,2.0,Opener,Spin All-Rounder,LHB,Spin,False,True,Released from KKR
+CSK,Chennai Super Kings,IPL27-086,Spencer Johnson,RELEASED,False,True,False,1.5,Fast Bowler,Death-Over Specialist,LHB,Pace,False,True,Released from CSK
+KKR,Kolkata Knight Riders,IPL27-018,Rahul Tripathi,RELEASED,False,False,False,0.75,Top-Order Batter,Occasional Wicketkeeper,RHB,None,False,True,Released from KKR
+CSK,Chennai Super Kings,IPL27-186,Zak Foulkes,RELEASED,False,True,False,0.75,Pace All-Rounder,Finisher,RHB,Pace,False,True,Released from CSK
+KKR,Kolkata Knight Riders,IPL27-054,Tejasvi Dahiya,RELEASED,False,False,False,3.0,Wicketkeeper-Batter,Finisher,RHB,Spin,True,True,Released from KKR (PDF spelling: Tejasvi Singh)
+KKR,Kolkata Knight Riders,IPL27-087,Umran Malik,RELEASED,False,False,False,0.75,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from KKR
+MI,Mumbai Indians,IPL27-028,Allah Mohammad Ghazanfar,RELEASED,False,True,False,4.8,Spinner,Powerplay Spinner,RHB,Spin,False,True,Released from MI (PDF spelling: AM Ghazanfar)
+PBKS,Punjab Kings,REL-017,Lockie Ferguson,RELEASED,False,True,False,2.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,False,Released from PBKS
+RR,Rajasthan Royals,IPL27-134,Adam Milne,RELEASED,False,True,False,2.4,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from RR
+RCB,Royal Challengers Bengaluru,REL-018,Jacob Bethell,RELEASED,False,True,False,2.6,Spin All-Rounder,Middle-Order Batter,LHB,Spin,False,False,Released from RCB
+SRH,Sunrisers Hyderabad,IPL27-120,Amit Kumar,RELEASED,False,False,False,0.3,Spinner,Middle-Over Spinner,RHB,Spin,False,True,Released from SRH
+MI,Mumbai Indians,IPL27-226,Atharva Ankolekar,RELEASED,False,False,False,0.3,Spin All-Rounder,Middle-Order Batter,LHB,Spin,False,True,Released from MI
+PBKS,Punjab Kings,REL-019,Mitch Owen,RELEASED,False,True,False,3.0,Specialist Batter,,RHB,None,False,False,Released from PBKS
+RR,Rajasthan Royals,IPL27-096,Emanjot Singh Chahal,RELEASED,False,False,False,0.3,Spin All-Rounder,Middle-Order Batter,RHB,Spin,False,True,Released from RR (PDF spelling: Emanjot Chahal)
+RCB,Royal Challengers Bengaluru,IPL27-098,Mangesh Yadav,RELEASED,False,False,False,5.2,Pace All-Rounder,Finisher,LHB,Pace,False,True,Released from RCB
+SRH,Sunrisers Hyderabad,REL-020,David Payne,RELEASED,False,True,False,1.5,Specialist Batter,,RHB,None,False,False,Released from SRH
+MI,Mumbai Indians,IPL27-194,Danish Malewar,RELEASED,False,False,False,0.3,Middle-Order Batter,Top-Order Batter,RHB,Part-Time Spin,False,True,Released from MI
+PBKS,Punjab Kings,IPL27-044,Nehal Wadhera,RELEASED,False,False,False,4.2,Middle-Order Batter,Finisher,LHB,Spin,False,True,Released from PBKS
+RR,Rajasthan Royals,IPL27-080,Kuldeep Sen,RELEASED,False,False,False,0.75,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from RR
+RCB,Royal Challengers Bengaluru,IPL27-220,Richard Gleeson,RELEASED,False,True,False,1.6,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from RCB
+SRH,Sunrisers Hyderabad,IPL27-136,Dilshan Madushanka,RELEASED,False,True,False,0.75,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from SRH
+MI,Mumbai Indians,IPL27-023,Deepak Chahar,RELEASED,False,False,False,9.25,Fast Bowler,Powerplay Pace,RHB,Pace,False,True,Released from MI
+PBKS,Punjab Kings,IPL27-250,Praveen Dubey,RELEASED,False,False,False,0.3,Spin All-Rounder,Middle-Order Batter,RHB,Spin,False,True,Released from PBKS (PDF spelling: Pravin Dubey)
+RR,Rajasthan Royals,IPL27-189,Kwena Maphaka,RELEASED,False,True,False,1.5,Fast Bowler,Powerplay/Middle Pace,LHB,Pace,False,True,Released from RR
+RCB,Royal Challengers Bengaluru,IPL27-070,Satvik Deswal,RELEASED,False,False,False,0.3,Spinner,Middle-Over Spinner,RHB,Spin,False,True,Released from RCB
+SRH,Sunrisers Hyderabad,IPL27-138,Gerald Coetzee,RELEASED,False,True,False,2.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,True,Released from SRH
+MI,Mumbai Indians,REL-021,Keshav Maharaj,RELEASED,False,True,False,0.75,Specialist Batter,,RHB,None,False,False,Released from MI
+PBKS,Punjab Kings,REL-022,Pyla Avinash,RELEASED,False,False,False,0.3,Specialist Batter,,RHB,None,False,False,Released from PBKS
+RR,Rajasthan Royals,IPL27-051,Ravi Singh,RELEASED,False,False,False,0.95,Wicketkeeper-Batter,Middle-Order Batter,LHB,None,True,True,Released from RR
+RCB,Royal Challengers Bengaluru,IPL27-233,Swapnil Singh,RELEASED,False,False,False,0.5,Spin All-Rounder,Middle-Order Batter,RHB,Spin,False,True,Released from RCB
+SRH,Sunrisers Hyderabad,IPL27-024,Jaydev Unadkat,RELEASED,False,False,False,1.0,Fast Bowler,Death-Over Specialist,RHB,Pace,False,True,Released from SRH
+MI,Mumbai Indians,IPL27-041,Krish Bhagat,RELEASED,False,False,False,0.3,Pace All-Rounder,Finisher,RHB,Pace,False,True,Released from MI
+PBKS,Punjab Kings,IPL27-127,Vishal Nishad,RELEASED,False,False,False,0.3,Spinner,Middle-Over Spinner,RHB,Spin,False,True,Released from PBKS
+RR,Rajasthan Royals,IPL27-006,Shimron Hetmyer,RELEASED,False,True,False,11.0,Finisher,Middle-Order Batter,LHB,None,False,True,Released from RR
+RCB,Royal Challengers Bengaluru,IPL27-095,Vihaan Malhotra,RELEASED,False,False,False,0.3,Middle-Order Batter,Top-Order Batter,LHB,Part-Time Spin,False,True,Released from RCB
+SRH,Sunrisers Hyderabad,REL-023,Kamindu Mendis,RELEASED,False,True,False,0.75,Spin All-Rounder,Middle-Order Batter,LHB,Spin,False,False,Released from SRH
+MI,Mumbai Indians,IPL27-033,Mahipal Lomror,RELEASED,False,False,False,0.5,Middle-Order Batter,Spin All-Rounder,LHB,Part-Time Spin,False,True,Released from MI (PDF spelling: Mahipal Lamror)
+RR,Rajasthan Royals,IPL27-027,Tushar Deshpande,RELEASED,False,False,False,6.5,Fast Bowler,Death-Over Specialist,LHB,Pace,False,True,Released from RR
+SRH,Sunrisers Hyderabad,IPL27-060,Onkar Tarmale,RELEASED,False,False,False,0.3,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from SRH
+MI,Mumbai Indians,IPL27-069,Mayank Markande,RELEASED,False,False,False,0.3,Spinner,Middle-Over Spinner,RHB,Spin,False,True,Released from MI
+RR,Rajasthan Royals,IPL27-126,Vignesh Puthur,RELEASED,False,False,False,0.3,Spinner,Middle-Over Spinner,RHB,Spin,False,True,Released from RR
+SRH,Sunrisers Hyderabad,IPL27-155,R S Ambrish,RELEASED,False,False,False,0.3,Pace All-Rounder,Finisher,LHB,Pace,False,True,Released from SRH (PDF spelling: R.S.Ambrish)
+MI,Mumbai Indians,IPL27-249,Mayank Rawat,RELEASED,False,False,False,0.3,Spin All-Rounder,Middle-Order Batter,RHB,Spin,False,True,Released from MI
+RR,Rajasthan Royals,IPL27-103,Yudhvir Singh,RELEASED,False,False,False,0.35,Pace All-Rounder,Finisher,RHB,Pace,False,True,Released from RR (PDF spelling: Yudhvir Charak)
+SRH,Sunrisers Hyderabad,IPL27-084,Shivam Mavi,RELEASED,False,False,False,0.75,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from SRH
+MI,Mumbai Indians,IPL27-057,Mohammed Izhar,RELEASED,False,False,False,0.3,Fast Bowler,Powerplay/Middle Pace,RHB,Pace,False,True,Released from MI (PDF spelling: Mohammad Izhar)
+SRH,Sunrisers Hyderabad,REL-024,Travis Head,RELEASED,False,True,False,14.0,Opener,Middle-Order Batter,LHB,Part-Time Spin,False,False,Released from SRH
+MI,Mumbai Indians,IPL27-110,Robin Minz,RELEASED,False,False,False,0.65,Wicketkeeper-Batter,Finisher,LHB,None,True,True,Released from MI
+MI,Mumbai Indians,IPL27-111,Ruchit Ahir,RELEASED,False,False,False,0.3,Wicketkeeper-Batter,Middle-Order Batter,RHB,None,True,True,Released from MI
+MI,Mumbai Indians,IPL27-026,Trent Boult,RELEASED,False,True,False,12.5,Fast Bowler,Powerplay Pace,RHB,Pace,False,True,Released from MI

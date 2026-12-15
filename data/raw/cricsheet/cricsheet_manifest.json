@@ -1,0 +1,141 @@
+{
+  "fetched_at_utc": "2026-12-15T12:45:47.747808+00:00",
+  "cutoff_date": "2026-12-15",
+  "files": [
+    {
+      "competition": "BBL",
+      "format": "T20",
+      "filename": "bbl_male_json.zip",
+      "url": "https://cricsheet.org/downloads/bbl_male_json.zip",
+      "bytes": 2723815,
+      "sha256": "7f3754ce9d82f94d309ce0ee13a11d658d6a710c999443a9d51ec7dc67df1e0f",
+      "status": "downloaded"
+    },
+    {
+      "competition": "BPL",
+      "format": "T20",
+      "filename": "bpl_male_json.zip",
+      "url": "https://cricsheet.org/downloads/bpl_male_json.zip",
+      "bytes": 2001359,
+      "sha256": "96af97683bffb875f25ae7fd4a9a69e32fd6ad12246f94a5957d97403948a781",
+      "status": "downloaded"
+    },
+    {
+      "competition": "CPL",
+      "format": "T20",
+      "filename": "cpl_male_json.zip",
+      "url": "https://cricsheet.org/downloads/cpl_male_json.zip",
+      "bytes": 1840156,
+      "sha256": "8c826be59c4ea31787fab4813f0b2d362bb7243b568ce12e3e94c6926b69a29c",
+      "status": "downloaded"
+    },
+    {
+      "competition": "HUNDRED",
+      "format": "HUNDRED",
+      "filename": "hnd_male_json.zip",
+      "url": "https://cricsheet.org/downloads/hnd_male_json.zip",
+      "bytes": 762400,
+      "sha256": "ee42902c8871987e614e87de3e7e155060e8d34c8bcd6f646c3d9815df03d7f4",
+      "status": "downloaded"
+    },
+    {
+      "competition": "ILT20",
+      "format": "T20",
+      "filename": "ilt_male_json.zip",
+      "url": "https://cricsheet.org/downloads/ilt_male_json.zip",
+      "bytes": 719413,
+      "sha256": "cd18bf543f2b8683453bd0acc7528258058bbc0887ae4ea43ba725984facb50c",
+      "status": "downloaded"
+    },
+    {
+      "competition": "IPL",
+      "format": "T20",
+      "filename": "ipl_male_json.zip",
+      "url": "https://cricsheet.org/downloads/ipl_male_json.zip",
+      "bytes": 5214173,
+      "sha256": "96095d5d091d155a459f99c20fcc5e641bcfe1812f81be5514e758a0ba0b5f4c",
+      "status": "downloaded"
+    },
+    {
+      "competition": "LPL",
+      "format": "T20",
+      "filename": "lpl_male_json.zip",
+      "url": "https://cricsheet.org/downloads/lpl_male_json.zip",
+      "bytes": 618155,
+      "sha256": "86bfdc2074aad3d95e30261f0edf93d65e9e187354b22fb647110a73792d212e",
+      "status": "downloaded"
+    },
+    {
+      "competition": "MLC",
+      "format": "T20",
+      "filename": "mlc_male_json.zip",
+      "url": "https://cricsheet.org/downloads/mlc_male_json.zip",
+      "bytes": 467534,
+      "sha256": "71a741873ec3231f9a61ced8efc7d0711acc70534bd6599961247fd74c095713",
+      "status": "downloaded"
+    },
+    {
+      "competition": "PEOPLE_REGISTRY",
+      "format": "REGISTRY",
+      "filename": "people.csv",
+      "url": "https://cricsheet.org/register/people.csv",
+      "bytes": 1208793,
+      "sha256": "b6908a43f811c1e77356a56ddab4eefde3671202bc1128a30088cff2cb9c0536",
+      "status": "downloaded"
+    },
+    {
+      "competition": "PSL",
+      "format": "T20",
+      "filename": "psl_male_json.zip",
+      "url": "https://cricsheet.org/downloads/psl_male_json.zip",
+      "bytes": 1510094,
+      "sha256": "1eedd0d3fc3cb8fad3beeb03abbe06ae1eea638a30a2bcd9ff309b8bd6892a73",
+      "status": "downloaded"
+    },
+    {
+      "competition": "SA20",
+      "format": "T20",
+      "filename": "sat_male_json.zip",
+      "url": "https://cricsheet.org/downloads/sat_male_json.zip",
+      "bytes": 533104,
+      "sha256": "34ca1c7dd6f2159ddcd8539a8dae628e6b6d519fce8ce277d54355f8d5a7ec98",
+      "status": "downloaded"
+    },
+    {
+      "competition": "SMAT",
+      "format": "T20",
+      "filename": "sma_male_json.zip",
+      "url": "https://cricsheet.org/downloads/sma_male_json.zip",
+      "bytes": 3266681,
+      "sha256": "a0c61542d6fa8339bb19a3f8b7ce0c80b82f4757b40e720ea0cd0ee49816bf60",
+      "status": "downloaded"
+    },
+    {
+      "competition": "SUPER_SMASH",
+      "format": "T20",
+      "filename": "ssm_male_json.zip",
+      "url": "https://cricsheet.org/downloads/ssm_male_json.zip",
+      "bytes": 1085650,
+      "sha256": "4fcbe7954998f5c969d46c37b19a33b39a80d71eb2a72467d7b1136f1f95222b",
+      "status": "downloaded"
+    },
+    {
+      "competition": "T20I",
+      "format": "T20I",
+      "filename": "t20s_male_json.zip",
+      "url": "https://cricsheet.org/downloads/t20s_male_json.zip",
+      "bytes": 14750653,
+      "sha256": "8acef0d4c55eb6dbf298726f1f58bcb84dbea3e3aa2c115c21da372d37d8e961",
+      "status": "downloaded"
+    },
+    {
+      "competition": "T20_BLAST",
+      "format": "T20",
+      "filename": "ntb_male_json.zip",
+      "url": "https://cricsheet.org/downloads/ntb_male_json.zip",
+      "bytes": 6235446,
+      "sha256": "29213b6730456d4894715b41ab89114978c18c41891bf19266c33520764d0e9f",
+      "status": "downloaded"
+    }
+  ]
+}

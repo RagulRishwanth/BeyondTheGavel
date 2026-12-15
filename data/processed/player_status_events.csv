@@ -1,0 +1,8 @@
+﻿event_id,player_name,event_type,event_date,team_code,contract_value_crore,auction_pool_effect,squad_effect,purse_effect_crore,verification,source_id
+EVT-001,Marco Jansen,ipl_retirement_after_retention,2026-11-30,PBKS,7.0,not_in_282_final_auction_list,remove_from_active_retained_squad,7.0,reported_and_fee_restoration_confirmed,SRC-JANSEN-RETIREMENT;SRC-JANSEN-FEE-RESTORE
+EVT-002,Mitchell Marsh,ipl_retirement_after_retention,2026-12-13,LSG,3.4,not_in_282_final_auction_list,remove_from_active_retained_squad,3.4,reported_and_fee_restoration_confirmed,SRC-MARSH-RETIREMENT;SRC-MARSH-FEE-RESTORE
+EVT-003,Jake Fraser-McGurk,auction_withdrawal_after_final_list,2026-12-14,,,exclude_from_auction_predictions,none,0,reported_by_multiple_reputable_outlets,SRC-JFM-WITHDRAWAL
+EVT-004,Travis Head,released_before_final_retention_list,2026-11-18,SRH,,not_in_final_282_list,already_absent_from_retained_squad,0,official_release_list_and_media_reports,SRC-IPL-RELEASE-PDF;SRC-HEAD-OPT-OUT
+EVT-005,Mitchell Starc,released_before_final_retention_list,2026-11-18,DC,,not_in_final_282_list,already_absent_from_retained_squad,0,official_release_list_and_media_reports,SRC-IPL-RELEASE-PDF;SRC-STARCK-OPT-OUT
+EVT-006,Kusal Mendis,reported_auction_withdrawal_after_final_list,2026-12-13,,,exclude_from_active_predictions_pending_formal_reinstatement,none,0,withdrawal_reported; 15 Dec reporting says re-entry request rejected by PSL,SRC-KUSAL-MENDIS-WITHDRAWAL;SRC-KUSAL-MENDIS-REENTRY-UPDATE
+EVT-007,Pathum Nissanka,partial_availability_after_psl_commitment,2026-12-15,,,retain_as_candidate_with_partial_availability_flag,none,0,reported remaining in auction; availability expected after PSL concludes 2027-05-02,SRC-NISSANKA-AVAILABILITY
