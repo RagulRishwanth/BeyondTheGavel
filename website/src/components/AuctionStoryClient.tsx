@@ -5,7 +5,7 @@ import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
-  ChevronRight,
+  ChevronDown,
   Clock,
   Flame,
   Gavel,
@@ -28,54 +28,46 @@ import {
 import { BlueprintReveal } from "./BlueprintReveal";
 import { PlayerAvatar } from "./PlayerAvatar";
 import { TeamLogo } from "./TeamLogo";
-import { formatCrore, formatProjectedReason } from "@/lib/format";
+import { ConfidenceBadge } from "./ConfidenceBadge";
+import { SuitorLogos } from "./SuitorLogos";
+import { formatBuyback, formatCrore, formatProjectedReason } from "@/lib/format";
+import { unsoldWatchReason } from "@/lib/editorial";
 
 const CHAPTERS = [
-  { id: "ch-01", num: "01", title: "The Big Picture", shortTitle: "Big Picture" },
-  { id: "ch-02", num: "02", title: "The Big Money", shortTitle: "Big Money" },
-  { id: "ch-03", num: "03", title: "The Bidding Wars", shortTitle: "Bidding Wars" },
-  { id: "ch-04", num: "04", title: "The Hidden Gems", shortTitle: "Hidden Gems" },
-  { id: "ch-05", num: "05", title: "The Wildcards", shortTitle: "Wildcards" },
-  { id: "ch-06", num: "06", title: "The Unsold Watch", shortTitle: "Unsold Watch" },
-  { id: "ch-07", num: "07", title: "Boom or Bust?", shortTitle: "Boom or Bust" },
-  { id: "ch-08", num: "08", title: "Franchise Report Cards", shortTitle: "Report Cards" },
-  { id: "ch-09", num: "09", title: "The Dream XIs", shortTitle: "Dream XIs" },
-  { id: "ch-10", num: "10", title: "How We Predicted It", shortTitle: "Methodology" },
+  { id: "ch-01", num: "01", title: "The Big Picture" },
+  { id: "ch-02", num: "02", title: "The Big Money" },
+  { id: "ch-03", num: "03", title: "The Bidding Wars" },
+  { id: "ch-04", num: "04", title: "The Hidden Gems" },
+  { id: "ch-05", num: "05", title: "The Wildcards" },
+  { id: "ch-06", num: "06", title: "The Unsold Watch" },
+  { id: "ch-07", num: "07", title: "Boom or Bust?" },
+  { id: "ch-08", num: "08", title: "Franchise Report Cards" },
+  { id: "ch-09", num: "09", title: "The Dream XIs" },
+  { id: "ch-10", num: "10", title: "How We Predicted It" },
 ];
 
-function MobileSwipeHint({ count, label }: { count: number; label: string }) {
-  return (
-    <div className="mt-4 flex items-center justify-between text-[11px] font-medium text-slateMuted sm:hidden">
-      <span>
-        {count} {label}
-      </span>
-      <span className="inline-flex items-center gap-0.5 text-electric">
-        Swipe cards <ChevronRight className="h-3.5 w-3.5" />
-      </span>
-    </div>
-  );
-}
+const NUMBER_WORDS = [
+  "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",
+  "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen",
+];
 
 export function AuctionStoryClient() {
   const [selectedDreamTeam, setSelectedDreamTeam] = useState("MI");
   const [activeChapter, setActiveChapter] = useState("ch-01");
   const [readProgress, setReadProgress] = useState(0);
+  const [navOpen, setNavOpen] = useState(false);
 
-  // Track active chapter & reading progress for the mobile sticky chapter jumper
+  // Reading progress + active chapter tracking
   useEffect(() => {
     const onScroll = () => {
-      const scrollTop = window.scrollY;
-      const docHeight =
-        document.documentElement.scrollHeight - window.innerHeight;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
       if (docHeight > 0) {
-        setReadProgress(Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)));
+        setReadProgress(Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)));
       }
       let current = "ch-01";
       for (const ch of CHAPTERS) {
         const el = document.getElementById(ch.id);
-        if (el && el.getBoundingClientRect().top <= 160) {
-          current = ch.id;
-        }
+        if (el && el.getBoundingClientRect().top <= 160) current = ch.id;
       }
       setActiveChapter(current);
     };
@@ -88,13 +80,19 @@ export function AuctionStoryClient() {
   const matchImg = IMAGE_BY_ASSET_ID["IMG-EDITORIAL-MATCH"];
   const warRoomImg = IMAGE_BY_ASSET_ID["IMG-EDITORIAL-WARROOM"];
 
-  const topMoney = SUMMARY.biggestBuys.slice(0, 5);
+  // Chapter 02: every player projected at ₹12 Cr or more (count drives heading, intro and cards)
+  const bigMoney = [...SUMMARY.biggestBuys]
+    .filter((p) => p.priceCr >= 12)
+    .sort((a, b) => b.priceCr - a.priceCr);
+  const bigMoneyWord = NUMBER_WORDS[bigMoney.length] ?? String(bigMoney.length);
+  const bigMoneyTop = bigMoney[0];
+
   const topWars = SUMMARY.biddingBattles.slice(0, 4);
   const gems = SUMMARY.potentialBargains.slice(0, 6);
   const wildcards = SUMMARY.unexpectedDestinations.slice(0, 4);
   const unsold = SUMMARY.unsoldWatch.slice(0, 6);
 
-  // High-variance boom-or-bust picks: widest uncertainty spread or high escalation/age/availability risk
+  // High-variance picks: widest projected price range
   const boomOrBust = [...SUMMARY.biggestBuys]
     .filter((p) => p.priceHighCr - p.priceLowCr >= 4.0)
     .slice(0, 4);
@@ -107,9 +105,25 @@ export function AuctionStoryClient() {
 
   const dreamTeam =
     ALL_TEAMS.find((t) => t.code === selectedDreamTeam) || ALL_TEAMS[0];
+  const activeCh = CHAPTERS.find((c) => c.id === activeChapter) || CHAPTERS[0];
 
   return (
     <article className="bg-midnight pb-16 sm:pb-24">
+      {/* Thin reading-progress bar at the very top of the page */}
+      <div
+        className="fixed left-0 top-0 z-[60] h-[3px] w-full bg-white/5"
+        role="progressbar"
+        aria-label="Reading progress"
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={Math.round(readProgress)}
+      >
+        <div
+          className="h-full bg-gradient-to-r from-electric to-gavel transition-[width] duration-150"
+          style={{ width: `${readProgress}%` }}
+        />
+      </div>
+
       {/* FULL-WIDTH MAGAZINE COVER HERO */}
       <header className="relative overflow-hidden border-b border-white/10">
         <div className="mx-auto max-w-7xl px-4 pb-8 pt-6 sm:px-6 sm:pb-16 sm:pt-12 lg:px-8">
@@ -148,8 +162,6 @@ export function AuctionStoryClient() {
             <BlueprintReveal
               src="/images/generated/auction-story-cover.webp"
               alt="Spotlight on the auction gavel ahead of IPL 2027 in Goa"
-              blueprintTitle="COVER // ITC GRAND GOA · 16 DEC 2026"
-              blueprintMeta="₹306 CR · 68 SLOTS · 264 ELIGIBLE"
               credit={
                 gavelImg
                   ? {
@@ -167,45 +179,53 @@ export function AuctionStoryClient() {
         </div>
       </header>
 
-      {/* MOBILE-ONLY STICKY CHAPTER JUMPER & READING PROGRESS BAR */}
-      <div className="sticky top-16 z-30 w-full max-w-full border-b border-white/10 bg-midnight/95 backdrop-blur-md lg:hidden">
-        <nav
-          aria-label="Mobile article chapters"
-          className="no-scrollbar flex items-center gap-1.5 overflow-x-auto px-4 py-2.5"
+      {/* MOBILE: sticky chapter menu (no horizontal scrolling) */}
+      <div className="sticky top-16 z-30 border-b border-white/10 bg-midnight/95 backdrop-blur-md lg:hidden">
+        <button
+          type="button"
+          onClick={() => setNavOpen((o) => !o)}
+          aria-expanded={navOpen}
+          aria-controls="mobile-chapter-menu"
+          className="flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left"
         >
-          {CHAPTERS.map((ch) => {
-            const isActive = activeChapter === ch.id;
-            return (
+          <span className="flex min-w-0 items-center gap-2 text-xs">
+            <span className="font-mono text-electric">{activeCh.num}</span>
+            <span className="truncate font-semibold text-offwhite">{activeCh.title}</span>
+          </span>
+          <span className="inline-flex shrink-0 items-center gap-1 text-[11px] text-slateMuted">
+            Chapters
+            <ChevronDown className={`h-4 w-4 transition-transform ${navOpen ? "rotate-180" : ""}`} />
+          </span>
+        </button>
+        {navOpen && (
+          <nav
+            id="mobile-chapter-menu"
+            aria-label="Article chapters"
+            className="grid grid-cols-2 gap-1.5 border-t border-white/10 p-3"
+          >
+            {CHAPTERS.map((ch) => (
               <a
                 key={ch.id}
                 href={`#${ch.id}`}
-                onClick={() => setActiveChapter(ch.id)}
-                className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-semibold transition ${
-                  isActive
-                    ? "border-electric bg-electric text-midnight shadow-sm"
-                    : "border-white/10 bg-navy/70 text-slateMuted hover:text-offwhite"
+                onClick={() => setNavOpen(false)}
+                className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-xs ${
+                  activeChapter === ch.id
+                    ? "border-electric bg-electric/10 text-offwhite"
+                    : "border-white/10 bg-navy/60 text-slateMuted"
                 }`}
               >
-                <span className={`font-mono text-[10px] ${isActive ? "text-midnight/80" : "text-electric"}`}>
-                  {ch.num}
-                </span>
-                <span>{ch.shortTitle}</span>
+                <span className="font-mono text-[10px] text-electric">{ch.num}</span>
+                <span className="min-w-0 flex-1 leading-tight">{ch.title}</span>
               </a>
-            );
-          })}
-        </nav>
-        <div className="h-[2px] w-full bg-white/5">
-          <div
-            className="h-full bg-gradient-to-r from-electric to-gavel transition-[width] duration-150"
-            style={{ width: `${readProgress}%` }}
-          />
-        </div>
+            ))}
+          </nav>
+        )}
       </div>
 
       {/* MAGAZINE LAYOUT: STICKY CHAPTER NAVIGATION + LONGFORM EDITORIAL BODY */}
       <div className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 sm:pt-12 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
-          {/* Sticky Chapter Nav Rail (Desktop untouched) */}
+          {/* Sticky Chapter Nav Rail (desktop) */}
           <aside className="hidden lg:col-span-3 lg:block">
             <div className="sticky top-24 rounded-2xl border border-white/10 bg-navy/50 p-5">
               <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-gavel">
@@ -253,7 +273,7 @@ export function AuctionStoryClient() {
                   <strong className="text-gavel">₹306.00 crore</strong> to chase just{" "}
                   <strong>68 open slots (27 overseas)</strong>. That averages{" "}
                   <strong className="text-electric">₹4.50 crore per vacancy</strong> — extraordinary
-                  liquidity chasing a compressed pool of elite finishers and death bowlers.
+                  money chasing a small pool of elite finishers and death bowlers.
                 </p>
                 <p>
                   Two post-retention IPL retirements reshaped the table overnight:{" "}
@@ -302,24 +322,22 @@ export function AuctionStoryClient() {
                 02 · The Big Money
               </p>
               <h2 className="mt-1.5 font-serif text-2xl font-semibold text-offwhite sm:mt-2 sm:text-4xl">
-                Five Acquisitions Projected to Break the Bank
+                {bigMoneyWord} Players Projected at ₹12 Crore or More
               </h2>
               <p className="mt-3 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:text-base">
-                In our Balanced scenario, six players reach ₹12 crore or more (five strictly above ₹12 crore, with Wanindu Hasaranga projected at ₹12.00 crore). Every single one
-                solves an acute, irreplaceable role bottleneck: explosive left-handed finishing,
-                powerplay swing, 145 km/h death-overs slinging, or frontline wrist spin.
+                In our Balanced scenario, {bigMoneyWord.toLowerCase()} players are projected at ₹12 crore or more
+                {bigMoneyTop ? `, led by ${bigMoneyTop.name} at ${formatCrore(bigMoneyTop.priceCr)}` : ""}. In each
+                case, our model sees the player filling a priority need on the squad of the team projected to
+                buy him.
               </p>
 
-              <MobileSwipeHint count={topMoney.length} label="headline buys" />
-
-              {/* Mobile: horizontal snap deck | Desktop (sm+): untouched stacked 12-col feature cards */}
-              <div className="no-scrollbar -mx-4 mt-2.5 flex snap-x snap-mandatory gap-3.5 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-6 sm:block sm:space-y-4 sm:overflow-visible sm:px-0 sm:pb-0">
-                {topMoney.map((p, idx) => {
+              <div className="mt-5 space-y-3.5 sm:mt-6 sm:space-y-4">
+                {bigMoney.map((p, idx) => {
                   const full = PLAYER_BY_ID[p.playerId];
                   return (
                     <div
                       key={p.playerId}
-                      className="flex w-[84vw] max-w-[330px] shrink-0 snap-center flex-col justify-between rounded-2xl border border-white/10 bg-navy/70 p-4 sm:grid sm:w-auto sm:max-w-none sm:grid-cols-12 sm:items-center sm:gap-5 sm:p-5"
+                      className="rounded-2xl border border-white/10 bg-navy/70 p-4 sm:grid sm:grid-cols-12 sm:items-center sm:gap-5 sm:p-5"
                     >
                       {/* Desktop portrait column (unchanged) */}
                       <div className="hidden sm:col-span-3 sm:block">
@@ -332,9 +350,8 @@ export function AuctionStoryClient() {
                         />
                       </div>
 
-                      {/* Content column */}
                       <div className="sm:col-span-9">
-                        {/* Mobile compact header with portrait beside name & price */}
+                        {/* Mobile compact header: portrait beside name and price */}
                         <div className="flex items-start gap-3 sm:hidden">
                           <Link href={`/players/${p.playerId}`} className="w-16 shrink-0">
                             <PlayerAvatar
@@ -355,7 +372,7 @@ export function AuctionStoryClient() {
                             </div>
                             <Link
                               href={`/players/${p.playerId}`}
-                              className="mt-0.5 block truncate font-serif text-lg font-semibold text-offwhite hover:text-electric"
+                              className="mt-0.5 block font-serif text-lg font-semibold text-offwhite hover:text-electric"
                             >
                               {p.name}
                             </Link>
@@ -363,12 +380,10 @@ export function AuctionStoryClient() {
                               <span className="font-mono text-lg font-bold tabular-nums text-gavel">
                                 {formatCrore(p.priceCr)}
                               </span>
-                              <span className="text-[10px] text-slateMuted">
-                                → {p.destination}
-                              </span>
+                              <span className="text-[10px] text-slateMuted">→ {p.destination}</span>
                             </div>
                             <p className="mt-0.5 text-[11px] text-slateMuted">
-                              {p.role} · Rating <strong className="text-electric">{p.quality}/100</strong>
+                              {p.role} · Overall Rating <strong className="text-electric">{p.quality}/100</strong>
                             </p>
                           </div>
                         </div>
@@ -390,15 +405,15 @@ export function AuctionStoryClient() {
                             {p.name} → {p.destination}
                           </Link>
                           <p className="mt-1 text-xs text-slateMuted">
-                            {p.role} · {p.country} · Overall Rating {p.quality}/100 · Expected Range{" "}
+                            {p.role} · {p.country} · Overall Rating {p.quality}/100 · Estimated range{" "}
                             {formatCrore(p.priceLowCr)}–{formatCrore(p.priceHighCr)}
                           </p>
                         </div>
 
-                        <p className="mt-3 line-clamp-3 text-xs leading-relaxed text-offwhite/85 sm:line-clamp-none sm:text-sm">
-                          {formatProjectedReason(p.reason, p.destination)}
+                        <p className="mt-3 text-xs leading-relaxed text-offwhite/85 sm:text-sm">
+                          {formatProjectedReason(p.reason, p.destination, p.playerId)}
                         </p>
-                        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-2.5 text-xs sm:justify-start sm:gap-3 sm:border-0 sm:pt-0">
+                        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 border-t border-white/10 pt-2.5 text-xs sm:border-0 sm:pt-0">
                           <Link href={`/players/${p.playerId}`} className="font-semibold text-electric hover:underline">
                             Inspect scouting dossier →
                           </Link>
@@ -425,19 +440,17 @@ export function AuctionStoryClient() {
               <p className="mt-3 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:text-base">
                 Look at the overlap between <strong>LSG (₹50.85 Cr)</strong>,{" "}
                 <strong>KKR (₹41.65 Cr)</strong>, <strong>SRH (₹40.15 Cr)</strong>, and{" "}
-                <strong>DC (₹39.50 Cr)</strong>. When Set 1 (BA1), Set 2 (AL1), and Set 4 (FA1) open,
-                these four tables hold over ₹172 crore combined — creating genuine seven-franchise
+                <strong>DC (₹39.50 Cr)</strong>. When the first batter, all-rounder and fast-bowler groups
+                open, these four tables hold over ₹172 crore combined — creating genuine seven-franchise
                 firestorms for <strong>Shimron Hetmyer</strong>, <strong>Matheesha Pathirana</strong>,
                 and <strong>Wanindu Hasaranga</strong>.
               </p>
 
-              <MobileSwipeHint count={topWars.length} label="bidding wars" />
-
-              <div className="no-scrollbar -mx-4 mt-2.5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-6 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0">
+              <div className="mt-5 grid gap-3.5 sm:mt-6 sm:grid-cols-2 sm:gap-4">
                 {topWars.map((w) => (
                   <div
                     key={w.playerId}
-                    className="w-[82vw] max-w-[320px] shrink-0 snap-center rounded-2xl border border-gavel/25 bg-navy/60 p-4 sm:w-auto sm:max-w-none sm:p-5"
+                    className="rounded-2xl border border-gavel/25 bg-navy/60 p-4 sm:p-5"
                   >
                     <div className="flex items-center justify-between gap-2">
                       <Link href={`/players/${w.playerId}`} className="font-serif text-lg font-semibold text-offwhite hover:text-electric sm:text-xl">
@@ -447,15 +460,11 @@ export function AuctionStoryClient() {
                         {w.escalationMultiple}× base
                       </span>
                     </div>
-                    <div className="mt-2.5 flex flex-wrap gap-1.5 sm:mt-3">
-                      {w.competingBidders.map((tc) => (
-                        <Link key={tc} href={`/teams/${tc}`}>
-                          <TeamLogo code={tc} size="xs" />
-                        </Link>
-                      ))}
+                    <div className="mt-2.5 sm:mt-3">
+                      <SuitorLogos codes={w.competingBidders} />
                     </div>
-                    <p className="mt-2.5 line-clamp-3 text-xs leading-relaxed text-slateMuted sm:mt-3 sm:line-clamp-none">
-                      {formatProjectedReason(w.narrative, w.predictedWinner)}
+                    <p className="mt-2.5 text-xs leading-relaxed text-slateMuted sm:mt-3">
+                      {formatProjectedReason(w.narrative, w.predictedWinner, w.playerId)}
                     </p>
                   </div>
                 ))}
@@ -465,8 +474,6 @@ export function AuctionStoryClient() {
                 <BlueprintReveal
                   src="/images/generated/match-atmosphere.webp"
                   alt="Night cricket pitch face-off under stadium floodlights"
-                  blueprintTitle="MATCHUP PHYSICS // DEATH BOWLING PREMIUM"
-                  blueprintMeta="CRICSHEET PHASE SPLITS"
                   credit={
                     matchImg
                       ? {
@@ -493,21 +500,19 @@ export function AuctionStoryClient() {
                 Championships Are Won Between ₹1 Crore and ₹4.5 Crore
               </h2>
               <p className="mt-3 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:text-base">
-                Headlines chase ₹15 crore paddles, but title squads are cemented by mid-afternoon
-                efficiency: experienced Indian left-handers, undervalued overseas match-winners, and
-                domestic seamers whose Cricsheet phase numbers punch far above their reserve bracket.
+                Headlines chase ₹15 crore paddles, but title squads are cemented by smart value buys:
+                experienced Indian left-handers, undervalued overseas match-winners, and domestic seamers
+                whose ball-by-ball numbers punch far above their reserve price.
               </p>
 
-              <MobileSwipeHint count={gems.length} label="value picks" />
-
-              <div className="no-scrollbar -mx-4 mt-2.5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-6 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
+              <div className="mt-5 grid gap-3 sm:mt-6 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
                 {gems.map((g) => {
                   const full = PLAYER_BY_ID[g.playerId];
                   return (
                     <Link
                       key={g.playerId}
                       href={`/players/${g.playerId}`}
-                      className="w-[74vw] max-w-[280px] shrink-0 snap-center rounded-2xl border border-emerald-400/20 bg-navy/65 p-4 transition hover:border-emerald-400/50 sm:w-auto sm:max-w-none"
+                      className="rounded-2xl border border-emerald-400/20 bg-navy/65 p-4 transition hover:border-emerald-400/50"
                     >
                       <div className="flex items-center justify-between gap-2">
                         <div className="flex min-w-0 items-center gap-2.5">
@@ -519,7 +524,7 @@ export function AuctionStoryClient() {
                             size="xs"
                             showCredit={false}
                           />
-                          <span className="truncate font-serif text-base font-semibold text-offwhite sm:text-lg">
+                          <span className="font-serif text-base font-semibold text-offwhite sm:text-lg">
                             {g.name}
                           </span>
                         </div>
@@ -546,19 +551,16 @@ export function AuctionStoryClient() {
               </h2>
               <p className="mt-3 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:text-base">
                 Every auction produces moves nobody drew on their whiteboard in November. Our
-                compatibility engine flags high-leverage relocations where a released star switches
-                colours rather than returning home — or where a tight-purse team uses its lone
-                overseas slot surgically.
+                team-fit analysis flags big relocations where a released star switches colours rather
+                than returning home — or where a tight-purse team uses its lone overseas slot
+                surgically.
               </p>
-
-              <MobileSwipeHint count={wildcards.length} label="wildcard moves" />
-
-              <div className="no-scrollbar -mx-4 mt-2.5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-6 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0">
+              <div className="mt-5 grid gap-3 sm:mt-6 sm:grid-cols-2 sm:gap-4">
                 {wildcards.map((w) => (
                   <Link
                     key={w.playerId}
                     href={`/players/${w.playerId}`}
-                    className="w-[82vw] max-w-[320px] shrink-0 snap-center rounded-2xl border border-white/10 bg-navy/60 p-4 transition hover:border-electric/50 sm:w-auto sm:max-w-none sm:p-5"
+                    className="rounded-2xl border border-white/10 bg-navy/60 p-4 transition hover:border-electric/50 sm:p-5"
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-serif text-lg font-semibold text-offwhite sm:text-xl">
@@ -568,8 +570,9 @@ export function AuctionStoryClient() {
                         {formatCrore(w.priceCr)}
                       </span>
                     </div>
-                    <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-slateMuted sm:line-clamp-none">
-                      {w.buybackExplanation || formatProjectedReason(w.reason, w.destination)}
+                    <p className="mt-2 text-xs leading-relaxed text-slateMuted">
+                      {formatBuyback(w.buybackExplanation) ||
+                        formatProjectedReason(w.reason, w.destination, w.playerId)}
                     </p>
                   </Link>
                 ))}
@@ -585,28 +588,27 @@ export function AuctionStoryClient() {
                 Famous Names Facing a Silent Room
               </h2>
               <p className="mt-3 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:text-base">
-                With 264 model-eligible candidates (262 full availability plus 2 flagged partial-availability players, out of 282 shortlisted) competing for at most 68 contracts, more than 200
+                With 264 model-eligible candidates (262 with full availability plus 2 flagged as partially
+                available, out of 282 shortlisted) competing for at most 68 contracts, more than 200
                 players will hear the auctioneer move on. High ₹2 crore base prices combined with
                 PSL partial-availability penalties (notably <strong>Pathum Nissanka</strong> and{" "}
                 <strong>Michael Bracewell</strong>, unavailable until after 2 May 2027) put several
                 household internationals squarely on unsold watch.
               </p>
 
-              <MobileSwipeHint count={unsold.length} label="players at risk" />
-
-              <div className="no-scrollbar -mx-4 mt-2.5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-6 sm:grid sm:grid-cols-2 sm:gap-3 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
+              <div className="mt-5 grid gap-3 sm:mt-6 sm:grid-cols-2 lg:grid-cols-3">
                 {unsold.map((u) => (
                   <Link
                     key={u.playerId}
                     href={`/players/${u.playerId}`}
-                    className="w-[76vw] max-w-[290px] shrink-0 snap-center rounded-xl border border-rose-400/20 bg-navy/55 p-4 hover:border-rose-400/50 sm:w-auto sm:max-w-none"
+                    className="rounded-xl border border-rose-400/20 bg-navy/55 p-4 hover:border-rose-400/50"
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-serif text-base font-semibold text-offwhite sm:text-lg">{u.name}</span>
                       <span className="shrink-0 font-mono text-xs text-rose-300">{formatCrore(u.basePriceCr)}</span>
                     </div>
-                    <p className="mt-1.5 line-clamp-3 text-[11px] leading-relaxed text-slateMuted sm:line-clamp-none">
-                      {formatProjectedReason(u.reason)}
+                    <p className="mt-1.5 text-[11px] leading-relaxed text-slateMuted">
+                      {unsoldWatchReason(u)}
                     </p>
                   </Link>
                 ))}
@@ -622,31 +624,30 @@ export function AuctionStoryClient() {
                 High-Variance Gambles With the Widest Price Swings
               </h2>
               <p className="mt-3 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:text-base">
-                These are the players whose empirical price uncertainty intervals stretch widest —
+                These are the players whose projected price ranges stretch widest —
                 meaning a single extra rival bidder can turn a clever ₹9 crore coup into a budget-crushing
                 ₹18 crore overpay.
               </p>
-
-              <MobileSwipeHint count={boomOrBust.length} label="high-variance picks" />
-
-              <div className="no-scrollbar -mx-4 mt-2.5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-6 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0">
+              <div className="mt-5 grid gap-3 sm:mt-6 sm:grid-cols-2 sm:gap-4">
                 {boomOrBust.map((b) => (
                   <div
                     key={b.playerId}
-                    className="w-[82vw] max-w-[320px] shrink-0 snap-center rounded-2xl border border-amber-400/25 bg-navy/60 p-4 sm:w-auto sm:max-w-none sm:p-5"
+                    className="rounded-2xl border border-amber-400/25 bg-navy/60 p-4 sm:p-5"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-1.5">
                       <Link href={`/players/${b.playerId}`} className="font-serif text-lg font-semibold text-offwhite hover:text-electric sm:text-xl">
                         {b.name}
                       </Link>
                       <span className="font-mono text-[11px] text-amber-300 sm:text-xs">
-                        Swing: {formatCrore(b.priceLowCr)} → {formatCrore(b.priceHighCr)}
+                        Range: {formatCrore(b.priceLowCr)} → {formatCrore(b.priceHighCr)}
                       </span>
                     </div>
                     <p className="mt-2 text-xs text-slateMuted">
-                      Predicted: {b.destination} @ {formatCrore(b.priceCr)} ({b.numBidders} bidders) ·{" "}
-                      Price Confidence: <strong>{b.priceConfidence}</strong>
+                      Projected: {b.destination} at {formatCrore(b.priceCr)} ({b.numBidders} bidders)
                     </p>
+                    <div className="mt-2.5">
+                      <ConfidenceBadge kind="price" level={b.priceConfidence} />
+                    </div>
                   </div>
                 ))}
               </div>
@@ -661,9 +662,7 @@ export function AuctionStoryClient() {
                 All Ten War Rooms Graded Before Day One
               </h2>
 
-              <MobileSwipeHint count={ALL_TEAMS.length} label="franchise grades" />
-
-              <div className="no-scrollbar -mx-4 mt-2.5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-6 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0">
+              <div className="mt-5 grid gap-3 sm:mt-6 sm:grid-cols-2 sm:gap-4">
                 {ALL_TEAMS.map((t) => {
                   const xiQ = t.predictedXI.best_xi.xi_average_quality;
                   const grade = xiQ >= 72 ? "A+" : xiQ >= 70.5 ? "A" : xiQ >= 69 ? "A-" : "B+";
@@ -671,14 +670,14 @@ export function AuctionStoryClient() {
                     <Link
                       key={t.code}
                       href={`/teams/${t.code}`}
-                      className="w-[82vw] max-w-[320px] shrink-0 snap-center rounded-2xl border border-white/10 bg-navy/65 p-4 transition hover:border-electric/50 sm:w-auto sm:max-w-none sm:p-5"
+                      className="rounded-2xl border border-white/10 bg-navy/65 p-4 transition hover:border-electric/50 sm:p-5"
                       style={{ borderLeftWidth: "3px", borderLeftColor: t.primaryColor }}
                     >
                       <div className="flex items-center justify-between gap-2">
                         <div className="flex min-w-0 items-center gap-2.5">
                           <TeamLogo code={t.code} size="sm" />
                           <div className="min-w-0">
-                            <h3 className="truncate font-serif text-base font-semibold text-offwhite sm:text-lg">{t.name}</h3>
+                            <h3 className="font-serif text-base font-semibold text-offwhite sm:text-lg">{t.name}</h3>
                             <p className="font-mono text-[10px] text-slateMuted sm:text-[11px]">
                               Purse {formatCrore(t.purse.workingBaselineCr)} · Spend {formatCrore(t.purse.expectedAuctionSpendCr)}
                             </p>
@@ -688,8 +687,8 @@ export function AuctionStoryClient() {
                           {grade}
                         </span>
                       </div>
-                      <p className="mt-2.5 line-clamp-2 text-xs leading-relaxed text-slateMuted sm:mt-3 sm:line-clamp-none">
-                        Top modeled additions:{" "}
+                      <p className="mt-2.5 text-xs leading-relaxed text-slateMuted sm:mt-3">
+                        Top projected additions:{" "}
                         <strong className="text-offwhite">
                           {t.predictedBuys
                             .slice(0, 3)
@@ -713,18 +712,17 @@ export function AuctionStoryClient() {
                 Our Strongest Validated Playing Combinations
               </h2>
               <p className="mt-2.5 text-sm text-slateMuted sm:mt-3">
-                Switch franchises below to preview our eligibility-gated Best XI, then click into
-                the full interactive cricket pitch inside each war room.
+                Switch franchises below to preview our projected Best XI (every player passed the
+                eligibility check), then click into the full interactive cricket pitch inside each war room.
               </p>
 
-              {/* Mobile: single horizontal scrollable pill strip | Desktop: flex-wrap unchanged */}
-              <div className="no-scrollbar -mx-4 mt-4 flex flex-nowrap gap-1.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:mt-5 sm:flex-wrap sm:gap-2 sm:overflow-visible sm:px-0 sm:pb-0">
+              <div className="mt-4 flex flex-wrap gap-1.5 sm:mt-5 sm:gap-2">
                 {ALL_TEAMS.map((t) => (
                   <button
                     key={t.code}
                     type="button"
                     onClick={() => setSelectedDreamTeam(t.code)}
-                    className={`shrink-0 rounded-full border px-3 py-1.5 font-mono text-xs font-semibold transition sm:px-3.5 ${
+                    className={`rounded-full border px-3 py-1.5 font-mono text-xs font-semibold transition sm:px-3.5 ${
                       selectedDreamTeam === t.code
                         ? "border-electric bg-electric text-midnight"
                         : "border-white/15 bg-navy text-slateMuted hover:text-offwhite"
@@ -763,13 +761,13 @@ export function AuctionStoryClient() {
                     <li key={p.player_id}>
                       <Link
                         href={`/players/${p.player_id}`}
-                        className="flex items-center justify-between rounded-xl border border-white/10 bg-midnight/75 px-3 py-2 text-xs hover:border-electric/50 sm:px-3.5 sm:py-2.5"
+                        className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-midnight/75 px-3 py-2 text-xs hover:border-electric/50 sm:px-3.5 sm:py-2.5"
                       >
                         <div className="flex min-w-0 items-center gap-2 sm:gap-2.5">
                           <span className="font-mono text-slateMuted">
                             {String(p.batting_position).padStart(2, "0")}
                           </span>
-                          <span className="truncate font-semibold text-offwhite">{p.player_name}</span>
+                          <span className="font-semibold text-offwhite">{p.player_name}</span>
                           {p.is_designated_wk && (
                             <span className="rounded bg-gavel/20 px-1 text-[9px] font-bold text-gavel">WK</span>
                           )}
@@ -803,16 +801,19 @@ export function AuctionStoryClient() {
               </h2>
               <div className="mt-3.5 space-y-3.5 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:space-y-4 sm:text-base">
                 <p>
-                  Every figure in this story traces back to an auditable pipeline frozen before the
-                  auction: direct BCCI PDF extraction (282 auction players, 184 retentions, 89
-                  releases), an independent 15 December withdrawal audit, 1.59 million Cricsheet
-                  deliveries across 14 leagues, Empirical Bayes sample-size ratings, time-aware
-                  Ridge + Random Forest valuation models trained on 273 real IPL contracts, and a
-                  live set-by-set ascending bidding simulation cross-checked with integer programming.
+                  Every figure in this story traces back to a checked pipeline that was locked before the
+                  auction: the official BCCI lists (282 auction players, 184 retentions, 89 releases), an
+                  independent 15 December withdrawal check, about 1.6 million ball-by-ball records from
+                  recent T20 leagues, player ratings that avoid over-trusting small samples, price
+                  estimates tested on 273 real IPL contracts, and a set-by-set auction simulation
+                  cross-checked with a second method.{" "}
+                  <Link href="/research" className="font-semibold text-electric hover:underline">
+                    The technical details are on the Research page.
+                  </Link>
                 </p>
                 <p>
                   Cricket auctions will always surprise us — one unexpected paddle in Goa can ripple
-                  through five tables. That is why our predictions are frozen with SHA-256 hashes
+                  through five tables. That is why our predictions are locked with SHA-256 checksums
                   before the hammer falls, ready to be graded honestly once the real results arrive.
                 </p>
               </div>
@@ -821,8 +822,6 @@ export function AuctionStoryClient() {
                 <BlueprintReveal
                   src="/images/generated/war-room-editorial.webp"
                   alt="War room overlooking night cricket stadium"
-                  blueprintTitle="BEYOND THE GAVEL // INTERACTIVE PLATFORM"
-                  blueprintMeta="EXPLORE ALL 491 PROFILES"
                   credit={
                     warRoomImg
                       ? {
@@ -838,7 +837,7 @@ export function AuctionStoryClient() {
                 />
               </div>
 
-              {/* Final CTA into Beyond the Gavel Interactive Dashboard */}
+              {/* Final CTA into the Beyond the Gavel interactive dashboard */}
               <div className="mt-6 flex flex-wrap items-center gap-4 rounded-2xl border border-electric/30 bg-navy p-5 sm:mt-8 sm:p-6">
                 <div className="flex-1">
                   <h3 className="font-serif text-xl font-semibold text-offwhite sm:text-2xl">

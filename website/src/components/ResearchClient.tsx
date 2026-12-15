@@ -21,6 +21,7 @@ import {
   YAxis,
 } from "recharts";
 import { AUCTION_PLAYERS, SUMMARY } from "@/lib/data";
+import { FREEZE_MANIFEST_SHA256 } from "@/lib/freeze";
 import { eligibilityBadgeStyle } from "@/lib/format";
 import type { ImageRegistryItem } from "@/lib/types";
 
@@ -120,7 +121,7 @@ export function ResearchClient() {
             icon: Lock,
             label: "Prediction Freeze",
             val: "Immutable v1.0",
-            sub: "SHA-256 checksummed before 16 Dec 11:00 IST",
+            sub: `SHA-256: ${FREEZE_MANIFEST_SHA256.slice(0, 16)}…`,
           },
         ].map((card) => {
           const Ic = card.icon;

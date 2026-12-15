@@ -6,7 +6,7 @@ import { ArrowUpDown, Columns3, Search, SlidersHorizontal, X } from "lucide-reac
 import { ALL_PLAYERS, AUCTION_PLAYERS } from "@/lib/data";
 import { PlayerAvatar } from "./PlayerAvatar";
 import { TeamLogo } from "./TeamLogo";
-import { eligibilityBadgeStyle, formatCrore, formatStat } from "@/lib/format";
+import { eligibilityBadgeStyle, formatCrore, formatStat, setCodeToPlain } from "@/lib/format";
 import type { PlayerRecord } from "@/lib/types";
 
 export function PlayersDirectoryClient() {
@@ -448,7 +448,7 @@ export function PlayersDirectoryClient() {
                   </span>
                   {p.inOfficialAuctionList ? (
                     <span className="absolute left-2.5 top-2.5 rounded-full border border-white/15 bg-midnight/75 px-2.5 py-0.5 font-mono text-[10px] text-offwhite backdrop-blur-md">
-                      {p.auctionSet} · {formatCrore(p.basePriceCr)}
+                      {setCodeToPlain(p.auctionSet, p.basePriceCr)}
                     </span>
                   ) : (
                     p.retainedTeam && (

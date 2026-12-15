@@ -25,7 +25,8 @@ import { TeamLogo } from "./TeamLogo";
 import { BlueprintReveal } from "./BlueprintReveal";
 import { PlayerAvatar } from "./PlayerAvatar";
 import { CricketPitchXI } from "./CricketPitchXI";
-import { confidenceColor, formatCrore, formatProjectedReason } from "@/lib/format";
+import { ConfidenceBadge } from "./ConfidenceBadge";
+import { formatBuyback, formatCrore, formatProjectedReason } from "@/lib/format";
 
 export function TeamWarRoomClient({ team }: { team: TeamRecord }) {
   const warRoomImg = IMAGE_BY_ASSET_ID["IMG-EDITORIAL-WARROOM"];
@@ -150,8 +151,6 @@ export function TeamWarRoomClient({ team }: { team: TeamRecord }) {
             <BlueprintReveal
               src="/images/generated/war-room-editorial.webp"
               alt={`${team.name} tactical war room visual`}
-              blueprintTitle={`${team.code} TACTICAL BLUEPRINT`}
-              blueprintMeta={`${team.slots.activeRetained} RETAINED · ${team.slots.available} SLOTS`}
               credit={
                 warRoomImg
                   ? {
@@ -369,9 +368,7 @@ export function TeamWarRoomClient({ team }: { team: TeamRecord }) {
                                 OS
                               </span>
                             )}
-                            <span className={`rounded-full border px-2 py-0.5 text-[10px] font-semibold ${confidenceColor(b.confidence)}`}>
-                              {b.confidence}
-                            </span>
+                            <ConfidenceBadge kind="prediction" level={b.confidence} />
                           </div>
                           <p className="text-xs text-slateMuted">
                             {b.role} · {b.country} · Overall Rating {b.quality}/100 · {b.numBidders} bidder(s)
@@ -386,10 +383,10 @@ export function TeamWarRoomClient({ team }: { team: TeamRecord }) {
                       </div>
                     </div>
                     <p className="mt-2.5 text-xs leading-relaxed text-offwhite/80">
-                      {formatProjectedReason(b.reason, team.code)}
+                      {formatProjectedReason(b.reason, team.code, b.playerId)}
                     </p>
                     {b.buybackExplanation && (
-                      <p className="mt-1.5 text-[11px] text-electric">{b.buybackExplanation}</p>
+                      <p className="mt-1.5 text-[11px] text-electric">{formatBuyback(b.buybackExplanation)}</p>
                     )}
                   </Link>
                 );

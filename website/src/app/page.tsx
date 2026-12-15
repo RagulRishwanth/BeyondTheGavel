@@ -14,6 +14,9 @@ import { ParticleScatterHero } from "@/components/ParticleScatterHero";
 import { BlueprintReveal } from "@/components/BlueprintReveal";
 import { PlayerAvatar } from "@/components/PlayerAvatar";
 import { TeamLogo } from "@/components/TeamLogo";
+import { ConfidenceBadge } from "@/components/ConfidenceBadge";
+import { SuitorLogos } from "@/components/SuitorLogos";
+import { unsoldWatchReason } from "@/lib/editorial";
 import {
   ALL_TEAMS,
   AUCTION_PLAYERS,
@@ -22,10 +25,10 @@ import {
   SUMMARY,
 } from "@/lib/data";
 import {
-  confidenceColor,
   eligibilityBadgeStyle,
   formatCrore,
   formatProjectedReason,
+  setCodeToPlain,
 } from "@/lib/format";
 
 export default function HomePage() {
@@ -109,7 +112,7 @@ export default function HomePage() {
                     {eligBadge.shortLabel}
                   </span>
                   <span className="absolute left-2.5 top-2.5 rounded-full border border-white/15 bg-midnight/75 px-2.5 py-0.5 font-mono text-[10px] font-bold text-gavel backdrop-blur-md">
-                    SET {p.auctionSet} · BASE {formatCrore(p.basePriceCr)}
+                    {setCodeToPlain(p.auctionSet, p.basePriceCr)}
                   </span>
                 </div>
 
@@ -169,7 +172,7 @@ export default function HomePage() {
           <div className="flex items-center gap-2 text-amber-200">
             <ShieldAlert className="h-4 w-4 shrink-0 text-amber-400" />
             <span>
-              <strong>Eligibility Gate Active:</strong>{" "}
+              <strong>Eligibility Check Active:</strong>{" "}
               {withdrawnList.map((p) => p.name).join(", ")} excluded as confirmed PSL withdrawals;{" "}
               {partialList.map((p) => p.name).join(" & ")} flagged partial availability (post-2 May 2027).
             </span>
@@ -236,41 +239,21 @@ export default function HomePage() {
                     </div>
                   </div>
 
-                  {/* Competing Franchise Crests */}
+                  {/* Competing Franchise Crests (Top 3 + "+N more") */}
                   <div className="mt-5 flex flex-wrap items-center gap-2">
                     <span className="mr-1 text-[11px] uppercase tracking-wider text-slateMuted">
                       Suitors:
                     </span>
-                    {b.competingBidders.map((code, idx) => (
-                      <Link
-                        key={code}
-                        href={`/teams/${code}`}
-                        className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-semibold transition ${
-                          idx === 0
-                            ? "border-gavel/50 bg-gavel/15 text-gavel"
-                            : "border-white/10 bg-navy/70 text-offwhite/85 hover:border-electric/50"
-                        }`}
-                      >
-                        <TeamLogo code={code} size="xs" />
-                        <span>{code}</span>
-                        {idx === 0 && <span className="text-[9px] uppercase">Fav</span>}
-                      </Link>
-                    ))}
+                    <SuitorLogos codes={b.competingBidders} />
                   </div>
 
                   <p className="mt-4 text-xs leading-relaxed text-slateMuted">
-                  {formatProjectedReason(b.narrative, b.predictedWinner)}
-                </p>
+                    {formatProjectedReason(b.narrative, b.predictedWinner, b.playerId)}
+                  </p>
                 </div>
 
                 <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-3 text-xs">
-                  <span
-                    className={`rounded-full border px-2.5 py-0.5 text-[10px] font-semibold ${confidenceColor(
-                      b.confidence
-                    )}`}
-                  >
-                    Prediction Confidence: {b.confidence}
-                  </span>
+                  <ConfidenceBadge kind="prediction" level={b.confidence} />
                   <Link
                     href={`/players/${b.playerId}`}
                     className="font-semibold text-electric hover:underline"
@@ -458,8 +441,8 @@ export default function HomePage() {
                       </span>
                     </div>
                     <p className="mt-1 line-clamp-2 text-[11px] text-slateMuted">
-                    {formatProjectedReason(u.reason)}
-                  </p>
+                      {unsoldWatchReason(u)}
+                    </p>
                   </Link>
                 ))}
               </div>
@@ -475,8 +458,6 @@ export default function HomePage() {
             <BlueprintReveal
               src="/images/generated/auction-story-cover.webp"
               alt="IPL 2027 Auction Gavel on illuminated podium"
-              blueprintTitle="THE AUCTION STORY // MAGAZINE EDITION"
-              blueprintMeta="10 CHAPTERS · INTERACTIVE"
               credit={
                 gavelImg
                   ? {

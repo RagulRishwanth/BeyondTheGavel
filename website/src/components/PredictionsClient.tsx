@@ -21,14 +21,110 @@ import {
 import { ALL_TEAMS, PLAYER_BY_ID, SUMMARY } from "@/lib/data";
 import { TeamLogo } from "./TeamLogo";
 import { PlayerAvatar } from "./PlayerAvatar";
-import { confidenceColor, formatCrore, formatProjectedReason } from "@/lib/format";
+import { ConfidenceBadge } from "./ConfidenceBadge";
+import { SuitorLogos } from "./SuitorLogos";
+import { FreezeBadge } from "./FreezeBadge";
+import { PredictedVsActual, type ActualResult } from "./PredictedVsActual";
+import {
+  formatBuyback,
+  formatCrore,
+  formatProjectedReason,
+  setCodeToPlain,
+} from "@/lib/format";
+import { unsoldWatchReason } from "@/lib/editorial";
 import type { CompactPrediction } from "@/lib/types";
 
 type ViewTab = "biggest" | "battles" | "bargains" | "unsold" | "wildcards" | "strategy" | "scenarios";
 
-export function PredictionsClient() {
+interface Filterable {
+  playerId: string;
+  basePriceCr: number;
+  priceCr?: number;
+  isOverseas?: boolean;
+  destinationConfidence?: string;
+  confidence?: string;
+}
+
+export function PredictionsClient({ actualResults = null }: { actualResults?: ActualResult[] | null }) {
   const [tab, setTab] = useState<ViewTab>("biggest");
   const [scenario, setScenario] = useState<"conservative" | "balanced" | "aggressive">("balanced");
+  const [onlyOverseas, setOnlyOverseas] = useState(false);
+  const [under2, setUnder2] = useState(false);
+  const [highConf, setHighConf] = useState(false);
+  const anyFilter = onlyOverseas || under2 || highConf;
+
+  // Filters combine (AND) and update the list instantly.
+  const applyFilters = <T extends Filterable>(items: T[]): T[] =>
+    items.filter((it) => {
+      const overseas = it.isOverseas ?? PLAYER_BY_ID[it.playerId]?.isOverseas ?? false;
+      if (onlyOverseas && !overseas) return false;
+      const price = it.priceCr ?? it.basePriceCr;
+      if (under2 && !(price < 2)) return false;
+      const conf = it.destinationConfidence ?? it.confidence;
+      if (highConf && conf !== "HIGH") return false;
+      return true;
+    });
+
+  const renderEmpty = (message?: string) => (
+    <div className="rounded-2xl border border-white/10 bg-navy/50 p-6 text-sm text-slateMuted">
+      {message || "No players match these filters."}{" "}
+      <button
+        type="button"
+        onClick={() => {
+          setOnlyOverseas(false);
+          setUnder2(false);
+          setHighConf(false);
+        }}
+        className="font-semibold text-electric hover:underline"
+      >
+        Clear filters
+      </button>
+    </div>
+  );
+
+  const renderFilterBar = (shown: number, total: number) => (
+    <div className="mb-5 flex flex-wrap items-center gap-2" role="group" aria-label="Filter predictions">
+      <span className="mr-1 text-[11px] font-semibold uppercase tracking-wider text-slateMuted">Filter</span>
+      {(
+        [
+          ["Overseas only", onlyOverseas, setOnlyOverseas, "Show only overseas players"],
+          ["Under ₹2 Cr", under2, setUnder2, "Projected price under ₹2 Cr (base price for unsold-watch players)"],
+          ["High confidence", highConf, setHighConf, "Only players with HIGH Prediction Confidence"],
+        ] as Array<[string, boolean, (v: boolean) => void, string]>
+      ).map(([label, on, set, hint]) => (
+        <button
+          key={label}
+          type="button"
+          aria-pressed={on}
+          title={hint}
+          onClick={() => set(!on)}
+          className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
+            on
+              ? "border-gavel bg-gavel text-midnight shadow"
+              : "border-white/15 bg-navy/60 text-slateMuted hover:border-white/30 hover:text-offwhite"
+          }`}
+        >
+          {label}
+        </button>
+      ))}
+      <span className="ml-auto text-[11px] tabular-nums text-slateMuted">
+        Showing {shown} of {total}
+        {anyFilter && (
+          <button
+            type="button"
+            onClick={() => {
+              setOnlyOverseas(false);
+              setUnder2(false);
+              setHighConf(false);
+            }}
+            className="ml-2 font-semibold text-electric hover:underline"
+          >
+            Clear
+          </button>
+        )}
+      </span>
+    </div>
+  );
 
   const strategyChartData = ALL_TEAMS.map((t) => ({
     team: t.code,
@@ -37,7 +133,15 @@ export function PredictionsClient() {
     remaining: t.purse.projectedRemainingCr,
   })).sort((a, b) => b.startingPurse - a.startingPurse);
 
-  const renderPredictionCards = (items: CompactPrediction[]) => (
+  const battlesShown = applyFilters(SUMMARY.biddingBattles);
+  const unsoldShown = applyFilters(SUMMARY.unsoldWatch);
+
+  const renderPredictionCards = (allItems: CompactPrediction[]) => {
+    const items = applyFilters(allItems);
+    return (
+    <div>
+    {renderFilterBar(items.length, allItems.length)}
+    {items.length === 0 ? renderEmpty() : (
     <div className="grid gap-4 lg:grid-cols-2">
       {items.map((p) => {
         const full = PLAYER_BY_ID[p.playerId];
@@ -67,12 +171,9 @@ export function PredictionsClient() {
                       >
                         {p.name}
                       </Link>
-                      <span className="rounded bg-midnight px-2 py-0.5 font-mono text-[10px] text-slateMuted">
-                        Set {p.set}
-                      </span>
                     </div>
                     <p className="mt-0.5 text-xs text-slateMuted">
-                      {p.role} · {p.country} · Base {formatCrore(p.basePriceCr)} · Overall Rating{" "}
+                      {setCodeToPlain(p.set, p.basePriceCr)} · {p.country} · Overall Rating{" "}
                       <strong className="text-electric">{p.quality}/100</strong>
                     </p>
                   </div>
@@ -93,19 +194,20 @@ export function PredictionsClient() {
               </div>
 
               <p className="mt-3 text-xs leading-relaxed text-offwhite/85">
-                {formatProjectedReason(p.reason, p.destination)}
+                {formatProjectedReason(p.reason, p.destination, p.playerId)}
               </p>
               {p.buybackExplanation && (
                 <p className="mt-2 rounded-lg border border-electric/20 bg-electric/5 px-3 py-1.5 text-[11px] text-electric">
-                  {p.buybackExplanation}
+                  {formatBuyback(p.buybackExplanation)}
                 </p>
               )}
             </div>
 
             <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-3 text-xs">
-              <span className={`rounded-full border px-2.5 py-0.5 text-[10px] font-semibold ${confidenceColor(p.destinationConfidence)}`}>
-                Prediction Confidence: {p.destinationConfidence}
-              </span>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <ConfidenceBadge kind="prediction" level={p.destinationConfidence} />
+                <ConfidenceBadge kind="price" level={p.priceConfidence} />
+              </div>
               {p.alternatives.length > 0 && (
                 <div className="flex items-center gap-1.5 text-[11px] text-slateMuted">
                   <span>Other Suitors:</span>
@@ -126,7 +228,10 @@ export function PredictionsClient() {
         );
       })}
     </div>
-  );
+    )}
+    </div>
+    );
+  };
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
@@ -142,6 +247,7 @@ export function PredictionsClient() {
           Where the marquee signings are headed, which players could spark multi-franchise bidding
           wars, and who represents the sharpest value across all 264 verified eligible candidates.
         </p>
+        <FreezeBadge />
 
         {/* Sub-view Navigation Pills */}
         <div className="mt-6 flex flex-wrap gap-2">
@@ -191,8 +297,10 @@ export function PredictionsClient() {
             <h2 className="font-serif text-2xl font-semibold text-offwhite">
               Bidding Battles ({SUMMARY.biddingBattles.length} Contested Players)
             </h2>
+            {renderFilterBar(battlesShown.length, SUMMARY.biddingBattles.length)}
+            {battlesShown.length === 0 && renderEmpty()}
             <div className="grid gap-4 lg:grid-cols-2">
-              {SUMMARY.biddingBattles.map((b) => {
+              {battlesShown.map((b) => {
                 const full = PLAYER_BY_ID[b.playerId];
                 const escPct = Math.min(100, (b.escalationMultiple / 11) * 100);
                 return (
@@ -249,31 +357,17 @@ export function PredictionsClient() {
                       </div>
                     </div>
 
-                    {/* Team-vs-Team Official Logo Confrontation */}
-                    <div className="mt-4 flex flex-wrap items-center gap-2">
-                      {b.competingBidders.map((code, idx) => (
-                        <React.Fragment key={code}>
-                          <Link
-                            href={`/teams/${code}`}
-                            className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-semibold ${
-                              idx === 0
-                                ? "border-gavel bg-gavel/20 text-gavel"
-                                : "border-white/10 bg-midnight text-offwhite/85"
-                            }`}
-                          >
-                            <TeamLogo code={code} size="xs" />
-                            <span>{code}</span>
-                          </Link>
-                          {idx < b.competingBidders.length - 1 && (
-                            <span className="font-mono text-[10px] text-slateMuted">vs</span>
-                          )}
-                        </React.Fragment>
-                      ))}
+                    {/* Top three suitors + "+N more" */}
+                    <div className="mt-4">
+                      <SuitorLogos codes={b.competingBidders} />
                     </div>
 
                     <p className="mt-3 text-xs leading-relaxed text-slateMuted">
-                {formatProjectedReason(b.narrative, b.predictedWinner)}
-              </p>
+                      {formatProjectedReason(b.narrative, b.predictedWinner, b.playerId)}
+                    </p>
+                    <div className="mt-3 border-t border-white/10 pt-3">
+                      <ConfidenceBadge kind="prediction" level={b.confidence} />
+                    </div>
                   </div>
                 );
               })}
@@ -299,8 +393,15 @@ export function PredictionsClient() {
               With only 68 slots (27 overseas) across 264 eligible candidates, high base prices or
               partial-season PSL availability put several recognizable names at real unsold risk.
             </p>
+            {renderFilterBar(unsoldShown.length, SUMMARY.unsoldWatch.length)}
+            {unsoldShown.length === 0 &&
+              renderEmpty(
+                highConf
+                  ? "Unsold-watch players have no projected destination, so they have no Prediction Confidence to filter on."
+                  : undefined
+              )}
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {SUMMARY.unsoldWatch.map((u) => {
+              {unsoldShown.map((u) => {
                 const full = PLAYER_BY_ID[u.playerId];
                 return (
                   <Link
@@ -330,8 +431,8 @@ export function PredictionsClient() {
                       </span>
                     </div>
                     <p className="mt-3 text-xs leading-relaxed text-slateMuted">
-                {formatProjectedReason(u.reason)}
-              </p>
+                      {unsoldWatchReason(u)}
+                    </p>
                     <div className="mt-3 flex items-center justify-between border-t border-white/10 pt-2.5 text-[11px] text-slateMuted tabular-nums">
                       <span>Overall Rating: <strong className="text-offwhite">{u.quality}</strong>/100</span>
                       <span>Closest Fits: {u.closestFitTeams.join(", ") || "—"}</span>
@@ -437,6 +538,9 @@ export function PredictionsClient() {
           </div>
         )}
       </div>
+
+      <PredictedVsActual results={actualResults} />
     </div>
   );
 }
+

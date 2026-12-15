@@ -59,6 +59,7 @@ export function eligibilityBadgeStyle(status: string): {
   }
 }
 
+/** One confidence scale (HIGH / MEDIUM / LOW) used for both Prediction and Price Confidence. */
 export function confidenceColor(conf: string): string {
   if (conf === "HIGH") return "text-emerald-300 bg-emerald-500/15 border-emerald-400/30";
   if (conf === "MEDIUM") return "text-sky-300 bg-sky-500/15 border-sky-400/30";
@@ -82,35 +83,142 @@ export function countryFlagCode(country: string): string {
   return map[country] || country.slice(0, 3).toUpperCase();
 }
 
+/* ------------------------------------------------------------------ */
+/* Plain-English presentation helpers (presentation layer only)        */
+/* ------------------------------------------------------------------ */
+
+/** Formats a crore value without trailing zeros, e.g. 2 -> "₹2 Cr", 0.5 -> "₹0.5 Cr". */
+export function formatCroreShort(val: number | null | undefined): string {
+  if (val === null || val === undefined || Number.isNaN(val)) return "—";
+  return `₹${Number(val.toFixed(2))} Cr`;
+}
+
+const SET_PREFIX_LABELS: Array<[string, string]> = [
+  ["UBA", "Uncapped batter"],
+  ["UAL", "Uncapped all-rounder"],
+  ["UFA", "Uncapped fast bowler"],
+  ["UWK", "Uncapped wicketkeeper"],
+  ["USP", "Uncapped spinner"],
+  ["BA", "Batter"],
+  ["AL", "All-rounder"],
+  ["FA", "Fast bowler"],
+  ["WK", "Wicketkeeper"],
+  ["SP", "Spinner"],
+];
+
+/** "BA1" + 2.0 -> "Batter, base ₹2 Cr" (replaces internal auction-set codes in card text). */
+export function setCodeToPlain(
+  code: string | null | undefined,
+  baseCr: number | null | undefined
+): string {
+  const c = (code || "").toUpperCase();
+  const hit = SET_PREFIX_LABELS.find(([prefix]) => c.startsWith(prefix));
+  const label = hit ? hit[1] : "Player";
+  return `${label}, base ${formatCroreShort(baseCr)}`;
+}
+
+export function plainJoin(items: string[]): string {
+  if (items.length <= 1) return items.join("");
+  return `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
+}
+
+export function hashString(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+const TEAM_CODES = "csk|dc|gt|kkr|lsg|mi|pbks|rr|rcb|srh";
+
+function normaliseCasing(text: string): string {
+  return text
+    .replace(new RegExp(`\\b(${TEAM_CODES})(\\u2019s|'s)?\\b`, "gi"), (_m, code: string, poss?: string) =>
+      `${code.toUpperCase()}${poss ? "'s" : ""}`
+    )
+    .replace(/\bstarting xi\b/gi, "starting XI")
+    .replace(/\bplaying xi\b/gi, "playing XI")
+    .replace(/\bipl\b/gi, "IPL")
+    .replace(/\bt20\b/gi, "T20")
+    .replace(/(\d)\s*cr\b/g, "$1 Cr");
+}
+
 /**
- * Ensures model-generated selection explanations use clear projection language
- * rather than past-tense auction outcomes, and normalizes team/cricket casing
- * without altering the frozen pre-auction prediction datasets.
+ * Turns model-generated selection explanations into varied, plain-English projection wording.
+ * Presentation only: every fact (teams, bidder counts, rating gain, buyback note) is preserved,
+ * and the underlying prediction data is never modified. The sentence template is chosen
+ * deterministically from `seed` (defaults to the text itself) so cards do not all read alike.
  */
 export function formatProjectedReason(
   reason: string | null | undefined,
-  teamCode?: string | null
+  teamCode?: string | null,
+  seed?: string
 ): string {
   if (!reason) return "";
-  let out = reason.trim();
-  const team = teamCode ? teamCode.toUpperCase() : "this franchise";
+  let out = normaliseCasing(reason.trim());
+  const T = teamCode ? teamCode.toUpperCase() : "the projected buyer";
+  const h = hashString(seed ?? out);
 
-  if (/^Outbid\b/i.test(out)) {
-    out = out.replace(/^Outbid\b/i, `Our model projects ${team} to outbid`);
-  } else if (/^Secured\b/i.test(out)) {
-    out = out.replace(/^Secured\b/i, `Our model projects ${team} to acquire this player`);
-  } else if (/^Won\b/i.test(out)) {
-    out = out.replace(/^Won\b/i, `Our model projects ${team} to win`);
+  // Lead clause --------------------------------------------------------
+  const outbid = out.match(/^Outbid ([A-Z, ]+?) in an? (\d+)-franchise bidding contest\.\s*/);
+  const edged = out.match(/^Edged out ([A-Z]+) in a head-to-head duel\.\s*/);
+  const secured = out.match(/^Secured cleanly at base price with limited direct competition\.\s*/);
+
+  if (outbid) {
+    const rivals = plainJoin(outbid[1].split(/,\s*/).filter(Boolean));
+    const k = outbid[2];
+    const lead = [
+      `Our model projects ${T} to outbid ${rivals} in a ${k}-franchise bidding contest.`,
+      `In a ${k}-franchise contest, our model has ${T} beating ${rivals} to the signing.`,
+      `${T} is projected to see off ${rivals}, with ${k} franchises in the hunt.`,
+      `Our model sees ${T} winning out over ${rivals} among ${k} interested franchises.`,
+      `${k} franchises are in the mix, but our model gives ${T} the edge over ${rivals}.`,
+    ][h % 5];
+    out = lead + " " + out.slice(outbid[0].length);
+  } else if (edged) {
+    const rival = edged[1];
+    const lead = [
+      `Our model projects ${T} to edge out ${rival} in a head-to-head contest.`,
+      `It comes down to ${T} and ${rival}, and our model gives ${T} the edge.`,
+      `In a two-team contest with ${rival}, ${T} is projected to win.`,
+    ][h % 3];
+    out = lead + " " + out.slice(edged[0].length);
+  } else if (secured) {
+    const lead = [
+      `Our model projects ${T} to sign him at base price with little competition.`,
+      `${T} is projected to land him at base price, with few rivals.`,
+      `Few rivals are expected, so our model has ${T} signing him at base price.`,
+    ][h % 3];
+    out = lead + " " + out.slice(secured[0].length);
   }
 
-  // Normalize lowercase team codes & cricket abbreviations inside narrative text
-  out = out.replace(
-    /\b(csk|dc|gt|kkr|lsg|mi|pbks|rr|rcb|srh)('s)?\b/gi,
-    (_, code: string, poss?: string) => `${code.toUpperCase()}${poss || ""}`
-  );
-  out = out.replace(/\bstarting xi\b/gi, "starting XI");
-  out = out.replace(/\bplaying xi\b/gi, "playing XI");
-  out = out.replace(/\bipl\b/gi, "IPL");
-  out = out.replace(/\bt20\b/gi, "T20");
+  // Squad-need sentence -------------------------------------------------
+  out = out
+    .replace(/Addresses ([A-Z]+)'s priority (.+?) gap/g, (_m, team: string, need: string) =>
+      h % 2 === 0 ? `Fills ${team}'s top priority: ${need}` : `Answers ${team}'s biggest need: ${need}`
+    )
+    .replace(/Strengthens ([A-Z]+)'s (.+?) pool/g, "Adds depth to $1's $2 options")
+    .replace(/Provides (.+?) squad backup/g, "Provides backup cover as a $1")
+    .replace(/\(nos\. (\d+)[–-](\d+)\)/g, "(batting positions $1–$2)")
+    .replace(
+      /projects as an immediate starting XI upgrade \(\+([\d.]+) vs current baseline\)/g,
+      "expected to start straight away, a +$1 rating-point upgrade on the current XI"
+    )
+    .replace(
+      /viable price-reset buyback after ₹([\d.]+) Cr release/g,
+      "a sensible reunion at a lower price after his ₹$1 Cr release"
+    );
+
   return out;
+}
+
+/** Plain-English version of the buyback note (drops internal verdict labels). */
+export function formatBuyback(text: string | null | undefined): string {
+  if (!text) return "";
+  const t = normaliseCasing(text.trim());
+  const moved = t.match(/^Released by ([A-Z]+) \((₹[\d.]+ Cr)\); moves to ([A-Z]+) instead \([^)]*\)\.?$/);
+  if (moved) return `Released by ${moved[1]} (${moved[2]}); projected to join ${moved[3]} instead.`;
+  return t.replace(/^BUYBACK by ([A-Z]+):/, "Reunion with $1:");
 }

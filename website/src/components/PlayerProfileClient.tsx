@@ -22,12 +22,14 @@ import {
 import type { PlayerRecord } from "@/lib/types";
 import { PlayerAvatar } from "./PlayerAvatar";
 import { TeamLogo } from "./TeamLogo";
+import { ConfidenceBadge } from "./ConfidenceBadge";
 import {
-  confidenceColor,
   eligibilityBadgeStyle,
+  formatBuyback,
   formatCrore,
   formatProjectedReason,
   formatStat,
+  setCodeToPlain,
 } from "@/lib/format";
 
 export function PlayerProfileClient({ player }: { player: PlayerRecord }) {
@@ -96,7 +98,7 @@ export function PlayerProfileClient({ player }: { player: PlayerRecord }) {
               </span>
               {player.inOfficialAuctionList && (
                 <span className="rounded-full border border-white/15 bg-navy px-3 py-1 font-mono text-xs text-offwhite">
-                  Set {player.auctionSet} · Serial #{player.auctionSerial}
+                  {setCodeToPlain(player.auctionSet, player.basePriceCr)} · Serial #{player.auctionSerial}
                 </span>
               )}
               {player.isSpecialistWk && (
@@ -215,19 +217,20 @@ export function PlayerProfileClient({ player }: { player: PlayerRecord }) {
                   </div>
                 </div>
 
-                <div className="flex flex-col items-end gap-1.5">
-                  <span className={`rounded-full border px-2.5 py-0.5 text-[10px] font-semibold ${confidenceColor(bal.destinationConfidence)}`}>
-                    Prediction Confidence: {bal.destinationConfidence}
-                  </span>
+                <div className="flex flex-wrap items-end gap-1.5">
+                  <ConfidenceBadge kind="prediction" level={bal.destinationConfidence} />
+                  {bal.status === "SOLD" && (
+                    <ConfidenceBadge kind="price" level={bal.priceConfidence} />
+                  )}
                 </div>
               </div>
 
               <p className="mt-3 text-xs leading-relaxed text-offwhite/85">
-                {formatProjectedReason(bal.selectionReason, bal.destination)}
+                {formatProjectedReason(bal.selectionReason, bal.destination, player.id)}
               </p>
               {bal.buybackExplanation && (
                 <p className="mt-2 rounded-lg border border-white/10 bg-midnight/60 px-3 py-2 text-xs text-electric">
-                  {bal.buybackExplanation}
+                  {formatBuyback(bal.buybackExplanation)}
                 </p>
               )}
 

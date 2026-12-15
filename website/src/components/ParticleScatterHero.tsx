@@ -2,38 +2,17 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Calendar, MapPin, ShieldCheck, Users } from "lucide-react";
+import { ArrowRight, MapPin, ShieldCheck, Users } from "lucide-react";
 import { useMotionPrefs } from "./MotionContext";
 import { ImageCreditButton } from "./ImageWithCredit";
+import { AuctionCountdown } from "./AuctionCountdown";
 import { IMAGE_BY_ASSET_ID, SUMMARY } from "@/lib/data";
-
-const AUCTION_TIMESTAMP_MS = Date.parse(SUMMARY.meta.auctionDateIso);
 
 export function ParticleScatterHero() {
   const containerRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const { reducedMotion } = useMotionPrefs();
   const [webglActive, setWebglActive] = useState(false);
-  const [countdown, setCountdown] = useState<{ d: number; h: number; m: number; s: number } | null>(null);
-
-  // Verified auction countdown (only active when before confirmed 16 Dec 2026 11:00 AM IST start)
-  useEffect(() => {
-    const update = () => {
-      const diff = AUCTION_TIMESTAMP_MS - Date.now();
-      if (diff <= 0) {
-        setCountdown(null);
-        return;
-      }
-      const d = Math.floor(diff / 86400000);
-      const h = Math.floor((diff % 86400000) / 3600000);
-      const m = Math.floor((diff % 3600000) / 60000);
-      const s = Math.floor((diff % 60000) / 1000);
-      setCountdown({ d, h, m, s });
-    };
-    update();
-    const id = window.setInterval(update, 1000);
-    return () => window.clearInterval(id);
-  }, []);
 
   // Signature Animation 01: Three.js Particle Scatter Hero
   useEffect(() => {
@@ -381,6 +360,8 @@ export function ParticleScatterHero() {
             10 franchises. 282 names on the original list. One auction. Thousands of possibilities.
           </p>
 
+          <AuctionCountdown />
+
           <div className="mt-9 flex flex-wrap items-center gap-4">
             <Link
               href="/predictions"
@@ -401,28 +382,15 @@ export function ParticleScatterHero() {
 
         {/* Bottom Strip: Verified Auction Countdown + Key Verified Snapshot Facts */}
         <div className="grid gap-4 border-t border-white/10 pt-6 sm:grid-cols-2 lg:grid-cols-4">
-          {countdown ? (
-            <div className="rounded-xl border border-gavel/30 bg-midnight/75 px-4 py-3 backdrop-blur-md">
-              <div className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-gavel">
-                <Calendar className="h-3.5 w-3.5" />
-                Verified Auction Countdown
-              </div>
-              <div className="mt-1.5 font-mono text-xl font-bold tabular-nums text-offwhite">
-                {countdown.d}d : {String(countdown.h).padStart(2, "0")}h :{" "}
-                {String(countdown.m).padStart(2, "0")}m : {String(countdown.s).padStart(2, "0")}s
-              </div>
+          <div className="rounded-xl border border-white/15 bg-midnight/75 px-4 py-3 backdrop-blur-md">
+            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-gavel">
+              Confirmed Auction Schedule
             </div>
-          ) : (
-            <div className="rounded-xl border border-white/15 bg-midnight/75 px-4 py-3 backdrop-blur-md">
-              <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-gavel">
-                Verified BCCI Schedule
-              </div>
-              <div className="mt-1 text-sm font-semibold text-offwhite">
-                16 Dec 2026 · 11:00 AM IST
-              </div>
-              <div className="text-xs text-slateMuted">Pre-Auction Frozen Forecast</div>
+            <div className="mt-1 text-sm font-semibold text-offwhite">
+              16 Dec 2026 · 11:00 AM IST
             </div>
-          )}
+            <div className="text-xs text-slateMuted">Pre-auction projections, locked before the first bid</div>
+          </div>
 
           <div className="rounded-xl border border-white/10 bg-midnight/70 px-4 py-3 backdrop-blur-md">
             <div className="text-[11px] uppercase tracking-[0.18em] text-slateMuted">
