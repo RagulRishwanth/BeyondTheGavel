@@ -8,7 +8,7 @@ export const metadata = {
   openGraph: {
     title: "IPL 2027: The Auction That Could Change Everything",
     description:
-      "Beyond the Gavel's data-driven magazine feature covering projected marquee buys, bidding wars, bargains, and franchise report cards ahead of Goa.",
+      "Beyond the Gavel's data-driven magazine feature covering projected marquee buys, bidding wars, bargains, and franchise report cards for auction day in Goa (16 December 2026).",
     url: "https://beyond-the-gavel.vercel.app/story",
     siteName: "BEYOND THE GAVEL",
     type: "article",
@@ -25,7 +25,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "IPL 2027: The Auction That Could Change Everything — The Auction Story",
     description:
-      "Data-driven pre-auction projections for TATA IPL 2027: marquee buys, bidding wars, hidden gems, and projected Dream XIs.",
+      "Data-driven auction-day projections for TATA IPL 2027: marquee buys, bidding wars, hidden gems, and projected Dream XIs.",
     images: ["/images/generated/auction-story-cover.jpg"],
   },
 };

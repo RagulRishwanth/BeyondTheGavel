@@ -154,8 +154,8 @@ export function SiteFooter() {
               intelligence and editorial publication built for the TATA IPL 2027 Mini-Auction in Goa.
             </p>
             <p className="mt-4 text-xs text-slate-400">
-              Pre-Auction Data Snapshot: <span className="tabular-nums text-offwhite/85">15 December 2026 (IST)</span> ·
-              Official Auction: <span className="tabular-nums text-offwhite/85">16 December 2026, 11:00 AM IST · ITC Grand Goa</span>
+              Data Snapshot: <span className="tabular-nums text-offwhite/85">15 December 2026 (IST)</span> ·
+              Auction Day: <span className="tabular-nums text-offwhite/85">Today, 16 December 2026, 11:00 AM IST · ITC Grand Goa</span>
             </p>
           </div>
 
@@ -183,13 +183,13 @@ export function SiteFooter() {
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center">
           <div className="space-y-1">
             <p>
-              All player ratings (0–100), destination forecasts, and projected XIs are pre-auction model estimates, clearly separated from BCCI source PDFs, Cricsheet match records, and 15 December 2026 media-reported working purse baselines.
+              All player ratings (0–100), destination forecasts, and projected XIs are auction-day model projections, clearly separated from BCCI source PDFs, Cricsheet match records, and 15 December 2026 media-reported working purse baselines.
             </p>
             <p className="text-[11px] text-slate-500">
               Official IPL franchise logos are trademarks of their respective franchises / BCCI, used solely for nominative editorial identification. Atmospheric stadium, gavel, match, and war-room cover visuals are original generated artwork created for Beyond the Gavel.
             </p>
           </div>
-          <p className="shrink-0 tabular-nums">Beyond the Gavel v1.0 · Pre-Auction Freeze</p>
+          <p className="shrink-0 tabular-nums">Beyond the Gavel v1.0 · Auction Day, 16 Dec 2026</p>
         </div>
       </div>
     </footer>

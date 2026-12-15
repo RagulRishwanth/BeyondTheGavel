@@ -134,7 +134,7 @@ export function AuctionStoryClient() {
             </span>
             <span className="inline-flex items-center gap-1.5 text-[11px] text-slateMuted sm:gap-2 sm:text-xs">
               <Clock className="h-3.5 w-3.5" />
-              12 min interactive read · Data Cutoff 15 Dec 2026
+              12 min interactive read · Auction day, 16 December 2026
             </span>
           </div>
 
@@ -143,7 +143,7 @@ export function AuctionStoryClient() {
           </h1>
           <p className="mt-3 max-w-3xl text-base leading-relaxed text-offwhite/80 sm:mt-5 sm:text-xl">
             Beyond the Gavel’s data-driven predictions for the biggest buys, unexpected bargains,
-            franchise gambles, and potential disappointments heading into Goa.
+            franchise gambles, and potential disappointments for auction day in Goa (16 December 2026).
           </p>
 
           <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-slateMuted sm:mt-6 sm:gap-4">

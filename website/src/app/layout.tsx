@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "BEYOND THE GAVEL — IPL 2027 Auction Intelligence & Media Platform",
     description:
-      "Can Data Science Think Like an IPL Franchise? 10 franchises, 282 shortlisted players, 6,915 Cricsheet matches, and pre-auction projections for TATA IPL 2027.",
+      "Can Data Science Think Like an IPL Franchise? 10 franchises, 282 shortlisted players, 6,915 Cricsheet matches, and auction-day projections for TATA IPL 2027.",
     url: "https://beyond-the-gavel.vercel.app",
     siteName: "BEYOND THE GAVEL",
     type: "website",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "BEYOND THE GAVEL — IPL 2027 Auction Intelligence",
     description:
-      "Can Data Science Think Like an IPL Franchise? Pre-auction projections, franchise war rooms, and The Auction Story for IPL 2027.",
+      "Can Data Science Think Like an IPL Franchise? Auction-day projections, franchise war rooms, and The Auction Story for IPL 2027.",
     images: ["/images/generated/stadium-hero.jpg"],
   },
 };

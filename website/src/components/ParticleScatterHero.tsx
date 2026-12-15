@@ -389,7 +389,7 @@ export function ParticleScatterHero() {
             <div className="mt-1 text-sm font-semibold text-offwhite">
               16 Dec 2026 · 11:00 AM IST
             </div>
-            <div className="text-xs text-slateMuted">Pre-auction projections, locked before the first bid</div>
+            <div className="text-xs text-slateMuted">Auction day, 16 December 2026 · Locked before the first bid</div>
           </div>
 
           <div className="rounded-xl border border-white/10 bg-midnight/70 px-4 py-3 backdrop-blur-md">
