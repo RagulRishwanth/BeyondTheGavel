@@ -455,7 +455,7 @@ export function AuctionStoryClient() {
                       ))}
                     </div>
                     <p className="mt-2.5 line-clamp-3 text-xs leading-relaxed text-slateMuted sm:mt-3 sm:line-clamp-none">
-                      {w.narrative}
+                      {formatProjectedReason(w.narrative, w.predictedWinner)}
                     </p>
                   </div>
                 ))}
@@ -606,7 +606,7 @@ export function AuctionStoryClient() {
                       <span className="shrink-0 font-mono text-xs text-rose-300">{formatCrore(u.basePriceCr)}</span>
                     </div>
                     <p className="mt-1.5 line-clamp-3 text-[11px] leading-relaxed text-slateMuted sm:line-clamp-none">
-                      {u.reason}
+                      {formatProjectedReason(u.reason)}
                     </p>
                   </Link>
                 ))}

@@ -271,7 +271,9 @@ export function PredictionsClient() {
                       ))}
                     </div>
 
-                    <p className="mt-3 text-xs leading-relaxed text-slateMuted">{b.narrative}</p>
+                    <p className="mt-3 text-xs leading-relaxed text-slateMuted">
+                {formatProjectedReason(b.narrative, b.predictedWinner)}
+              </p>
                   </div>
                 );
               })}
@@ -327,7 +329,9 @@ export function PredictionsClient() {
                         {formatCrore(u.basePriceCr)}
                       </span>
                     </div>
-                    <p className="mt-3 text-xs leading-relaxed text-slateMuted">{u.reason}</p>
+                    <p className="mt-3 text-xs leading-relaxed text-slateMuted">
+                {formatProjectedReason(u.reason)}
+              </p>
                     <div className="mt-3 flex items-center justify-between border-t border-white/10 pt-2.5 text-[11px] text-slateMuted tabular-nums">
                       <span>Overall Rating: <strong className="text-offwhite">{u.quality}</strong>/100</span>
                       <span>Closest Fits: {u.closestFitTeams.join(", ") || "—"}</span>

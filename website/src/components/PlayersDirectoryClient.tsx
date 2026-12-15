@@ -255,7 +255,7 @@ export function PlayersDirectoryClient() {
                   ))}
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-slateMuted">Our Prediction &amp; Est. Value</td>
+                  <td className="py-2 pr-4 text-slateMuted">Projected Destination &amp; Est. Value</td>
                   {comparePlayers.map((cp) => (
                     <td key={cp.id} className="px-3 py-2 font-mono font-semibold text-gavel">
                       {cp.predictions?.balanced
@@ -506,7 +506,7 @@ export function PlayersDirectoryClient() {
                         </span>
                       </>
                     ) : (
-                      <span className="font-mono text-xs text-slateMuted">Our Prediction: Unsold</span>
+                      <span className="font-mono text-xs text-slateMuted">Projected: Unsold</span>
                     )
                   ) : p.retainedTeam ? (
                     <span className="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300">

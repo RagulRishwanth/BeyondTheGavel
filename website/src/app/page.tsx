@@ -25,6 +25,7 @@ import {
   confidenceColor,
   eligibilityBadgeStyle,
   formatCrore,
+  formatProjectedReason,
 } from "@/lib/format";
 
 export default function HomePage() {
@@ -257,7 +258,9 @@ export default function HomePage() {
                     ))}
                   </div>
 
-                  <p className="mt-4 text-xs leading-relaxed text-slateMuted">{b.narrative}</p>
+                  <p className="mt-4 text-xs leading-relaxed text-slateMuted">
+                  {formatProjectedReason(b.narrative, b.predictedWinner)}
+                </p>
                 </div>
 
                 <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-3 text-xs">
@@ -454,7 +457,9 @@ export default function HomePage() {
                         Base {formatCrore(u.basePriceCr)}
                       </span>
                     </div>
-                    <p className="mt-1 line-clamp-2 text-[11px] text-slateMuted">{u.reason}</p>
+                    <p className="mt-1 line-clamp-2 text-[11px] text-slateMuted">
+                    {formatProjectedReason(u.reason)}
+                  </p>
                   </Link>
                 ))}
               </div>
