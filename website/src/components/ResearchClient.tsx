@@ -353,7 +353,7 @@ export function ResearchClient() {
         <p className="mt-3 max-w-3xl text-sm text-slateMuted">
           No fictional auction outcomes are displayed here. Once the official BCCI TATA IPL 2027
           auction results conclude in Goa on 16 December 2026, our immutable pre-auction prediction
-          freeze (`predictions/pre_auction/`) will be graded transparently across eight public metrics:
+          freeze (<code className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-xs text-electric">predictions/pre_auction/</code>) will be graded transparently across eight public metrics:
         </p>
 
         <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -409,13 +409,16 @@ export function ResearchClient() {
           <h2 className="font-serif text-2xl font-semibold text-offwhite">
             Image &amp; Visual Asset Credits ({SUMMARY.imageRegistry.length})
           </h2>
-          <div className="mt-4 max-h-96 space-y-2 overflow-y-auto pr-1">
+          <p className="mt-2 text-xs text-slateMuted">
+            Official franchise logos are trademarks of their respective IPL franchises / BCCI (nominative editorial use). Atmospheric stadium, gavel, match, and war-room cover visuals are original generated artwork.
+          </p>
+          <div className="mt-3 max-h-96 space-y-2 overflow-y-auto pr-1">
             {(SUMMARY.imageRegistry as ImageRegistryItem[]).map((img) => (
               <div key={img.asset_id} className="rounded-xl border border-white/10 bg-navy/50 p-3.5 text-xs">
                 <div className="flex items-center justify-between gap-2">
                   <span className="font-semibold text-offwhite">{img.subject}</span>
                   <span className="rounded bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] text-emerald-300">
-                    {img.verification_status === "verified_original" ? "Original Asset" : img.licence}
+                    {img.verification_status === "verified_original" ? "Original Generated Artwork" : img.licence}
                   </span>
                 </div>
                 <div className="mt-1 text-slateMuted">Creator: {img.creator}</div>

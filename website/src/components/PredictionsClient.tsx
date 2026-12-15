@@ -21,7 +21,7 @@ import {
 import { ALL_TEAMS, PLAYER_BY_ID, SUMMARY } from "@/lib/data";
 import { TeamLogo } from "./TeamLogo";
 import { PlayerAvatar } from "./PlayerAvatar";
-import { confidenceColor, formatCrore } from "@/lib/format";
+import { confidenceColor, formatCrore, formatProjectedReason } from "@/lib/format";
 import type { CompactPrediction } from "@/lib/types";
 
 type ViewTab = "biggest" | "battles" | "bargains" | "unsold" | "wildcards" | "strategy" | "scenarios";
@@ -92,7 +92,9 @@ export function PredictionsClient() {
                 </Link>
               </div>
 
-              <p className="mt-3 text-xs leading-relaxed text-offwhite/85">{p.reason}</p>
+              <p className="mt-3 text-xs leading-relaxed text-offwhite/85">
+                {formatProjectedReason(p.reason, p.destination)}
+              </p>
               {p.buybackExplanation && (
                 <p className="mt-2 rounded-lg border border-electric/20 bg-electric/5 px-3 py-1.5 text-[11px] text-electric">
                   {p.buybackExplanation}

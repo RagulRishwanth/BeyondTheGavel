@@ -131,7 +131,7 @@ export function CricketPitchXI({
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-electric">
-            Predicted Combination · Eligibility-Gated
+            Model Projection · Eligibility-Gated Predicted Combination
           </p>
           <h3 className="mt-1 font-serif text-2xl font-semibold text-offwhite sm:text-3xl">
             {active.label}

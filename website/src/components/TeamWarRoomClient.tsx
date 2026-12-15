@@ -25,7 +25,7 @@ import { TeamLogo } from "./TeamLogo";
 import { BlueprintReveal } from "./BlueprintReveal";
 import { PlayerAvatar } from "./PlayerAvatar";
 import { CricketPitchXI } from "./CricketPitchXI";
-import { confidenceColor, formatCrore } from "@/lib/format";
+import { confidenceColor, formatCrore, formatProjectedReason } from "@/lib/format";
 
 export function TeamWarRoomClient({ team }: { team: TeamRecord }) {
   const warRoomImg = IMAGE_BY_ASSET_ID["IMG-EDITORIAL-WARROOM"];
@@ -327,7 +327,7 @@ export function TeamWarRoomClient({ team }: { team: TeamRecord }) {
               <div>
                 <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-gavel">
                   <Gavel className="h-4 w-4" />
-                  Our Predictions · Balanced Scenario
+                  Model Projections · Balanced Scenario
                 </p>
                 <h2 className="mt-1 font-serif text-3xl font-semibold text-offwhite">
                   Predicted Acquisitions ({team.predictedBuys.length})
@@ -385,7 +385,9 @@ export function TeamWarRoomClient({ team }: { team: TeamRecord }) {
                         </div>
                       </div>
                     </div>
-                    <p className="mt-2.5 text-xs leading-relaxed text-offwhite/80">{b.reason}</p>
+                    <p className="mt-2.5 text-xs leading-relaxed text-offwhite/80">
+                      {formatProjectedReason(b.reason, team.code)}
+                    </p>
                     {b.buybackExplanation && (
                       <p className="mt-1.5 text-[11px] text-electric">{b.buybackExplanation}</p>
                     )}

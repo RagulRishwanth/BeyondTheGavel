@@ -4,9 +4,33 @@ import { MotionProvider } from "@/components/MotionContext";
 import { SiteFooter, SiteHeader } from "@/components/SiteShell";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://beyond-the-gavel.vercel.app"),
   title: "BEYOND THE GAVEL — IPL 2027 Auction Intelligence & Media Platform",
   description:
-    "Can Data Science Think Like an IPL Franchise? Source-audited player scouting, ten franchise war rooms, auction predictions, predicted XIs, and interactive editorial journalism for IPL 2027.",
+    "Can Data Science Think Like an IPL Franchise? Source-audited player scouting, ten franchise war rooms, auction predictions, projected XIs, and interactive editorial journalism for IPL 2027.",
+  openGraph: {
+    title: "BEYOND THE GAVEL — IPL 2027 Auction Intelligence & Media Platform",
+    description:
+      "Can Data Science Think Like an IPL Franchise? 10 franchises, 282 shortlisted players, 6,915 Cricsheet matches, and pre-auction projections for TATA IPL 2027.",
+    url: "https://beyond-the-gavel.vercel.app",
+    siteName: "BEYOND THE GAVEL",
+    type: "website",
+    images: [
+      {
+        url: "/images/generated/stadium-hero.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Beyond the Gavel — Floodlit night cricket stadium ahead of the IPL 2027 Auction",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BEYOND THE GAVEL — IPL 2027 Auction Intelligence",
+    description:
+      "Can Data Science Think Like an IPL Franchise? Pre-auction projections, franchise war rooms, and The Auction Story for IPL 2027.",
+    images: ["/images/generated/stadium-hero.jpg"],
+  },
 };
 
 export default function RootLayout({

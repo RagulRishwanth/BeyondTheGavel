@@ -28,7 +28,7 @@ import {
 import { BlueprintReveal } from "./BlueprintReveal";
 import { PlayerAvatar } from "./PlayerAvatar";
 import { TeamLogo } from "./TeamLogo";
-import { formatCrore } from "@/lib/format";
+import { formatCrore, formatProjectedReason } from "@/lib/format";
 
 const CHAPTERS = [
   { id: "ch-01", num: "01", title: "The Big Picture", shortTitle: "Big Picture" },
@@ -305,7 +305,7 @@ export function AuctionStoryClient() {
                 Five Acquisitions Projected to Break the Bank
               </h2>
               <p className="mt-3 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:text-base">
-                In our Balanced scenario, six players cross the ₹12 crore mark. Every single one
+                In our Balanced scenario, six players reach ₹12 crore or more (five strictly above ₹12 crore, with Wanindu Hasaranga projected at ₹12.00 crore). Every single one
                 solves an acute, irreplaceable role bottleneck: explosive left-handed finishing,
                 powerplay swing, 145 km/h death-overs slinging, or frontline wrist spin.
               </p>
@@ -396,7 +396,7 @@ export function AuctionStoryClient() {
                         </div>
 
                         <p className="mt-3 line-clamp-3 text-xs leading-relaxed text-offwhite/85 sm:line-clamp-none sm:text-sm">
-                          {p.reason}
+                          {formatProjectedReason(p.reason, p.destination)}
                         </p>
                         <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-2.5 text-xs sm:justify-start sm:gap-3 sm:border-0 sm:pt-0">
                           <Link href={`/players/${p.playerId}`} className="font-semibold text-electric hover:underline">
@@ -569,7 +569,7 @@ export function AuctionStoryClient() {
                       </span>
                     </div>
                     <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-slateMuted sm:line-clamp-none">
-                      {w.buybackExplanation || w.reason}
+                      {w.buybackExplanation || formatProjectedReason(w.reason, w.destination)}
                     </p>
                   </Link>
                 ))}
@@ -585,7 +585,7 @@ export function AuctionStoryClient() {
                 Famous Names Facing a Silent Room
               </h2>
               <p className="mt-3 text-[15px] leading-relaxed text-offwhite/85 sm:mt-4 sm:text-base">
-                With 264 eligible candidates competing for at most 68 contracts, more than 200
+                With 264 model-eligible candidates (262 full availability plus 2 flagged partial-availability players, out of 282 shortlisted) competing for at most 68 contracts, more than 200
                 players will hear the auctioneer move on. High ₹2 crore base prices combined with
                 PSL partial-availability penalties (notably <strong>Pathum Nissanka</strong> and{" "}
                 <strong>Michael Bracewell</strong>, unavailable until after 2 May 2027) put several
@@ -741,7 +741,7 @@ export function AuctionStoryClient() {
                     <TeamLogo code={dreamTeam.code} size="md" />
                     <div>
                       <h3 className="font-serif text-lg font-semibold text-offwhite sm:text-2xl">
-                        {dreamTeam.name} — Predicted Best XI
+                        {dreamTeam.name} — Projected Best XI (Model Projection)
                       </h3>
                       <p className="text-[11px] text-emerald-200/80 sm:text-xs">
                         XI Overall Rating {dreamTeam.predictedXI.best_xi.xi_average_quality}/100 ·{" "}

@@ -181,10 +181,15 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center">
-          <p>
-            All model ratings (0–100) and destination forecasts are analytical pre-auction estimates, clearly separated from verified BCCI &amp; Cricsheet facts.
-          </p>
-          <p className="tabular-nums">Beyond the Gavel v1.0 · Pre-Auction Freeze</p>
+          <div className="space-y-1">
+            <p>
+              All player ratings (0–100), destination forecasts, and projected XIs are pre-auction model estimates, clearly separated from BCCI source PDFs, Cricsheet match records, and 15 December 2026 media-reported working purse baselines.
+            </p>
+            <p className="text-[11px] text-slate-500">
+              Official IPL franchise logos are trademarks of their respective franchises / BCCI, used solely for nominative editorial identification. Atmospheric stadium, gavel, match, and war-room cover visuals are original generated artwork created for Beyond the Gavel.
+            </p>
+          </div>
+          <p className="shrink-0 tabular-nums">Beyond the Gavel v1.0 · Pre-Auction Freeze</p>
         </div>
       </div>
     </footer>

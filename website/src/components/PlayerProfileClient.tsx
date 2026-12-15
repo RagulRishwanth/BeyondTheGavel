@@ -26,6 +26,7 @@ import {
   confidenceColor,
   eligibilityBadgeStyle,
   formatCrore,
+  formatProjectedReason,
   formatStat,
 } from "@/lib/format";
 
@@ -191,7 +192,7 @@ export function PlayerProfileClient({ player }: { player: PlayerRecord }) {
                 <div>
                   <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-gavel">
                     <Gavel className="h-3.5 w-3.5" />
-                    Our Prediction
+                    Projected Destination
                   </span>
                   <div className="mt-2 flex items-center gap-3">
                     {bal.status === "SOLD" ? (
@@ -221,7 +222,9 @@ export function PlayerProfileClient({ player }: { player: PlayerRecord }) {
                 </div>
               </div>
 
-              <p className="mt-3 text-xs leading-relaxed text-offwhite/85">{bal.selectionReason}</p>
+              <p className="mt-3 text-xs leading-relaxed text-offwhite/85">
+                {formatProjectedReason(bal.selectionReason, bal.destination)}
+              </p>
               {bal.buybackExplanation && (
                 <p className="mt-2 rounded-lg border border-white/10 bg-midnight/60 px-3 py-2 text-xs text-electric">
                   {bal.buybackExplanation}

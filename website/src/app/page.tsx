@@ -147,7 +147,7 @@ export default function HomePage() {
                     <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3">
                       <div className="flex items-center gap-2">
                         <span className="text-[10px] uppercase tracking-wider text-slateMuted">
-                          Our Prediction
+                          Projected Destination
                         </span>
                         <TeamLogo code={pred.destination} size="xs" />
                         <span className="text-xs font-bold text-offwhite">{pred.destination}</span>

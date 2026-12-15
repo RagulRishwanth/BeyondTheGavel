@@ -86,7 +86,7 @@ export function BlueprintReveal({
     >
       {/* Underlying Blueprint Schematic Layer */}
       <div className="blueprint-grid absolute inset-0 flex flex-col justify-between p-5">
-        <div className="flex items-center justify-between text-[10px] font-mono uppercase tracking-[0.22em] text-electric/75">
+        <div className="flex items-center justify-between gap-2 pr-10 text-[10px] font-mono uppercase tracking-[0.22em] text-electric/75">
           <span>BLUEPRINT // {blueprintTitle}</span>
           <span>{blueprintMeta}</span>
         </div>
